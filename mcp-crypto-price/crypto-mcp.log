@@ -1,0 +1,7 @@
+
+> mcp-crypto-price@2.1.1 start:http
+> node .smithery/index.cjs
+
+[smithery] Starting MCP server on port 8181
+[smithery] Setting up stateful server
+[smithery] MCP server started successfully on port 8181

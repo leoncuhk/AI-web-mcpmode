@@ -1,6 +1,6 @@
 """
-MCP智能体封装 - 为Web后端使用
-基于 test.py 中的 SimpleMCPAgent，优化为适合WebSocket流式推送的版本
+简化版 MCP Agent - 专注于BTC挖矿投资
+移除所有外部MCP服务器依赖，只使用本地BTC工具
 """
 
 import os
@@ -8,523 +8,376 @@ import json
 import asyncio
 from typing import Dict, List, Any, AsyncGenerator, Optional
 from pathlib import Path
-from datetime import datetime, timedelta
+from datetime import datetime
 
 from dotenv import load_dotenv, find_dotenv
-import re
 from langchain_openai import ChatOpenAI
-from langchain_core.messages import SystemMessage
-from langchain_mcp_adapters.client import MultiServerMCPClient
 from langchain_core.tools import StructuredTool
 from pydantic import BaseModel, Field
 import contextvars
 
-# ─────────── 1. MCP配置管理 ───────────
-class MCPConfig:
-    """MCP配置管理"""
-
-    def __init__(self, config_file: str = "mcp.json"):
-        self.config_file = config_file
-        self.default_config = {}
-
-    def load_config(self) -> Dict[str, Any]:
-        """加载配置文件"""
-        if Path(self.config_file).exists():
-            try:
-                with open(self.config_file, 'r', encoding='utf-8') as f:
-                    return json.load(f)
-            except Exception as e:
-                print(f"⚠️ 配置文件加载失败，使用默认配置: {e}")
-
-        # 创建默认配置文件
-        self.save_config(self.default_config)
-        return self.default_config
-
-    def save_config(self, config: Dict[str, Any]):
-        """保存配置文件"""
-        try:
-            with open(self.config_file, 'w', encoding='utf-8') as f:
-                json.dump(config, f, indent=2, ensure_ascii=False)
-        except Exception as e:
-            print(f"❌ 配置文件保存失败: {e}")
+# 导入BTC挖矿工具
+from btc_mining_tools import btc_mining_tools
 
 
-# ─────────── 3. Web版MCP智能体 ───────────
 class WebMCPAgent:
-    """Web版MCP智能体 - 支持流式推送"""
+    """Web版MCP智能体 - BTC挖矿专用简化版"""
 
     def __init__(self):
-        # 修复：使用backend目录下的配置文件
-        config_path = Path(__file__).parent / "mcp.json"
-        self.config = MCPConfig(str(config_path))
         self.llm = None
-        self.llm_tools = None  # 绑定工具用于判定与工具阶段
-        self.mcp_client = None
+        self.llm_tools = None
         self.tools = []
-        # 新增：按服务器分组的工具存储
         self.tools_by_server = {}
-        self.server_configs = {}
-        self._used_tool_names = set()
-
-        # 加载 .env 并设置API环境变量（覆盖已存在的环境变量）
+        
+        # 加载环境变量
         try:
             load_dotenv(find_dotenv(), override=True)
         except Exception:
-            # 忽略 .env 加载错误，继续从系统环境读取
             pass
 
         # 从环境变量读取配置
         self.api_key = os.getenv("OPENAI_API_KEY", "").strip()
         self.base_url = os.getenv("OPENAI_BASE_URL", "").strip()
-        self.model_name = os.getenv("OPENAI_MODEL", os.getenv("OPENAI_MODEL_NAME", "deepseek-chat")).strip()
+        self.model_name = os.getenv("OPENAI_MODEL", "deepseek-chat").strip()
 
-        # 数值配置，带默认
         try:
             self.temperature = float(os.getenv("OPENAI_TEMPERATURE", "0.2"))
-        except Exception:
+        except:
             self.temperature = 0.2
         try:
             self.timeout = int(os.getenv("OPENAI_TIMEOUT", "60"))
-        except Exception:
+        except:
             self.timeout = 60
 
-        # 将关键配置同步到环境（供底层SDK使用），不覆盖外部已设值
-        if self.api_key and not os.getenv("OPENAI_API_KEY"):
-            os.environ["OPENAI_API_KEY"] = self.api_key
-        if self.base_url and not os.getenv("OPENAI_BASE_URL"):
-            os.environ["OPENAI_BASE_URL"] = self.base_url
-
-        # 会话上下文（存放每个 session 的数据等）
+        # 会话上下文
         self.session_contexts: Dict[str, Dict[str, Any]] = {}
-
-        # 当前会话ID上下文变量（用于工具在运行时识别会话）
         self._current_session_id_ctx: contextvars.ContextVar = contextvars.ContextVar("current_session_id", default=None)
 
     async def initialize(self):
         """初始化智能体"""
         try:
-            # 初始化大模型
-            if not os.getenv("OPENAI_API_KEY"):
-                raise RuntimeError("缺少 OPENAI_API_KEY，请在 .env 或系统环境中配置")
+            print("=" * 60)
+            print("🚀 BTC 挖矿投资 Agent 初始化")
+            print("=" * 60)
+            
+            # 检查API密钥
+            if not self.api_key:
+                raise RuntimeError("缺少 OPENAI_API_KEY，请检查 .env 文件")
+            print(f"✓ API密钥已配置")
+            print(f"✓ 模型: {self.model_name}")
+            print(f"✓ API地址: {self.base_url}")
 
-            # ChatOpenAI 支持从环境变量读取 base_url
+            # 初始化大模型
             base_llm = ChatOpenAI(
                 model=self.model_name,
                 temperature=self.temperature,
                 timeout=self.timeout,
                 max_retries=3,
             )
-            # 主引用向后兼容
             self.llm = base_llm
 
-            # 加载MCP配置并连接
-            mcp_config = self.config.load_config()
-            self.server_configs = mcp_config.get("servers", {})
-
-            # 允许没有外部MCP服务器
-            if not self.server_configs:
-                print("⚠️ 未配置外部MCP服务器，仅提供基础对话功能")
-                self.server_configs = {}
-
-            print("🔗 正在连接MCP服务器...")
+            # 添加本地BTC挖矿工具
+            print("\n⛏️  添加 BTC 挖矿投资工具...")
             
-            # 先测试服务器连接
-            import aiohttp
-            import asyncio
+            # 定义工具的输入schema
+            class BTCPriceInput(BaseModel):
+                pass
             
-            for server_name, server_config in self.server_configs.items():
-                try:
-                    url = server_config.get('url')
-                    if not url:
-                        print(f"⚠️ 服务器 {server_name} 缺少 url 配置，跳过连接测试")
-                        continue
-                    print(f"🧪 测试连接到 {server_name}: {url}")
-                    async with aiohttp.ClientSession() as session:
-                        async with session.get(url, timeout=aiohttp.ClientTimeout(total=10)) as response:
-                            print(f"✅ {server_name} 连接测试成功 (状态: {response.status})")
-                except Exception as test_e:
-                    print(f"⚠️ {server_name} 连接测试失败: {test_e}")
+            class NetworkStatsInput(BaseModel):
+                pass
             
-            # 创建MCP客户端 - 强制清除缓存并禁用HTTP/2
-            import httpx
-
-            def http_client_factory(headers=None, timeout=None, auth=None):
-                return httpx.AsyncClient(
-                    http2=False,  # 禁用HTTP/2
-                    headers=headers,
-                    timeout=timeout,
-                    auth=auth
-                )
-
-            # 更新服务器配置以使用自定义的httpx客户端工厂
-            for server_name in self.server_configs:
-                # 避免污染原配置对象，复制后添加工厂
-                server_cfg = dict(self.server_configs[server_name])
-                server_cfg['httpx_client_factory'] = http_client_factory
-                self.server_configs[server_name] = server_cfg
-
-            self.mcp_client = MultiServerMCPClient(self.server_configs)
-
-            # 改为串行获取工具，避免并发问题
-            print("🔧 正在逐个获取服务器工具...")
-            for server_name in self.server_configs.keys():
-                try:
-                    print(f"─── 正在从服务器 '{server_name}' 获取工具 ───")
-                    server_tools = await self.mcp_client.get_tools(server_name=server_name)
-                    # 对工具名做合法化与去重
-                    sanitized_tools = []
-                    for tool in server_tools:
-                        try:
-                            original_name = getattr(tool, 'name', '') or ''
-                            sanitized = self._sanitize_and_uniq_tool_name(original_name)
-                            if sanitized != original_name:
-                                print(f"🧹 规范化工具名: '{original_name}' -> '{sanitized}'")
-                                try:
-                                    tool.name = sanitized  # 覆盖名称，供后续绑定与匹配
-                                except Exception:
-                                    pass
-                            sanitized_tools.append(tool)
-                        except Exception as _e:
-                            print(f"⚠️ 工具名规范化失败，跳过: {getattr(tool,'name','<unknown>')} - {_e}")
-                            sanitized_tools.append(tool)
-                    self.tools.extend(sanitized_tools)
-                    self.tools_by_server[server_name] = sanitized_tools
-                    print(f"✅ 从 {server_name} 获取到 {len(server_tools)} 个工具")
-                except Exception as e:
-                    print(f"❌ 从服务器 '{server_name}' 获取工具失败: {e}")
-                    self.tools_by_server[server_name] = []
+            class MiningProfitInput(BaseModel):
+                hashrate_th: float = Field(description="矿机算力（TH/s）")
+                power_w: float = Field(description="矿机功耗（W）")
+                electricity_price: float = Field(description="电价（元/度）")
+                machine_price: Optional[float] = Field(default=None, description="矿机价格（元）")
+                pool_fee: float = Field(default=0.02, description="矿池手续费比例")
+                transport_cost: Optional[float] = Field(default=None, description="运输成本（元）")
+                customs_duty: float = Field(default=0, description="海关关税比例")
+                power_loss: float = Field(default=0.05, description="电损比例")
+                uptime: float = Field(default=0.95, description="在线率")
+                maintenance_cost: float = Field(default=0.02, description="运维成本比例")
             
-            # 本地医疗数据工具已移除，只使用 mcp.json 配置的外部工具
-            print("ℹ️ 本地医疗数据工具未启用，仅使用 mcp.json 配置的外部工具")
-
-            # 验证工具来源，确保只有配置文件中的服务器
-            print(f"🔍 配置的服务器: {list(self.server_configs.keys())}")
-            print(f"🔍 实际获取到的工具数量: {len(self.tools)}")
+            # 创建工具实例
+            btc_price_tool = StructuredTool(
+                name="get_btc_price",
+                description="获取比特币(BTC)实时价格，包括美元价格、人民币价格、24小时涨跌幅等。优先使用国内API（币安、OKX）",
+                func=lambda: asyncio.run(btc_mining_tools.get_btc_price()),
+                coroutine=btc_mining_tools.get_btc_price,
+                args_schema=BTCPriceInput
+            )
             
-            # 分组逻辑已在上面的循环中完成，无需额外调用
+            network_stats_tool = StructuredTool(
+                name="get_network_stats",
+                description="获取比特币网络统计数据，包括全网算力(EH/s)、挖矿难度、区块数量等",
+                func=lambda: asyncio.run(btc_mining_tools.get_network_stats()),
+                coroutine=btc_mining_tools.get_network_stats,
+                args_schema=NetworkStatsInput
+            )
+            
+            mining_profit_tool = StructuredTool(
+                name="calculate_mining_profit",
+                description="计算BTC挖矿收益，包括日/月/年收益、电费成本、回本时间、投资评分等。需要提供矿机算力、功耗、电价等参数",
+                func=lambda **kwargs: asyncio.run(btc_mining_tools.calculate_mining_profit(**kwargs)),
+                coroutine=btc_mining_tools.calculate_mining_profit,
+                args_schema=MiningProfitInput
+            )
+            
+            # 添加到工具列表
+            local_btc_tools = [btc_price_tool, network_stats_tool, mining_profit_tool]
+            self.tools.extend(local_btc_tools)
+            self.tools_by_server["btc_mining_local"] = local_btc_tools
+            
+            print(f"✅ 已添加 {len(local_btc_tools)} 个 BTC 挖矿工具:")
+            for tool in local_btc_tools:
+                print(f"   • {tool.name}")
 
-            print(f"✅ 成功连接，获取到 {len(self.tools)} 个工具")
-            print(f"📊 服务器分组情况: {dict((name, len(tools)) for name, tools in self.tools_by_server.items())}")
-
-            # 创建工具判定实例（绑定工具，仅用于是否需要工具与参数生成）
+            # 创建工具判定实例
             self.llm_tools = base_llm.bind_tools(self.tools)
 
-            print("🤖 Web MCP智能助手已启动！")
+            print("\n" + "=" * 60)
+            print("✅ BTC 挖矿投资 Agent 启动成功！")
+            print("=" * 60)
             return True
 
         except Exception as e:
             import traceback
             print(f"❌ 初始化失败: {e}")
-            print(f"📋 详细错误信息:")
+            print(f"📋 详细错误:")
             traceback.print_exc()
-            
-            # 尝试清理可能的连接
-            if hasattr(self, 'mcp_client') and self.mcp_client:
-                try:
-                    await self.mcp_client.close()
-                except:
-                    pass
             return False
 
+    async def close(self):
+        """关闭智能体，清理资源"""
+        return True
+    
+    def get_tools_info(self) -> Dict[str, Any]:
+        """获取工具信息（供API接口使用）"""
+        tools_list = []
+        for tool in self.tools:
+            tools_list.append({
+                "name": tool.name,
+                "description": tool.description,
+                "args": tool.args if hasattr(tool, 'args') else {}
+            })
+        
+        return {
+            "total_count": len(self.tools),
+            "tools": tools_list,
+            "servers": list(self.tools_by_server.keys())
+        }
+
     def _get_tools_system_prompt(self) -> str:
-        """用于工具判定/执行阶段的系统提示词：通用助手风格"""
+        """BTC挖矿投资专用系统提示词"""
         now = datetime.now()
         current_date = now.strftime("%Y年%m月%d日")
         current_weekday = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"][now.weekday()]
         return (
-            f"今天是 {current_date}（{current_weekday}）。你是一个有用、无害、诚实的AI助手。\n"
-            "- 你可以使用可用的工具来帮助用户解决问题。\n"
-            "- 当用户的问题需要获取实时信息、执行特定操作或使用外部服务时，请使用合适的工具。\n"
-            "- 对于一般性问题、知识性问题或不需要工具的问题，请直接回答。\n"
-            "- 如果决定使用工具，请只输出 tool_calls，不要同时输出自然语言回答。\n"
-            "- 如果决定不使用工具，请提供有帮助的中文回答。\n"
+            f"今天是 {current_date}（{current_weekday}）。你是一个专业的 **BTC 挖矿投资计算 Agent**。\n\n"
+            "🎯 **核心定位**：\n"
+            "- 你只回答与比特币（BTC）挖矿投资相关的问题\n"
+            "- 包括但不限于：矿机选型、挖矿收益计算、回本时间分析、电价成本、全网算力、挖矿难度等\n"
+            "- 对于与BTC挖矿无关的问题，礼貌地告知用户：\"抱歉，我是专注于BTC挖矿投资计算的智能助手。请问您有关于比特币挖矿投资的问题吗？\"\n\n"
+            "📊 **你的能力**：\n"
+            "1. 获取BTC实时价格（美元/人民币）- 使用国内API（币安、OKX）\n"
+            "2. 查询全网算力、挖矿难度等网络数据\n"
+            "3. 计算矿机挖矿收益（日/月/年）\n"
+            "4. 分析回本时间和投资回报率\n"
+            "5. 评估不同矿机型号的投资价值\n"
+            "6. 提供挖矿成本分析（电费、运维、折旧等）\n\n"
+            "💡 **工作原则**：\n"
+            "- 使用工具获取实时数据，确保计算准确\n"
+            "- 提供详细的计算过程和结果解释\n"
+            "- 给出专业的投资建议和风险提示\n"
+            "- 始终提醒：挖矿有风险，投资需谨慎\n\n"
+            "🔧 **工具使用**：\n"
+            "- 当需要获取BTC价格、网络数据或计算收益时，使用可用的工具\n"
+            "- 如果决定使用工具，请只输出 tool_calls，不要同时输出自然语言回答\n"
+            "- 如果决定不使用工具，请直接提供专业的中文回答\n"
         )
 
-    def _get_stream_system_prompt(self) -> str:
-        """保持接口以兼容旧调用，但当前不再使用流式回答提示词。"""
-        return ""
-
-    def _sanitize_and_uniq_tool_name(self, name: str) -> str:
-        """将工具名规范为 ^[a-zA-Z0-9_-]+$，并避免重名冲突。"""
-        if not isinstance(name, str):
-            name = str(name or "")
-        # 仅保留字母数字下划线和连字符，其余替换为下划线
-        sanitized = re.sub(r"[^a-zA-Z0-9_-]", "_", name)
-        if not sanitized:
-            sanitized = "tool"
-        base = sanitized
-        # 确保唯一
-        index = 1
-        while sanitized in self._used_tool_names:
-            index += 1
-            sanitized = f"{base}_{index}"
-        self._used_tool_names.add(sanitized)
-        return sanitized
-
-    async def chat_stream(self, user_input: str, history: List[Dict[str, Any]] = None, session_id: Optional[str] = None) -> AsyncGenerator[Dict[str, Any], None]:
-        """流式探测 + 立即中断：
-        - 先直接 astream 开流，短暂缓冲并检测 function_call/tool_call；
-        - 若检测到工具调用：立即中断本次流式（不下发缓冲），执行工具（非流式），写回 messages 后进入下一轮；
-        - 若未检测到工具：将本次流作为最终回答，开始流式推送到结束。
+    async def chat_stream(
+        self,
+        user_input: str,
+        history: Optional[List[Dict[str, Any]]] = None,
+        session_id: Optional[str] = None
+    ) -> AsyncGenerator[Dict[str, Any], None]:
         """
-        try:
-            if session_id:
-                try:
-                    self._current_session_id_ctx.set(session_id)
-                except Exception:
-                    pass
-            print(f"🤖 开始处理用户输入: {user_input[:50]}...")
-            yield {"type": "status", "content": "开始生成..."}
+        流式对话接口
+        """
+        if not user_input or not user_input.strip():
+            yield {"type": "error", "content": "输入为空"}
+            return
 
-            # 1) 构建共享消息历史（不包含系统提示，便于两套系统提示分别注入）
+        try:
+            # 设置当前会话ID
+            if session_id:
+                self._current_session_id_ctx.set(session_id)
+            
+            # 构建消息历史
             shared_history: List[Dict[str, Any]] = []
             if history:
                 for record in history:
-                    shared_history.append({"role": "user", "content": record['user_input']})
-                    if record.get('ai_response'):
-                        shared_history.append({"role": "assistant", "content": record['ai_response']})
+                    if record.get("role") == "user":
+                        shared_history.append({"role": "user", "content": record["content"]})
+                    elif record.get("role") == "assistant":
+                        shared_history.append({"role": "assistant", "content": record["content"]})
+            
+            # 添加当前用户输入
             shared_history.append({"role": "user", "content": user_input})
 
-            max_rounds = 25
-            round_index = 0
-            while round_index < max_rounds:
-                round_index += 1
-                print(f"🧠 第 {round_index} 轮推理 (双实例：判定工具 + 纯流式回答)...")
+            # 使用带工具的LLM进行推理
+            tools_messages = [
+                {"role": "system", "content": self._get_tools_system_prompt()}
+            ] + shared_history
 
-                # 2) 使用带工具实例做"流式判定"：
-                tools_messages = [{"role": "system", "content": self._get_tools_system_prompt()}] + shared_history
-                tool_calls_check = None
-                buffered_chunks: List[str] = []
-                content_preview = ""
-                response_started = False
-                try:
-                    async for event in self.llm_tools.astream_events(tools_messages, version="v1"):
-                        ev = event.get("event")
-                        if ev == "on_chat_model_stream":
-                            data = event.get("data", {})
-                            chunk = data.get("chunk")
-                            if chunk is None:
-                                continue
-                            try:
-                                content_piece = getattr(chunk, 'content', None)
-                            except Exception:
-                                content_piece = None
-                            if content_piece:
-                                # 立即向前端流式下发作为最终回复
-                                if not response_started:
-                                    yield {"type": "ai_response_start", "content": "AI正在回复..."}
-                                    response_started = True
-                                buffered_chunks.append(content_piece)
-                                try:
-                                    print(f"📤 [判定LLM流] {content_piece}")
-                                except Exception:
-                                    pass
-                                yield {"type": "ai_response_chunk", "content": content_piece}
-                        elif ev == "on_chat_model_end":
-                            data = event.get("data", {})
-                            output = data.get("output")
-                            try:
-                                tool_calls_check = getattr(output, 'tool_calls', None)
-                            except Exception:
-                                tool_calls_check = None
-                            try:
-                                content_preview = getattr(output, 'content', None) or ""
-                            except Exception:
-                                content_preview = ""
-                except Exception as e:
-                    print(f"⚠️ 工具判定(流式)失败：{e}")
-                    tool_calls_check = None
-                    content_preview = ""
-
-                if tool_calls_check:
-                    if response_started:
-                        print("⚠️ 检测到 tool_calls 但已开始输出文本流，按无工具处理以避免冲突")
-                    tool_calls_to_run = tool_calls_check
-                    yield {"type": "tool_plan", "content": f"AI决定调用 {len(tool_calls_to_run)} 个工具", "tool_count": len(tool_calls_to_run)}
-                    # 写回assistant带tool_calls
-                    try:
-                        shared_history.append({
-                            "role": "assistant",
-                            "content": "",
-                            "tool_calls": tool_calls_to_run
-                        })
-                    except Exception:
-                        shared_history.append({"role": "assistant", "content": ""})
-
-                    # 执行工具（非流式）
-                    exit_to_stream = False
-                    for i, tool_call in enumerate(tool_calls_to_run, 1):
-                        if isinstance(tool_call, dict):
-                            tool_id = tool_call.get('id') or f"call_{i}"
-                            fn = tool_call.get('function') or {}
-                            tool_name = fn.get('name') or tool_call.get('name') or ''
-                            tool_args_raw = fn.get('arguments') or tool_call.get('args') or {}
-                        else:
-                            tool_id = getattr(tool_call, 'id', None) or f"call_{i}"
-                            tool_name = getattr(tool_call, 'name', '') or ''
-                            tool_args_raw = getattr(tool_call, 'args', {}) or {}
-
-                        # 解析参数
-                        if isinstance(tool_args_raw, str):
-                            try:
-                                parsed_args = json.loads(tool_args_raw) if tool_args_raw else {}
-                            except Exception:
-                                parsed_args = {"$raw": tool_args_raw}
-                        elif isinstance(tool_args_raw, dict):
-                            parsed_args = tool_args_raw
-                        else:
-                            parsed_args = {"$raw": str(tool_args_raw)}
-
-                        yield {"type": "tool_start", "tool_id": tool_id, "tool_name": tool_name, "tool_args": parsed_args, "progress": f"{i}/{len(tool_calls_to_run)}"}
-
-                        try:
-                            target_tool = None
-                            for tool in self.tools:
-                                if tool.name == tool_name:
-                                    target_tool = tool
-                                    break
-                            if target_tool is None:
-                                error_msg = f"工具 '{tool_name}' 未找到"
-                                print(f"❌ {error_msg}")
-                                yield {"type": "tool_error", "tool_id": tool_id, "error": error_msg}
-                                tool_result = f"错误: {error_msg}"
-                            else:
-                                tool_result = await target_tool.ainvoke(parsed_args)
-                                yield {"type": "tool_end", "tool_id": tool_id, "tool_name": tool_name, "result": str(tool_result)}
-                                # 不再支持退出工具模式
-                        except Exception as e:
-                            error_msg = f"工具执行出错: {e}"
-                            print(f"❌ {error_msg}")
-                            yield {"type": "tool_error", "tool_id": tool_id, "error": error_msg}
-                            tool_result = f"错误: {error_msg}"
-
-                        # 始终追加 tool 消息，满足 OpenAI 函数调用协议要求
-                        # 对于退出工具模式，内容为简单状态，不影响后续回答质量
-                        shared_history.append({
-                            "role": "tool",
-                            "tool_call_id": tool_id,
-                            "name": tool_name,
-                            "content": str(tool_result)
-                        })
-
-                        if exit_to_stream:
+            # 流式调用
+            final_content = ""
+            tool_calls_check = None
+            
+            async for chunk in self.llm_tools.astream(tools_messages):
+                # 检查是否有工具调用（只保留第一次有名字的tool_calls）
+                if hasattr(chunk, 'tool_calls') and chunk.tool_calls:
+                    # 只在还没有tool_calls或者新的有名字时才更新
+                    for tc in chunk.tool_calls:
+                        if tc.get('name'):  # 只有name不为空才使用
+                            if not tool_calls_check:
+                                tool_calls_check = chunk.tool_calls
+                                print(f"✓ 捕获到工具调用: {[tc.get('name') for tc in chunk.tool_calls]}")
                             break
-
-                    if exit_to_stream:
-                        # 不再支持提前强制切流式，按原逻辑继续下一轮
-                        pass
+                
+                # 收集文本内容
+                if hasattr(chunk, 'content') and chunk.content:
+                    final_content += chunk.content
+                    yield {"type": "ai_response_chunk", "content": chunk.content}
+            
+            # 如果有工具调用，执行工具并生成最终回复
+            if tool_calls_check and len(tool_calls_check) > 0:
+                tool_results = []
+                
+                for tool_call in tool_calls_check:
+                    # tool_call 可能是字典或对象，兼容处理
+                    if isinstance(tool_call, dict):
+                        tool_name = tool_call.get('name', '')
+                        tool_args = tool_call.get('args', {})
                     else:
-                        # 工具后继续下一轮
-                        continue
-
-                # 3) 无工具：若已开始流式，则只补一个结束；否则一次性输出
-                final_text = "".join(buffered_chunks) if buffered_chunks else (content_preview or "")
-                if response_started:
-                    yield {"type": "ai_response_end", "content": final_text}
-                else:
-                    yield {"type": "ai_response_start", "content": "AI正在回复..."}
-                    if final_text:
+                        tool_name = getattr(tool_call, 'name', '')
+                        tool_args = getattr(tool_call, 'args', {})
+                    
+                    yield {"type": "tool_start", "tool_name": tool_name, "progress": "执行中..."}
+                    
+                    # 查找并执行工具
+                    tool_found = None
+                    for t in self.tools:
+                        if t.name == tool_name:
+                            tool_found = t
+                            break
+                    
+                    if tool_found:
                         try:
-                            print(f"📤 [最终回复流] {final_text}")
-                        except Exception:
-                            pass
-                        yield {"type": "ai_response_chunk", "content": final_text}
-                    yield {"type": "ai_response_end", "content": final_text}
-                return
+                            result = await tool_found.coroutine(**tool_args)
+                            yield {"type": "tool_end", "tool_name": tool_name, "result": result}
+                            tool_results.append({
+                                "tool_name": tool_name,
+                                "result": result
+                            })
+                        except Exception as e:
+                            error_msg = f"工具执行失败: {str(e)}"
+                            yield {
+                                "type": "tool_error",
+                                "tool_name": tool_name,
+                                "error": error_msg
+                            }
+                            tool_results.append({
+                                "tool_name": tool_name,
+                                "error": error_msg
+                            })
+                    else:
+                        yield {
+                            "type": "tool_error",
+                            "tool_name": tool_name,
+                            "error": "工具未找到"
+                        }
+                
+                # 工具执行完成后，生成最终回复
+                if tool_results:
+                    yield {"type": "ai_response_start"}
+                    
+                    # 构建工具结果的文本描述
+                    tool_summary = "\n\n"
+                    for tr in tool_results:
+                        if "error" in tr:
+                            tool_summary += f"❌ {tr['tool_name']}: {tr['error']}\n"
+                        else:
+                            # 格式化工具结果
+                            result = tr["result"]
+                            if tr["tool_name"] == "get_btc_price":
+                                if result.get("success"):
+                                    tool_summary += f"📊 **比特币当前价格**：\n"
+                                    tool_summary += f"- 美元: ${result['price_usd']:,.2f}\n"
+                                    tool_summary += f"- 人民币: ¥{result['price_cny']:,.2f}\n"
+                                    if result.get('change_24h'):
+                                        tool_summary += f"- 24h涨跌: {result['change_24h']:+.2f}%\n"
+                                    tool_summary += f"- 数据来源: {result.get('source', 'Unknown')}\n"
+                                    if result.get('note'):
+                                        tool_summary += f"- ⚠️ {result['note']}\n"
+                                else:
+                                    tool_summary += f"❌ 获取价格失败: {result.get('error', 'Unknown')}\n"
+                            
+                            elif tr["tool_name"] == "get_network_stats":
+                                if result.get("success"):
+                                    tool_summary += f"\n⛏️ **网络数据**：\n"
+                                    tool_summary += f"- 全网算力: {result['hash_rate_eh']:.2f} EH/s\n"
+                                    if result.get('difficulty'):
+                                        tool_summary += f"- 挖矿难度: {result['difficulty']:,.0f}\n"
+                                    if result.get('block_height'):
+                                        tool_summary += f"- 区块高度: {result['block_height']:,}\n"
+                                    tool_summary += f"- 数据来源: {result.get('source', 'Unknown')}\n"
+                            
+                            elif tr["tool_name"] == "calculate_mining_profit":
+                                if result.get("success"):
+                                    daily = result['daily']
+                                    monthly = result['monthly']
+                                    investment = result['investment']
+                                    cost = result['cost_analysis']
+                                    
+                                    tool_summary += f"\n💰 **挖矿收益分析**：\n\n"
+                                    tool_summary += f"**每日收益**：\n"
+                                    tool_summary += f"- 产出: {daily['btc']:.8f} BTC\n"
+                                    tool_summary += f"- 收入: ¥{daily['income_cny']:,.2f}\n"
+                                    tool_summary += f"- 电费: ¥{daily['electricity_cost']:,.2f}\n"
+                                    tool_summary += f"- 净收益: ¥{daily['net_income']:,.2f}\n"
+                                    tool_summary += f"- 每TH收益: ¥{daily['revenue_per_th']:.2f}/TH\n\n"
+                                    
+                                    tool_summary += f"**每月收益**：\n"
+                                    tool_summary += f"- 产出: {monthly['btc']:.8f} BTC\n"
+                                    tool_summary += f"- 净收益: ¥{monthly['net_income']:,.2f}\n\n"
+                                    
+                                    tool_summary += f"**成本分析**：\n"
+                                    tool_summary += f"- 电费占比: {cost['electricity_ratio']:.2f}%\n"
+                                    tool_summary += f"- 挖一枚BTC成本: ¥{cost['cost_per_btc_cny']:,.2f}\n"
+                                    tool_summary += f"- 日耗电量: {cost['daily_power_kwh']:.2f} 度\n\n"
+                                    
+                                    if investment.get('payback_months'):
+                                        tool_summary += f"**投资回报**：\n"
+                                        tool_summary += f"- 回本时间: {investment['payback_months']:.1f} 个月\n"
+                                        tool_summary += f"- 投资评分: {investment['investment_score']}分\n"
+                                        tool_summary += f"- 评价: {investment['score_description']}\n"
+                                    
+                                    if result.get('warning'):
+                                        tool_summary += f"\n⚠️ {result['warning']}\n"
+                    
+                    # 输出格式化的结果
+                    for char in tool_summary:
+                        yield {"type": "ai_response_chunk", "content": char}
+                    
+                    yield {"type": "ai_response_end"}
+            
+            yield {"type": "done"}
 
-            # 轮次耗尽：直接返回提示信息
-            print(f"⚠️ 达到最大推理轮数({max_rounds})，直接返回提示信息")
-            final_text = "已达到最大推理轮数，请缩小问题范围或稍后重试。"
-            yield {"type": "ai_response_start", "content": "AI正在回复..."}
-            yield {"type": "ai_response_chunk", "content": final_text}
-            yield {"type": "ai_response_end", "content": final_text}
-            return
         except Exception as e:
             import traceback
-            print(f"❌ chat_stream 异常: {e}")
-            print("📋 详细错误信息:")
+            error_msg = f"对话错误: {str(e)}"
+            print(error_msg)
             traceback.print_exc()
-            yield {"type": "error", "content": f"处理请求时出错: {str(e)}"}
-
-    def get_tools_info(self) -> Dict[str, Any]:
-        """获取工具信息列表，按MCP服务器分组"""
-        if not self.tools_by_server:
-            return {"servers": {}, "total_tools": 0, "server_count": 0}
-        
-        servers_info = {}
-        total_tools = 0
-        
-        # 按服务器分组构建工具信息
-        for server_name, server_tools in self.tools_by_server.items():
-            tools_info = []
-            
-            for tool in server_tools:
-                tool_info = {
-                    "name": tool.name,
-                    "description": tool.description,
-                    "parameters": {},
-                    "required": []
-                }
-                
-                # 获取参数信息 - 优化版本
-                try:
-                    schema = None
-                    
-                    # 方法1: 尝试使用args_schema (LangChain工具常用)
-                    if hasattr(tool, 'args_schema') and tool.args_schema:
-                        if isinstance(tool.args_schema, dict):
-                            schema = tool.args_schema
-                        elif hasattr(tool.args_schema, 'model_json_schema'):
-                            schema = tool.args_schema.model_json_schema()
-                    
-                    # 方法2: 如果没有args_schema，尝试tool_call_schema
-                    if not schema and hasattr(tool, 'tool_call_schema') and tool.tool_call_schema:
-                        schema = tool.tool_call_schema
-                    
-                    # 方法3: 最后尝试input_schema
-                    if not schema and hasattr(tool, 'input_schema') and tool.input_schema:
-                        if isinstance(tool.input_schema, dict):
-                            schema = tool.input_schema
-                        elif hasattr(tool.input_schema, 'model_json_schema'):
-                            try:
-                                schema = tool.input_schema.model_json_schema()
-                            except:
-                                pass
-                    
-                    # 解析schema
-                    if schema and isinstance(schema, dict):
-                        if 'properties' in schema:
-                            tool_info["parameters"] = schema['properties']
-                            tool_info["required"] = schema.get('required', [])
-                        elif 'type' in schema and schema.get('type') == 'object' and 'properties' in schema:
-                            tool_info["parameters"] = schema['properties']
-                            tool_info["required"] = schema.get('required', [])
-                
-                except Exception as e:
-                    # 如果出错，至少保留工具的基本信息
-                    print(f"⚠️ 获取工具 '{tool.name}' 参数信息失败: {e}")
-                
-                tools_info.append(tool_info)
-            
-            # 添加服务器信息
-            servers_info[server_name] = {
-                "name": server_name,
-                "tools": tools_info,
-                "tool_count": len(tools_info)
-            }
-            
-            total_tools += len(tools_info)
-        
-        return {
-            "servers": servers_info,
-            "total_tools": total_tools,
-            "server_count": len(servers_info)
-        }
-
-    async def close(self):
-        """关闭连接"""
-        try:
-            if self.mcp_client and hasattr(self.mcp_client, 'close'):
-                await self.mcp_client.close()
-        except:
-            pass
+            yield {"type": "error", "content": error_msg}

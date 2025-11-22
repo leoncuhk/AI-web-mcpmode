@@ -1,14 +1,13 @@
 {
   "backend": {
-    "host": "localhost",
+    "host": "118.145.176.140",
     "port": 8003,
     "protocol": "http",
     "wsProtocol": "ws"
   },
   "api": {
-    "baseUrl": "http://localhost:8003",
-    "wsUrl": "ws://localhost:8003"
+    "baseUrl": "http://118.145.176.140:8003",
+    "wsUrl": "ws://118.145.176.140:8003"
   },
-  "version": "1.0.0",
-  "description": "MCP Web智能助手前端配置文件"
-} 
+  "version": "1.0.0"
+}

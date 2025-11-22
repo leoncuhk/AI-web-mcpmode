@@ -1,0 +1,1436 @@
+127.0.0.1 - - [10/Nov/2025 21:39:32] "GET / HTTP/1.1" 200 -
+152.32.156.136 - - [10/Nov/2025 21:41:08] code 400, message Bad request version ('UzÂä2\\x9cNßIm8\\x06èX\\x05f·Î[\\x80Ä7Í')
+152.32.156.136 - - [10/Nov/2025 21:41:08] "\x16\x03\x01\x01\x17\x01\x00\x01\x13\x03\x03þ_\x8aÙwß,\x84&ØØ¡ÄªÆf¢Ó÷Ô<ØdÚÂ=¿¼T*ô\x05 éE\x9d½ô~+\x1eUzÂä2\x9cNßIm8\x06èX\x05f·Î[\x80Ä7Í" 400 -
+152.32.156.136 - - [10/Nov/2025 21:41:19] "GET / HTTP/1.1" 200 -
+152.32.156.136 - - [10/Nov/2025 21:41:20] code 404, message File not found
+152.32.156.136 - - [10/Nov/2025 21:41:20] "GET /favicon.ico HTTP/1.1" 404 -
+152.32.156.136 - - [10/Nov/2025 21:41:20] code 404, message File not found
+152.32.156.136 - - [10/Nov/2025 21:41:20] "GET /robots.txt HTTP/1.1" 404 -
+152.32.156.136 - - [10/Nov/2025 21:41:21] code 404, message File not found
+152.32.156.136 - - [10/Nov/2025 21:41:21] "GET /sitemap.xml HTTP/1.1" 404 -
+152.32.156.136 - - [10/Nov/2025 21:41:21] "GET /js/config.js HTTP/1.1" 200 -
+152.32.156.136 - - [10/Nov/2025 21:41:21] "GET /js/ws.js HTTP/1.1" 200 -
+152.32.156.136 - - [10/Nov/2025 21:41:21] "GET /js/chat/thinking-flow.js HTTP/1.1" 200 -
+152.32.156.136 - - [10/Nov/2025 21:41:22] "GET /js/chat.js HTTP/1.1" 200 -
+152.32.156.136 - - [10/Nov/2025 21:41:23] "GET /js/chat/share-module.js HTTP/1.1" 200 -
+152.32.156.136 - - [10/Nov/2025 21:41:24] "GET /config.json HTTP/1.1" 200 -
+210.39.1.227 - - [10/Nov/2025 21:44:05] "GET /js/config.js HTTP/1.1" 304 -
+210.39.1.227 - - [10/Nov/2025 21:44:05] "GET /config.json?t=1762782245737 HTTP/1.1" 200 -
+210.39.1.227 - - [10/Nov/2025 21:44:34] "GET /js/chat/share-module.js HTTP/1.1" 304 -
+210.39.1.227 - - [10/Nov/2025 21:44:34] "GET /js/chat/thinking-flow.js HTTP/1.1" 304 -
+210.39.1.227 - - [10/Nov/2025 21:44:34] "GET /js/ws.js HTTP/1.1" 304 -
+210.39.1.227 - - [10/Nov/2025 21:44:34] "GET /js/chat.js HTTP/1.1" 304 -
+210.39.1.227 - - [10/Nov/2025 21:44:34] "GET /js/config.js HTTP/1.1" 200 -
+210.39.1.227 - - [10/Nov/2025 21:44:35] "GET /config.json?t=1762782275006 HTTP/1.1" 200 -
+210.39.1.227 - - [11/Nov/2025 01:31:04] "GET /config.json?t=1762795863898 HTTP/1.1" 200 -
+210.39.1.227 - - [11/Nov/2025 01:31:04] code 404, message File not found
+210.39.1.227 - - [11/Nov/2025 01:31:04] "GET /favicon.ico HTTP/1.1" 404 -
+----------------------------------------
+Exception occurred during processing of request from ('199.45.154.120', 49532)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+199.45.154.120 - - [11/Nov/2025 03:45:55] "GET / HTTP/1.1" 200 -
+199.45.154.120 - - [11/Nov/2025 03:46:05] code 400, message Bad HTTP/0.9 request type ('\\x16\\x03\\x01\\x00î\\x01\\x00\\x00ê\\x03\\x03\\x86\\x01Jõ7Òø\\x10ðA3\\x1ax\\x81¬\\x9eM')
+199.45.154.120 - - [11/Nov/2025 03:46:05] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03\x86\x01Jõ7Òø\x10ðA3\x1ax\x81¬\x9eM jhI¾\x97" 400 -
+199.45.154.120 - - [11/Nov/2025 03:46:11] "GET / HTTP/1.1" 200 -
+199.45.154.120 - - [11/Nov/2025 03:46:13] code 505, message Invalid HTTP version (2.0)
+199.45.154.120 - - [11/Nov/2025 03:46:13] "PRI * HTTP/2.0" 505 -
+199.45.154.120 - - [11/Nov/2025 03:46:16] code 404, message File not found
+199.45.154.120 - - [11/Nov/2025 03:46:16] "GET /favicon.ico HTTP/1.1" 404 -
+199.45.154.120 - - [11/Nov/2025 03:46:34] code 400, message Bad request version ('À\\x14À')
+199.45.154.120 - - [11/Nov/2025 03:46:34] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03ê~\x07ý{\x9e{\x0cË\x14\x0fbdöu|ã\x0b\x9bÍB¤_Ó\x87õßR#\x1bzé \x9d\x8f\x87éò\x7f\x1a&Áò\x9a¦Vþ\x00Ú\x1d\x8c11\x8cx¢e5HÉçR\x0d\x9e]\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+199.45.154.120 - - [11/Nov/2025 03:46:36] code 404, message File not found
+199.45.154.120 - - [11/Nov/2025 03:46:36] "GET /security.txt HTTP/1.1" 404 -
+147.185.132.204 - - [11/Nov/2025 04:07:25] "GET / HTTP/1.0" 200 -
+3.80.129.114 - - [11/Nov/2025 05:00:39] "GET / HTTP/1.1" 200 -
+185.226.197.55 - - [11/Nov/2025 07:14:43] "GET / HTTP/1.1" 200 -
+185.226.197.53 - - [11/Nov/2025 07:14:45] code 404, message File not found
+185.226.197.53 - - [11/Nov/2025 07:14:45] "GET /favicon.ico HTTP/1.1" 404 -
+198.235.24.180 - - [11/Nov/2025 08:20:39] "GET / HTTP/1.1" 200 -
+20.65.194.117 - - [11/Nov/2025 08:59:16] "GET / HTTP/1.1" 200 -
+20.65.194.117 - - [11/Nov/2025 08:59:17] code 400, message Bad request syntax ('MGLNDD_118.145.176.140_3000')
+20.65.194.117 - - [11/Nov/2025 08:59:17] "MGLNDD_118.145.176.140_3000" 400 -
+175.2.98.211 - - [11/Nov/2025 09:19:17] "GET /config.json?t=1762823957791 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('162.142.125.126', 60874)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+162.142.125.126 - - [11/Nov/2025 09:40:21] code 400, message Bad request version ('À\\x14À')
+162.142.125.126 - - [11/Nov/2025 09:40:21] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03\x9c\x86\x1bÑýzï±\x0fDÓ\x05\x1b<^\x8c¼T\x9bç¼\x1e×;ð0Éºxé_u \x86æg\x1c§Û<\x80oÅ~~\x96W|\x8e\x19\x15N\x12\x81\x0eI«\x0f\x9eOü¢8ªI\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+162.142.125.126 - - [11/Nov/2025 09:40:25] "GET / HTTP/1.1" 200 -
+162.142.125.126 - - [11/Nov/2025 09:40:29] code 400, message Bad request version ('À\\x14À')
+162.142.125.126 - - [11/Nov/2025 09:40:29] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03\x1a\x9bÁÞ\x8eÁÿÍïé;F[Þ\x1bóÌryÖD\x80<yæ0åÓ÷\x80\x1dÈ \x15\x88$«þi\x192\x02\x08\x1cÏ\x105\x1dûí¸\x18\x1b«>/³¶Uº\x18\x17\x92eÎ\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+162.142.125.126 - - [11/Nov/2025 09:40:29] "GET / HTTP/1.1" 200 -
+162.142.125.126 - - [11/Nov/2025 09:40:29] code 505, message Invalid HTTP version (2.0)
+162.142.125.126 - - [11/Nov/2025 09:40:29] "PRI * HTTP/2.0" 505 -
+162.142.125.126 - - [11/Nov/2025 09:40:30] code 404, message File not found
+162.142.125.126 - - [11/Nov/2025 09:40:30] "GET /favicon.ico HTTP/1.1" 404 -
+162.142.125.126 - - [11/Nov/2025 09:40:34] code 400, message Bad request version ('èý\\x9bfQLs8\\x04£\\\\5D¸Â')
+162.142.125.126 - - [11/Nov/2025 09:40:34] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03w\x064=J\x8c'~\x1fÆtÅ\x9fCp\x90\x93\x95¿êOÒo\x12b\x04¡êY½.Ã nÇþdf\x1cèý\x9bfQLs8\x04£\\5D¸Â" 400 -
+162.142.125.126 - - [11/Nov/2025 09:40:35] code 404, message File not found
+162.142.125.126 - - [11/Nov/2025 09:40:35] "GET /robots.txt HTTP/1.1" 404 -
+----------------------------------------
+Exception occurred during processing of request from ('167.94.138.201', 44160)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+167.94.138.201 - - [11/Nov/2025 09:52:15] code 400, message Bad request version ('À\\x14À')
+167.94.138.201 - - [11/Nov/2025 09:52:15] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03\x04\x17þ®\x99\x82$ÃÿÓe§H«½Ê\x15¶¡Y\x80?¢\x1f#\x1c²\x101¬÷À õ1U}\x1eKÎ&\x0b:ÆÛÓF\x9bGèî;âÌÊ/&t\x86Ec\x8c\x0d\x1fÏ\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+167.94.138.201 - - [11/Nov/2025 09:52:18] "GET / HTTP/1.1" 200 -
+167.94.138.201 - - [11/Nov/2025 09:52:23] code 400, message Bad request version ('À\\x14À')
+167.94.138.201 - - [11/Nov/2025 09:52:23] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03\x81Ûr\x0fÖ\x14Ê\x97ÿ\x1d¶\x80\x1bG2ü\\åÑB·ñ\x82õêK{6PHA\x8b å\x8eûsQ\x83¡\x08fÊô-8\x05]\x0fe\x04æö3û\x00*\x8e3\x88\x1b\x12¸\x154\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+167.94.138.201 - - [11/Nov/2025 09:52:24] "GET / HTTP/1.1" 200 -
+167.94.138.201 - - [11/Nov/2025 09:52:25] code 505, message Invalid HTTP version (2.0)
+167.94.138.201 - - [11/Nov/2025 09:52:25] "PRI * HTTP/2.0" 505 -
+167.94.138.201 - - [11/Nov/2025 09:52:25] code 404, message File not found
+167.94.138.201 - - [11/Nov/2025 09:52:25] "GET /favicon.ico HTTP/1.1" 404 -
+167.94.138.201 - - [11/Nov/2025 09:52:32] code 400, message Bad request syntax ('\\x16\\x03\\x01\\x00î\\x01\\x00\\x00ê\\x03\\x03¾qüÿeØ7\\x10\\x8a¦u5*1/%9\\x9d\\x04ºvÉÒÅÂuê')
+167.94.138.201 - - [11/Nov/2025 09:52:32] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03¾qüÿeØ7\x10\x8a¦u5*1/%9\x9d\x04ºvÉÒÅÂuê" 400 -
+167.94.138.201 - - [11/Nov/2025 09:52:33] code 404, message File not found
+167.94.138.201 - - [11/Nov/2025 09:52:33] "GET /robots.txt HTTP/1.1" 404 -
+----------------------------------------
+Exception occurred during processing of request from ('104.232.79.58', 60000)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+45.142.154.38 - - [11/Nov/2025 12:09:34] "GET / HTTP/1.1" 200 -
+45.142.154.38 - - [11/Nov/2025 12:09:35] "GET / HTTP/1.1" 200 -
+45.142.154.38 - - [11/Nov/2025 12:09:36] code 404, message File not found
+45.142.154.38 - - [11/Nov/2025 12:09:36] "GET /favicon.ico HTTP/1.1" 404 -
+45.142.154.38 - - [11/Nov/2025 12:09:37] "GET /js/config.js HTTP/1.1" 200 -
+45.142.154.38 - - [11/Nov/2025 12:09:38] "GET /js/chat/thinking-flow.js HTTP/1.1" 200 -
+45.142.154.38 - - [11/Nov/2025 12:09:40] "GET /js/chat.js HTTP/1.1" 200 -
+216.218.206.66 - - [11/Nov/2025 12:43:36] "GET / HTTP/1.1" 200 -
+216.218.206.66 - - [11/Nov/2025 12:43:56] code 404, message File not found
+216.218.206.66 - - [11/Nov/2025 12:43:56] "GET /favicon.ico HTTP/1.1" 404 -
+71.6.232.30 - - [11/Nov/2025 13:34:54] "GET / HTTP/1.1" 200 -
+3.132.23.201 - - [11/Nov/2025 14:07:29] "GET / HTTP/1.1" 200 -
+3.132.23.201 - - [11/Nov/2025 14:09:27] "GET / HTTP/1.1" 200 -
+3.132.23.201 - - [11/Nov/2025 14:11:32] code 400, message Bad request version ('À\\x14À')
+3.132.23.201 - - [11/Nov/2025 14:11:32] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03\x18\x0233Gj_s\x88¸{\x90¡Àüm×ÊÐ©ÉÊ£\x0bÌè\x15\x92\x0e¯M^\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+3.132.23.201 - - [11/Nov/2025 14:11:58] code 400, message Bad request syntax ('SSH-2.0-Go')
+3.132.23.201 - - [11/Nov/2025 14:11:58] "SSH-2.0-Go" 400 -
+3.132.23.201 - - [11/Nov/2025 14:13:30] code 400, message Bad HTTP/0.9 request type ('\\x16\\x03\\x01\\x00{\\x01\\x00\\x00w\\x03\\x03ÇÇ\\x8c')
+3.132.23.201 - - [11/Nov/2025 14:13:30] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03ÇÇ\x8c\x85÷ÚÜz\x00ætp£54»®" 400 -
+79.124.59.86 - - [11/Nov/2025 15:04:34] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+79.124.59.86 - - [11/Nov/2025 15:04:34] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+79.124.59.86 - - [11/Nov/2025 15:04:34] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+79.124.59.86 - - [11/Nov/2025 15:04:34] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+----------------------------------------
+Exception occurred during processing of request from ('199.45.154.142', 56116)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+199.45.154.142 - - [11/Nov/2025 17:51:52] code 400, message Bad request version ('À\\x14À')
+199.45.154.142 - - [11/Nov/2025 17:51:52] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03\x1dÎª±Ñ\x16ÊßòÃê«ªì\x1aÒ\x87a¬w>ì\x93Ê£r\\ªÿ(KÏ Õ\x0eö\x16Þ×8oÞ\x02\x819l¡\x10Ü?Í:¾d\x08olñ\x0fA\x98èv\x9d\x01\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+199.45.154.142 - - [11/Nov/2025 17:51:56] "GET / HTTP/1.1" 200 -
+199.45.154.142 - - [11/Nov/2025 17:52:03] code 400, message Bad request version ('À\\x14À')
+199.45.154.142 - - [11/Nov/2025 17:52:03] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03×8{½DVÇæ\x80e-\x03\x90\x02I\x89{ÑÆÌ\x91BÊ®\x0c-\x1f\x0b\x85 \x8e« @Êâ×yS\x18ë÷¹mÓÇDÈNè°Â{¿\x8d\x16ò;\x99^\x8dòÃµ\x1e\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+199.45.154.142 - - [11/Nov/2025 17:52:05] "GET / HTTP/1.1" 200 -
+199.45.154.142 - - [11/Nov/2025 17:52:06] code 505, message Invalid HTTP version (2.0)
+199.45.154.142 - - [11/Nov/2025 17:52:06] "PRI * HTTP/2.0" 505 -
+199.45.154.142 - - [11/Nov/2025 17:52:08] code 404, message File not found
+199.45.154.142 - - [11/Nov/2025 17:52:08] "GET /favicon.ico HTTP/1.1" 404 -
+199.45.154.142 - - [11/Nov/2025 17:52:15] code 400, message Bad request version ('À\\x14À')
+199.45.154.142 - - [11/Nov/2025 17:52:15] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03Ì8³!Û\x99ÿn)ú¨ µrêcé\x9a_r\x1167\x8e­\x12\x11/'µ\x84í l\x80\x02©öÚA´\x09Ú\x18_S\x0f]Oè¯äC:÷dì\x08xcD{\x0e\x15É\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+199.45.154.142 - - [11/Nov/2025 17:52:17] code 404, message File not found
+199.45.154.142 - - [11/Nov/2025 17:52:17] "GET /login HTTP/1.1" 404 -
+64.62.197.107 - - [11/Nov/2025 22:39:34] code 400, message Bad HTTP/0.9 request type ('\\x16\\x03\\x01\\x00{\\x01\\x00\\x00w\\x03\\x03%&\\x9b63D{\\x96\\x97\\x9a\\x00CÓ¯\\x17U|ª\\x16Ì\\x19<åýwÓn!q\\x91*³\\x00\\x00\\x1aÀ/À+À\\x11À\\x07À\\x13À')
+64.62.197.107 - - [11/Nov/2025 22:39:34] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03%&\x9b63D{\x96\x97\x9a\x00CÓ¯\x17U|ª\x16Ì\x19<åýwÓn!q\x91*³\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+206.189.143.20 - - [12/Nov/2025 00:00:30] "GET / HTTP/1.1" 200 -
+206.189.143.20 - - [12/Nov/2025 00:00:31] code 404, message File not found
+206.189.143.20 - - [12/Nov/2025 00:00:31] "GET /favicon.ico HTTP/1.1" 404 -
+205.210.31.235 - - [12/Nov/2025 04:05:21] "GET / HTTP/1.1" 200 -
+54.227.113.124 - - [12/Nov/2025 04:55:02] "GET / HTTP/1.1" 200 -
+172.232.232.10 - - [12/Nov/2025 04:55:42] "GET / HTTP/1.0" 200 -
+172.232.232.10 - - [12/Nov/2025 04:55:42] "GET / HTTP/1.1" 200 -
+172.232.232.10 - - [12/Nov/2025 04:55:43] code 404, message File not found
+172.232.232.10 - - [12/Nov/2025 04:55:43] "GET /favicon.ico HTTP/1.1" 404 -
+172.232.232.10 - - [12/Nov/2025 04:55:52] code 400, message Bad request version ("Ñ_\\x94äÁ\\x0fXbÀI)ø\\x86º\\x0fÍ3\\x19ÖGjµx\\x00\\x9c\\x13\\x02\\x13\\x03\\x13\\x01\\x003\\x009\\x005\\x00/À,À0\\x00£\\x00\\x9fÌ©Ì¨ÌªÀ¯À\\xadÀ£À\\x9fÀ]ÀaÀWÀSÀ+À/\\x00¢\\x00\\x9eÀ®À¬À¢À\\x9eÀ\\\\À`ÀVÀRÀ$À(\\x00k\\x00jÀsÀw\\x00Ä\\x00ÃÀ#À'\\x00g\\x00@ÀrÀv\\x00¾\\x00½À")
+172.232.232.10 - - [12/Nov/2025 04:55:52] "\x16\x03\x01\x02\x00\x01\x00\x01ü\x03\x03xÃ>e\x8d\x99Íè\x92Ý.q\x0e\x1dº3ªêÚSß8À\x85r\x95\x15F\x98Ç\x18\x96 \x10ôi¬Gî¬n Ñ_\x94äÁ\x0fXbÀI)ø\x86º\x0fÍ3\x19ÖGjµx\x00\x9c\x13\x02\x13\x03\x13\x01\x003\x009\x005\x00/À,À0\x00£\x00\x9fÌ©Ì¨ÌªÀ¯À­À£À\x9fÀ]ÀaÀWÀSÀ+À/\x00¢\x00\x9eÀ®À¬À¢À\x9eÀ\\À`ÀVÀRÀ$À(\x00k\x00jÀsÀw\x00Ä\x00ÃÀ#À'\x00g\x00@ÀrÀv\x00¾\x00½À" 400 -
+172.232.232.10 - - [12/Nov/2025 04:55:53] "GET / HTTP/1.0" 200 -
+172.232.232.10 - - [12/Nov/2025 04:55:53] "GET / HTTP/1.1" 200 -
+147.185.132.150 - - [12/Nov/2025 04:56:58] "GET / HTTP/1.0" 200 -
+52.83.92.55 - - [12/Nov/2025 05:37:42] "GET / HTTP/1.1" 200 -
+157.230.118.47 - - [12/Nov/2025 05:37:47] code 400, message Bad request syntax ('SSH-2.0-OpenSSH')
+157.230.118.47 - - [12/Nov/2025 05:37:47] "SSH-2.0-OpenSSH" 400 -
+128.199.204.254 - - [12/Nov/2025 07:05:28] code 404, message File not found
+128.199.204.254 - - [12/Nov/2025 07:05:28] "GET /.env HTTP/1.1" 404 -
+128.199.204.254 - - [12/Nov/2025 07:05:28] code 404, message File not found
+128.199.204.254 - - [12/Nov/2025 07:05:28] "GET /.git/config HTTP/1.1" 404 -
+178.159.37.112 - - [12/Nov/2025 07:35:11] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+178.159.37.112 - - [12/Nov/2025 07:35:11] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+178.159.37.112 - - [12/Nov/2025 10:16:51] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+178.159.37.112 - - [12/Nov/2025 10:16:51] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+210.5.86.139 - - [12/Nov/2025 10:25:18] code 400, message Bad request syntax ('SSH-2.0-OpenSSH')
+210.5.86.139 - - [12/Nov/2025 10:25:18] "SSH-2.0-OpenSSH" 400 -
+47.237.177.222 - - [12/Nov/2025 10:50:38] code 404, message File not found
+47.237.177.222 - - [12/Nov/2025 10:50:38] "GET http://passport.baidu.com/ HTTP/1.1" 404 -
+47.237.177.222 - - [12/Nov/2025 10:53:09] code 400, message Bad request syntax ('\\x04\\x01\\x00Pg)§ê\\x00')
+47.237.177.222 - - [12/Nov/2025 10:53:09] "\x04\x01\x00Pg)§ê\x00" 400 -
+47.237.177.222 - - [12/Nov/2025 10:54:36] code 400, message Bad request syntax ('\\x05\\x01\\x00')
+47.237.177.222 - - [12/Nov/2025 10:54:36] "\x05\x01\x00" 400 -
+119.136.205.212 - - [12/Nov/2025 11:26:31] "GET / HTTP/1.1" 200 -
+119.136.205.212 - - [12/Nov/2025 11:26:32] "GET /css/style.css HTTP/1.1" 200 -
+88.214.50.115 - - [12/Nov/2025 12:11:19] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+88.214.50.115 - - [12/Nov/2025 12:11:19] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+112.4.101.39 - - [12/Nov/2025 12:26:49] "GET / HTTP/1.1" 200 -
+112.4.101.39 - - [12/Nov/2025 12:26:49] code 400, message Bad request version ('À\\x13À')
+112.4.101.39 - - [12/Nov/2025 12:26:49] "\x16\x03\x01\x00ò\x01\x00\x00î\x03\x03\x12i\x02^HG\x14\x85}ñÖ±dÎé\x89ö}\x02ñ^K\x90E\x85\x04\x10âÛü<Ä 2ÌÑ\x8b\x86pqÅqR\x95^QR¼lÄ \x86+m\x95þ|`þÁ¥Ë\x98\x8b:\x00&À+À/À,À0Ì©Ì¨À\x09À\x13À" 400 -
+112.4.101.39 - - [12/Nov/2025 12:26:49] code 400, message Bad HTTP/0.9 request type ('t3')
+112.4.101.39 - - [12/Nov/2025 12:26:49] "t3 12.1.2" 400 -
+106.75.9.147 - - [12/Nov/2025 12:30:43] "GET / HTTP/1.1" 200 -
+106.75.9.147 - - [12/Nov/2025 12:30:44] code 404, message File not found
+106.75.9.147 - - [12/Nov/2025 12:30:44] "GET /favicon.ico HTTP/1.1" 404 -
+106.75.9.147 - - [12/Nov/2025 12:30:44] "GET /js/chat/share-module.js HTTP/1.1" 200 -
+106.75.9.147 - - [12/Nov/2025 12:30:44] "GET /js/chat.js HTTP/1.1" 200 -
+106.75.9.147 - - [12/Nov/2025 12:30:45] "GET /js/config.js HTTP/1.1" 200 -
+106.75.9.147 - - [12/Nov/2025 12:30:45] "GET /js/ws.js HTTP/1.1" 200 -
+106.75.9.147 - - [12/Nov/2025 12:30:45] "GET /js/chat/thinking-flow.js HTTP/1.1" 200 -
+106.75.9.147 - - [12/Nov/2025 12:30:46] code 404, message File not found
+106.75.9.147 - - [12/Nov/2025 12:30:46] "GET /robots.txt HTTP/1.1" 404 -
+106.75.9.147 - - [12/Nov/2025 12:30:46] code 404, message File not found
+106.75.9.147 - - [12/Nov/2025 12:30:46] "GET /sitemap.xml HTTP/1.1" 404 -
+88.214.50.115 - - [12/Nov/2025 13:06:51] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+88.214.50.115 - - [12/Nov/2025 13:06:51] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+79.124.59.86 - - [12/Nov/2025 15:39:22] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+79.124.59.86 - - [12/Nov/2025 15:39:22] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+216.218.206.69 - - [12/Nov/2025 15:40:05] "GET / HTTP/1.1" 200 -
+216.218.206.69 - - [12/Nov/2025 15:40:29] code 404, message File not found
+216.218.206.69 - - [12/Nov/2025 15:40:29] "GET /favicon.ico HTTP/1.1" 404 -
+172.212.200.29 - - [12/Nov/2025 16:43:32] "GET / HTTP/1.1" 200 -
+172.212.200.29 - - [12/Nov/2025 16:43:33] code 400, message Bad request syntax ('MGLNDD_118.145.176.140_3000')
+172.212.200.29 - - [12/Nov/2025 16:43:33] "MGLNDD_118.145.176.140_3000" 400 -
+165.232.116.244 - - [12/Nov/2025 16:59:12] code 400, message Bad HTTP/0.9 request type ("\\x16\\x03\\x01\\x00{\\x01\\x00\\x00w\\x03\\x03j|Ùê\\x07Ç#|k\\x8d'\\x06wf\\x17Et'Û»jm\\x819à:¿P\\x84\\x90øb\\x00\\x00\\x1aÀ/À+À\\x11À\\x07À\\x13À")
+165.232.116.244 - - [12/Nov/2025 16:59:12] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03j|Ùê\x07Ç#|k\x8d'\x06wf\x17Et'Û»jm\x819à:¿P\x84\x90øb\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+165.232.116.244 - - [12/Nov/2025 16:59:12] code 400, message Bad request version ('À\\x14À')
+165.232.116.244 - - [12/Nov/2025 16:59:12] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03\x82L~ò\x85\x9fÉ+\x91B \x81ùb¼\x18\x1aZ±iÁM)hp\x10D+e\x834X\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+165.232.116.244 - - [12/Nov/2025 16:59:13] "GET / HTTP/1.1" 200 -
+116.178.217.103 - - [12/Nov/2025 17:47:04] code 400, message Bad request syntax ('\\x03\\x00\\x00\\x13\\x0eà\\x00\\x00\\x00\\x00\\x00\\x01\\x00\\x08\\x00\\x03\\x00\\x00\\x00')
+116.178.217.103 - - [12/Nov/2025 17:47:04] "\x03\x00\x00\x13\x0eà\x00\x00\x00\x00\x00\x01\x00\x08\x00\x03\x00\x00\x00" 400 -
+3.149.59.26 - - [12/Nov/2025 19:54:10] "GET / HTTP/1.1" 200 -
+3.149.59.26 - - [12/Nov/2025 19:54:10] "GET / HTTP/1.1" 200 -
+3.149.59.26 - - [12/Nov/2025 19:55:26] code 400, message Bad HTTP/0.9 request type ("\\x16\\x03\\x01\\x00{\\x01\\x00\\x00w\\x03\\x03%\\x8b|¶¤Ä\\x95\\x9fXÊ>¯¬\\x9ay'\\x18\\x1aèp³6ªäÚaH\\x7fë³3\\x15\\x00\\x00\\x1aÀ/À+À\\x11À\\x07À\\x13À")
+3.149.59.26 - - [12/Nov/2025 19:55:26] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03%\x8b|¶¤Ä\x95\x9fXÊ>¯¬\x9ay'\x18\x1aèp³6ªäÚaH\x7fë³3\x15\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+3.149.59.26 - - [12/Nov/2025 19:55:41] code 400, message Bad request syntax ('SSH-2.0-Go')
+3.149.59.26 - - [12/Nov/2025 19:55:41] "SSH-2.0-Go" 400 -
+3.149.59.26 - - [12/Nov/2025 19:55:42] code 400, message Bad request version ('À\\x14À')
+3.149.59.26 - - [12/Nov/2025 19:55:42] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03éÖÿÝJ½\x1a\x1c\x8dXØaÃ\x88#~\x13Ô[c\x02ø,\x16\x8b\x94H^PðÆ}\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+8.219.209.185 - - [12/Nov/2025 20:09:11] code 400, message Bad request syntax ('\\x04\\x01\\x00Pg)§ê\\x00')
+8.219.209.185 - - [12/Nov/2025 20:09:11] "\x04\x01\x00Pg)§ê\x00" 400 -
+----------------------------------------
+Exception occurred during processing of request from ('8.219.209.185', 58704)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 414, in handle_one_request
+    if not self.parse_request():
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 323, in parse_request
+    self.send_error(
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+8.219.209.185 - - [12/Nov/2025 20:09:15] code 404, message File not found
+8.219.209.185 - - [12/Nov/2025 20:09:15] "GET http://passport.baidu.com/ HTTP/1.1" 404 -
+8.219.209.185 - - [12/Nov/2025 20:10:24] code 400, message Bad request syntax ('\\x05\\x01\\x00')
+8.219.209.185 - - [12/Nov/2025 20:10:24] "\x05\x01\x00" 400 -
+66.132.153.113 - - [12/Nov/2025 21:52:44] code 400, message Bad request version ('À\\x14À')
+66.132.153.113 - - [12/Nov/2025 21:52:44] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03ð\\0\x10òL~~L+:×*À\x9fN\x95\x88äM`4Ü¥\x81Êë]vHm0 \x03\x19»/'§Tçu\x90±L±\x19\x83Y¿w\x1bmf\x16\x80×Ãm+Ò\x17ø9Þ\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+66.132.153.113 - - [12/Nov/2025 21:52:44] "GET / HTTP/1.1" 200 -
+66.132.153.113 - - [12/Nov/2025 21:52:45] code 505, message Invalid HTTP version (2.0)
+66.132.153.113 - - [12/Nov/2025 21:52:45] "PRI * HTTP/2.0" 505 -
+66.132.153.113 - - [12/Nov/2025 21:52:50] code 404, message File not found
+66.132.153.113 - - [12/Nov/2025 21:52:50] "GET /favicon.ico HTTP/1.1" 404 -
+66.132.153.113 - - [12/Nov/2025 21:53:02] code 400, message Bad request version ('À\\x14À')
+66.132.153.113 - - [12/Nov/2025 21:53:02] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03c®NbO@¡®\x02AÀTú#\x13åà$£\x01PØ\x96i\x06DýOßE\x90[ Þ¢1î!Ùt|ÌûÐWÜ\x18Ç\x07q¡/ÚÍ,¤\x07\x091þ®\x1fD3×\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+66.132.153.113 - - [12/Nov/2025 21:53:03] code 404, message File not found
+66.132.153.113 - - [12/Nov/2025 21:53:03] "GET /login HTTP/1.1" 404 -
+64.62.156.222 - - [12/Nov/2025 22:36:43] code 400, message Bad request version ('À\\x14À')
+64.62.156.222 - - [12/Nov/2025 22:36:43] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x037í\x86¢\x89·P\x0bþ`ìbÀ(î\x14R¨\x82påÌ¬«\x9f\x8e\x1f¯$k\x80Í\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+185.246.128.192 - - [12/Nov/2025 22:43:36] code 404, message File not found
+185.246.128.192 - - [12/Nov/2025 22:43:36] "GET /rootDesc.xml HTTP/1.0" 404 -
+185.246.128.192 - - [12/Nov/2025 22:43:37] code 404, message File not found
+185.246.128.192 - - [12/Nov/2025 22:43:37] "GET /rootDesc.xml HTTP/1.0" 404 -
+195.184.76.138 - - [12/Nov/2025 23:04:22] code 400, message Bad request version ('À#À¬À®À+À')
+195.184.76.138 - - [12/Nov/2025 23:04:22] "\x16\x03\x03\x01¨\x01\x00\x01¤\x03\x03Ä³\x1aeL\x02\x93\x10ê\x03- \x14\x9d?ëñk\x19{cß}$\x06<Ù\x1e\x1d\x0eÔ\\ \x8cîJüñ\x18ómCKk8o ?i\x82¨\x8b½^¸gûÑ"1\x92p\x9a¼ÿ\x00\x8a\x00\x16\x003\x00gÀ\x9eÀ¢\x00\x9e\x009\x00kÀ\x9fÀ£\x00\x9f\x00E\x00¾\x00\x88\x00Ä\x00\x9aÀ\x08À\x09À#À¬À®À+À" 400 -
+195.184.76.212 - - [12/Nov/2025 23:04:26] "GET / HTTP/1.1" 200 -
+195.184.76.239 - - [12/Nov/2025 23:11:14] code 404, message File not found
+195.184.76.239 - - [12/Nov/2025 23:11:14] "GET /favicon.ico HTTP/1.1" 404 -
+91.196.152.34 - - [13/Nov/2025 00:33:50] code 400, message Bad request version ('À#À¬À®À+À')
+91.196.152.34 - - [13/Nov/2025 00:33:50] "\x16\x03\x03\x01¨\x01\x00\x01¤\x03\x031Í\x8bÚAÇøâ?ów\x19.ËiÐí(ý\x0fà«\x98H{¿!`=Ò\x03ù Ñ©àÂ \x04ÃI+\x19\x7f°+.\x8d\x97e Dê³7Ï 1u\x16¯\x11×ú\x03\x00\x8a\x00\x16\x003\x00gÀ\x9eÀ¢\x00\x9e\x009\x00kÀ\x9fÀ£\x00\x9f\x00E\x00¾\x00\x88\x00Ä\x00\x9aÀ\x08À\x09À#À¬À®À+À" 400 -
+91.196.152.37 - - [13/Nov/2025 00:33:53] "GET / HTTP/1.1" 200 -
+91.196.152.111 - - [13/Nov/2025 00:44:18] code 404, message File not found
+91.196.152.111 - - [13/Nov/2025 00:44:18] "GET /favicon.ico HTTP/1.1" 404 -
+165.154.226.238 - - [13/Nov/2025 02:40:52] "GET / HTTP/1.1" 200 -
+147.185.132.180 - - [13/Nov/2025 03:22:07] "GET / HTTP/1.0" 200 -
+79.124.59.86 - - [13/Nov/2025 04:12:10] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+79.124.59.86 - - [13/Nov/2025 04:12:10] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+184.72.172.155 - - [13/Nov/2025 04:51:46] "GET / HTTP/1.1" 200 -
+198.235.24.168 - - [13/Nov/2025 08:26:36] "GET / HTTP/1.1" 200 -
+65.49.1.172 - - [13/Nov/2025 09:41:03] "GET / HTTP/1.1" 200 -
+65.49.1.180 - - [13/Nov/2025 09:41:23] code 404, message File not found
+65.49.1.180 - - [13/Nov/2025 09:41:23] "GET /favicon.ico HTTP/1.1" 404 -
+8.219.209.185 - - [13/Nov/2025 10:18:00] code 404, message File not found
+8.219.209.185 - - [13/Nov/2025 10:18:00] "GET http://passport.baidu.com/ HTTP/1.1" 404 -
+8.219.209.185 - - [13/Nov/2025 10:19:42] code 400, message Bad request syntax ('\\x05\\x01\\x00')
+8.219.209.185 - - [13/Nov/2025 10:19:42] "\x05\x01\x00" 400 -
+8.219.209.185 - - [13/Nov/2025 10:20:28] code 400, message Bad request syntax ('\\x04\\x01\\x00Pg)§ê\\x00')
+8.219.209.185 - - [13/Nov/2025 10:20:28] "\x04\x01\x00Pg)§ê\x00" 400 -
+----------------------------------------
+Exception occurred during processing of request from ('8.219.209.185', 40166)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 414, in handle_one_request
+    if not self.parse_request():
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 323, in parse_request
+    self.send_error(
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+91.239.216.8 - - [13/Nov/2025 13:37:45] "GET / HTTP/1.1" 200 -
+79.124.59.86 - - [13/Nov/2025 14:23:46] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+79.124.59.86 - - [13/Nov/2025 14:23:46] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+109.105.210.72 - - [13/Nov/2025 16:09:44] "GET / HTTP/1.1" 200 -
+109.105.210.73 - - [13/Nov/2025 16:09:45] code 404, message File not found
+109.105.210.73 - - [13/Nov/2025 16:09:45] "GET /favicon.ico HTTP/1.1" 404 -
+65.49.1.80 - - [13/Nov/2025 16:33:06] code 400, message Bad request syntax ('\\x16\\x03\\x01\\x00{\\x01\\x00\\x00w\\x03\\x03Ëê\\x1a=$Ü\\x82HUÀ')
+65.49.1.80 - - [13/Nov/2025 16:33:06] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03Ëê\x1a=$Ü\x82HUÀ" 400 -
+3.134.148.59 - - [13/Nov/2025 16:41:05] "GET / HTTP/1.1" 200 -
+3.134.148.59 - - [13/Nov/2025 16:43:09] "GET / HTTP/1.1" 200 -
+3.134.148.59 - - [13/Nov/2025 16:43:42] code 400, message Bad request version ('À\\x14À')
+3.134.148.59 - - [13/Nov/2025 16:43:42] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03§7\x8ds£\x11Ô\x9eÑÅ \x00&¢«V\x16­R~µ\x9a\x8a\x848õ\x8bzB=ùà\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+3.134.148.59 - - [13/Nov/2025 16:45:13] code 400, message Bad request syntax ('SSH-2.0-Go')
+3.134.148.59 - - [13/Nov/2025 16:45:13] "SSH-2.0-Go" 400 -
+3.134.148.59 - - [13/Nov/2025 16:46:55] code 400, message Bad HTTP/0.9 request type ('\\x16\\x03\\x01\\x00{\\x01\\x00\\x00w\\x03\\x03b³¨@Ý\\x8càTZ\\x8c\\x95ðÉ&\\x151C)\\x9fÞ\\x80È\\x13\\x90Ê\\x15$;?·¤²\\x00\\x00\\x1aÀ/À+À\\x11À\\x07À\\x13À')
+3.134.148.59 - - [13/Nov/2025 16:46:55] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03b³¨@Ý\x8càTZ\x8c\x95ðÉ&\x151C)\x9fÞ\x80È\x13\x90Ê\x15$;?·¤²\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+----------------------------------------
+Exception occurred during processing of request from ('167.94.138.56', 13446)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+167.94.138.56 - - [13/Nov/2025 19:38:39] "GET / HTTP/1.1" 200 -
+167.94.138.56 - - [13/Nov/2025 19:38:49] code 400, message Bad request version ('À\\x14À')
+167.94.138.56 - - [13/Nov/2025 19:38:49] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03FF=oÅÙ\x91\x01Ü\x15\x7fÏ/9ë\x98\x96\x0b ¸\x08ó\x0bÉÞ'y;YÙD\x81 L}\x05wrdÈÜ\x9bjk\x08/Ï\x092Uìöl× \x1d³z©´Â\x1eH\x0eH\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+167.94.138.56 - - [13/Nov/2025 19:38:52] "GET / HTTP/1.1" 200 -
+167.94.138.56 - - [13/Nov/2025 19:38:54] code 505, message Invalid HTTP version (2.0)
+167.94.138.56 - - [13/Nov/2025 19:38:54] "PRI * HTTP/2.0" 505 -
+167.94.138.56 - - [13/Nov/2025 19:38:57] code 404, message File not found
+167.94.138.56 - - [13/Nov/2025 19:38:57] "GET /favicon.ico HTTP/1.1" 404 -
+167.94.138.56 - - [13/Nov/2025 19:39:22] code 400, message Bad request version ('À\\x14À')
+167.94.138.56 - - [13/Nov/2025 19:39:22] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03\x02\x1az^\x80)\x8dórÁt\x03b5\x17[\x14·\x1aiY±ý\x1eïc²ñ\x1a\x14ÿ.  g\x8e\x12Ñl\x9b×?ª 1B\\ÿÓ\x1c¦<ûYtù_5äøÆ!¿åÇ\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+167.94.138.56 - - [13/Nov/2025 19:39:23] code 404, message File not found
+167.94.138.56 - - [13/Nov/2025 19:39:23] "GET /security.txt HTTP/1.1" 404 -
+176.32.195.85 - - [13/Nov/2025 23:12:21] code 400, message Bad request version ("¯nãY»bhlÿ(=':©\\x82ÙoÈ¢×\\x93\\x98´ï\\x80å¹\\x90\\x00(À")
+176.32.195.85 - - [13/Nov/2025 23:12:21] "\x16\x03\x02\x01o\x01\x00\x01k\x03\x02RHÅ\x1a#÷:Nßâ´\x82/ÿ\x09T\x9f§Äy°hÆ\x13\x8c¤\x1c="á\x1a\x98 \x84´,\x85¯nãY»bhlÿ(=':©\x82ÙoÈ¢×\x93\x98´ï\x80å¹\x90\x00(À" 400 -
+95.215.0.144 - - [14/Nov/2025 00:23:48] code 404, message File not found
+95.215.0.144 - - [14/Nov/2025 00:23:48] "GET /api/v1/users/search HTTP/1.1" 404 -
+95.215.0.144 - - [14/Nov/2025 00:24:03] code 404, message File not found
+95.215.0.144 - - [14/Nov/2025 00:24:03] "GET /api/v1/users/search HTTP/1.1" 404 -
+40.124.175.39 - - [14/Nov/2025 01:14:28] "GET / HTTP/1.1" 200 -
+40.124.175.39 - - [14/Nov/2025 01:14:29] code 400, message Bad request syntax ('MGLNDD_118.145.176.140_3000')
+40.124.175.39 - - [14/Nov/2025 01:14:29] "MGLNDD_118.145.176.140_3000" 400 -
+85.11.167.3 - - [14/Nov/2025 03:41:21] code 404, message File not found
+85.11.167.3 - - [14/Nov/2025 03:41:21] "GET /api/session/properties HTTP/1.1" 404 -
+164.92.139.80 - - [14/Nov/2025 03:54:15] "GET / HTTP/1.1" 200 -
+164.92.139.80 - - [14/Nov/2025 03:54:15] code 404, message File not found
+164.92.139.80 - - [14/Nov/2025 03:54:15] "GET /favicon.ico HTTP/1.1" 404 -
+79.124.59.86 - - [14/Nov/2025 04:17:48] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+79.124.59.86 - - [14/Nov/2025 04:17:48] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+54.145.10.191 - - [14/Nov/2025 04:58:14] "GET / HTTP/1.1" 200 -
+146.190.254.186 - - [14/Nov/2025 05:45:09] code 404, message File not found
+146.190.254.186 - - [14/Nov/2025 05:45:09] "GET /.env HTTP/1.1" 404 -
+146.190.254.186 - - [14/Nov/2025 05:45:10] code 404, message File not found
+146.190.254.186 - - [14/Nov/2025 05:45:10] "GET /.git/config HTTP/1.1" 404 -
+68.235.38.18 - - [14/Nov/2025 09:29:11] code 404, message File not found
+68.235.38.18 - - [14/Nov/2025 09:29:11] "GET http://118.145.176.140:3000 HTTP/1.1" 404 -
+64.62.156.192 - - [14/Nov/2025 09:39:34] "GET / HTTP/1.1" 200 -
+64.62.156.196 - - [14/Nov/2025 09:39:48] code 404, message File not found
+64.62.156.196 - - [14/Nov/2025 09:39:48] "GET /favicon.ico HTTP/1.1" 404 -
+34.79.240.185 - - [14/Nov/2025 10:37:33] code 400, message Bad request syntax ('\\x05\\x01\\x00')
+34.79.240.185 - - [14/Nov/2025 10:37:33] "\x05\x01\x00" 400 -
+34.79.240.185 - - [14/Nov/2025 10:37:33] code 400, message Bad request syntax ('\\x05\\x01\\x00')
+34.79.240.185 - - [14/Nov/2025 10:37:33] "\x05\x01\x00" 400 -
+----------------------------------------
+Exception occurred during processing of request from ('123.160.221.142', 46600)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+123.160.221.142 - - [14/Nov/2025 10:52:33] code 400, message Bad request version ('À\\x13À')
+123.160.221.142 - - [14/Nov/2025 10:52:33] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03I\x06²ù¼\x99iÀYûøºe-\x83Ud]\x0e\x8d·b8´gÆÝ9dZ8f gÁ\x81i³öòË°©\x19NÖ½\x95g|püé<Z¡\x90T·é¥8'O;\x00&À+À/À,À0Ì©Ì¨À\x09À\x13À" 400 -
+123.160.221.142 - - [14/Nov/2025 10:52:43] "GET / HTTP/1.1" 200 -
+123.160.223.79 - - [14/Nov/2025 10:52:46] "GET / HTTP/1.1" 200 -
+123.160.223.78 - - [14/Nov/2025 10:52:46] "GET / HTTP/1.1" 200 -
+123.160.223.78 - - [14/Nov/2025 10:52:46] "GET /js/ws.js HTTP/1.1" 200 -
+123.160.223.78 - - [14/Nov/2025 10:52:46] "GET /js/chat/share-module.js HTTP/1.1" 200 -
+123.160.223.79 - - [14/Nov/2025 10:52:46] "GET /js/chat.js HTTP/1.1" 200 -
+123.160.223.79 - - [14/Nov/2025 10:52:46] "GET /js/chat/thinking-flow.js HTTP/1.1" 200 -
+123.160.223.78 - - [14/Nov/2025 10:52:46] "GET /js/config.js HTTP/1.1" 200 -
+123.160.223.78 - - [14/Nov/2025 10:52:51] "GET /config.json?t=1763088771235 HTTP/1.1" 200 -
+123.160.223.78 - - [14/Nov/2025 10:52:53] code 404, message File not found
+123.160.223.78 - - [14/Nov/2025 10:52:53] "GET /favicon.ico HTTP/1.1" 404 -
+61.129.155.196 - - [14/Nov/2025 11:14:50] "GET / HTTP/1.0" 200 -
+61.129.155.196 - - [14/Nov/2025 11:14:52] "HEAD / HTTP/1.1" 200 -
+61.129.155.196 - - [14/Nov/2025 11:14:52] code 404, message File not found
+61.129.155.196 - - [14/Nov/2025 11:14:52] "GET /nmaplowercheck1763090092 HTTP/1.1" 404 -
+61.129.155.196 - - [14/Nov/2025 11:14:52] code 501, message Unsupported method ('POST')
+61.129.155.196 - - [14/Nov/2025 11:14:52] "POST /sdk HTTP/1.1" 501 -
+61.129.155.196 - - [14/Nov/2025 11:14:52] "GET / HTTP/1.0" 200 -
+61.129.155.196 - - [14/Nov/2025 11:14:52] code 404, message File not found
+61.129.155.196 - - [14/Nov/2025 11:14:52] "GET /HNAP1 HTTP/1.1" 404 -
+61.129.155.196 - - [14/Nov/2025 11:14:52] code 404, message File not found
+61.129.155.196 - - [14/Nov/2025 11:14:52] "GET /evox/about HTTP/1.1" 404 -
+61.129.155.196 - - [14/Nov/2025 11:15:02] code 400, message Bad request version ('=Ë\\x01¨+g÷\\x00®\\x13\\x02\\x13\\x03\\x13\\x01\\x00\\x05\\x00\\x16\\x003\\x009\\x005\\x00')
+61.129.155.196 - - [14/Nov/2025 11:15:02] "\x16\x03\x01\x02\x00\x01\x00\x01ü\x03\x03'S\x0fk'hy(¦ª5iÛ¿\x05=º\x13\x15ìÍ¦q\x9f\x9f\x0crD²éW\x8c S\x97»NÔ\x91\x17K½b\x910\x94\x87IË0\x9bùà»\x17*â\x0b=Ë\x01¨+g÷\x00®\x13\x02\x13\x03\x13\x01\x00\x05\x00\x16\x003\x009\x005\x00" 400 -
+61.129.155.196 - - [14/Nov/2025 11:15:02] "GET / HTTP/1.0" 200 -
+61.129.155.196 - - [14/Nov/2025 11:15:02] "GET / HTTP/1.1" 200 -
+198.235.24.239 - - [14/Nov/2025 11:35:49] "GET / HTTP/1.0" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('167.94.138.195', 44472)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+167.94.138.195 - - [14/Nov/2025 11:54:25] "GET / HTTP/1.1" 200 -
+167.94.138.195 - - [14/Nov/2025 11:54:34] code 400, message Bad request version ('À\\x14À')
+167.94.138.195 - - [14/Nov/2025 11:54:34] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03ûô]7\x0ef5*,ë®!\x83ÙÏÛÜ\\ÿ\x9aw'\x16ÿåT\x98\x86<\x8cmÑ Ñ!Dòh>\x96\x80¡Ú\x13Åý,O\x7fT37C~æ\x87É \x06c Üý#ú\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+167.94.138.195 - - [14/Nov/2025 11:54:36] "GET / HTTP/1.1" 200 -
+167.94.138.195 - - [14/Nov/2025 11:54:45] code 505, message Invalid HTTP version (2.0)
+167.94.138.195 - - [14/Nov/2025 11:54:45] "PRI * HTTP/2.0" 505 -
+167.94.138.195 - - [14/Nov/2025 11:54:46] code 404, message File not found
+167.94.138.195 - - [14/Nov/2025 11:54:46] "GET /favicon.ico HTTP/1.1" 404 -
+167.94.138.195 - - [14/Nov/2025 11:54:52] code 400, message Bad request version ('À\\x14À')
+167.94.138.195 - - [14/Nov/2025 11:54:52] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03"XÙõ\x95Il\x7f··Í¶/ß²\x8f«×³\\ø?p\x0b\x0f÷ÃtTOÀÄ c-ÐL=iÄ7ý\x98r\x9dÿÀ\x06ó ¹\x1d\x88¼\x1eh\x7f\x07\x00¸\x9c\x1aA\x06\x8c\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+167.94.138.195 - - [14/Nov/2025 11:54:53] code 404, message File not found
+167.94.138.195 - - [14/Nov/2025 11:54:53] "GET /security.txt HTTP/1.1" 404 -
+----------------------------------------
+Exception occurred during processing of request from ('162.142.125.215', 29600)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+162.142.125.215 - - [14/Nov/2025 12:42:12] code 400, message Bad request syntax ('\\x10\\x12\\x00\\x04MQTT\\x04\\x00\\x00')
+162.142.125.215 - - [14/Nov/2025 12:42:12] "\x10\x12\x00\x04MQTT\x04\x00\x00" 400 -
+----------------------------------------
+Exception occurred during processing of request from ('162.142.125.215', 15692)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+35.203.211.85 - - [14/Nov/2025 13:15:48] code 400, message Bad request version ('À\\x13À')
+35.203.211.85 - - [14/Nov/2025 13:15:48] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03¥§\x95Ø¹ \x9d\x1fV{ \x1fáToCQ\x02Ï_yçx\x0cÖ\x15\x9e\x13eE%\x94 *¯H\x1b\x7fLbYà\x00\x03ä\x9a\x19Y\x9b\x88[úØÇ\x9c«ûÇ\x11=Ñõm/ê\x00&À+À/À,À0Ì©Ì¨À\x09À\x13À" 400 -
+35.203.211.85 - - [14/Nov/2025 13:15:49] code 400, message Bad HTTP/0.9 request type ("\\x16\\x03\\x01\\x00Ê\\x01\\x00\\x00Æ\\x03\\x03q\\x91mñqXv\\x19Lqw\\x12%\\x10¹\\x10l8\\x18+ÁKK6Y½O\\x84\\x99¸y\\x9b\\x00\\x00hÌ\\x14Ì\\x13À/À+À0À,À\\x11À\\x07À'À#À\\x13À")
+35.203.211.85 - - [14/Nov/2025 13:15:49] "\x16\x03\x01\x00Ê\x01\x00\x00Æ\x03\x03q\x91mñqXv\x19Lqw\x12%\x10¹\x10l8\x18+ÁKK6Y½O\x84\x99¸y\x9b\x00\x00hÌ\x14Ì\x13À/À+À0À,À\x11À\x07À'À#À\x13À\x09À(À$À\x14À" 400 -
+176.32.195.85 - - [14/Nov/2025 13:25:27] "GET / HTTP/1.0" 200 -
+95.215.0.144 - - [14/Nov/2025 13:25:38] code 404, message File not found
+95.215.0.144 - - [14/Nov/2025 13:25:38] "GET /api/v1/users/search HTTP/1.1" 404 -
+95.215.0.144 - - [14/Nov/2025 13:26:07] code 404, message File not found
+95.215.0.144 - - [14/Nov/2025 13:26:07] "GET /api/v1/users/search HTTP/1.1" 404 -
+176.32.195.85 - - [14/Nov/2025 13:26:07] code 400, message Bad request version ('À\\x13À')
+176.32.195.85 - - [14/Nov/2025 13:26:07] "\x16\x03\x01\x05¨\x01\x00\x05¤\x03\x03\x02Q\x17\x8av\x91§\x95\x1b\x0dU7ÛpáY\x1f×\x96\x0d\x96Q\x83Þ\x01vB\x85\x94û3\x80 39\x00E¡P³\x84Ù\x00YùZÖ\x1bUnÉ]Ã?¼ñEªd  9-x\x10\x00\x1aÀ+À/À,À0Ì©Ì¨À\x09À\x13À" 400 -
+176.32.195.85 - - [14/Nov/2025 13:26:08] code 404, message File not found
+176.32.195.85 - - [14/Nov/2025 13:26:08] "GET /aaa9 HTTP/1.1" 404 -
+176.32.195.85 - - [14/Nov/2025 13:26:09] code 400, message Bad request syntax ('\\x16\\x03\\x01\\x05¨\\x01\\x00\\x05¤\\x03\\x03E]å$')
+176.32.195.85 - - [14/Nov/2025 13:26:09] "\x16\x03\x01\x05¨\x01\x00\x05¤\x03\x03E]å$" 400 -
+176.32.195.85 - - [14/Nov/2025 13:26:10] code 404, message File not found
+176.32.195.85 - - [14/Nov/2025 13:26:10] "GET /aab9 HTTP/1.1" 404 -
+123.56.163.240 - - [14/Nov/2025 13:35:27] code 400, message Bad request version ('ªª\\x13\\x01\\x13\\x02\\x13\\x03À+À/À,À0Ì©Ì¨À\\x13À\\x14\\x00\\x9c\\x00\\x9d\\x00/\\x005\\x01\\x00\\x00\\x7f\\x00\\x05\\x00\\x05\\x01\\x00\\x00\\x00\\x00\\x00')
+123.56.163.240 - - [14/Nov/2025 13:35:27] "\x16\x03\x01\x00ì\x01\x00\x00è\x03\x03\x84Ï(Y\x06q\x8fxz6cV\x01gC\x9e­Ú\x0d\x97W"\x11\x1e\x92QÆ+Ð7\x88E %°\x8a\x06l\x83^õXQÚLmav°3á$Ä\x19\x96|6}£KÈÐÙ\x84p\x00 ªª\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x00\x7f\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00" 400 -
+123.56.163.240 - - [14/Nov/2025 13:50:51] "GET / HTTP/1.1" 200 -
+123.56.163.240 - - [14/Nov/2025 13:51:21] code 404, message File not found
+123.56.163.240 - - [14/Nov/2025 13:51:21] "GET /favicon.ico HTTP/1.1" 404 -
+91.239.216.8 - - [14/Nov/2025 14:11:32] "GET / HTTP/1.1" 200 -
+147.185.132.27 - - [14/Nov/2025 14:34:01] "GET / HTTP/1.1" 200 -
+79.124.59.86 - - [14/Nov/2025 14:42:19] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+79.124.59.86 - - [14/Nov/2025 14:42:19] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+47.237.177.222 - - [14/Nov/2025 17:27:56] code 400, message Bad request syntax ('\\x05\\x01\\x00')
+47.237.177.222 - - [14/Nov/2025 17:27:56] "\x05\x01\x00" 400 -
+47.237.177.222 - - [14/Nov/2025 17:28:45] code 400, message Bad request syntax ('\\x04\\x01\\x00Pg)§ê\\x00')
+47.237.177.222 - - [14/Nov/2025 17:28:45] "\x04\x01\x00Pg)§ê\x00" 400 -
+3.143.33.63 - - [14/Nov/2025 17:28:47] "GET / HTTP/1.1" 200 -
+3.143.33.63 - - [14/Nov/2025 17:28:48] "GET / HTTP/1.1" 200 -
+47.237.177.222 - - [14/Nov/2025 17:30:55] code 404, message File not found
+47.237.177.222 - - [14/Nov/2025 17:30:55] "GET http://passport.baidu.com/ HTTP/1.1" 404 -
+3.143.33.63 - - [14/Nov/2025 17:31:03] code 400, message Bad request version ('À\\x14À')
+3.143.33.63 - - [14/Nov/2025 17:31:03] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03ÂÐ\x09ñÍîÙáÒ\x8fg~8O°u\x1aM£vØv\x85þìv\x07\x19\x84©\x96÷\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+3.143.33.63 - - [14/Nov/2025 17:31:40] code 400, message Bad request syntax ('SSH-2.0-Go')
+3.143.33.63 - - [14/Nov/2025 17:31:40] "SSH-2.0-Go" 400 -
+3.143.33.63 - - [14/Nov/2025 17:35:19] code 400, message Bad HTTP/0.9 request type ('\\x16\\x03\\x01\\x00{\\x01\\x00\\x00w\\x03\\x03úa£\\x18\\x98Þ\\x05>¡"Ö`F%hÐ\\x90L?K÷\\x80\\x84¤\\x90ªì\\x80R\\x8b½Ê\\x00\\x00\\x1aÀ/À+À\\x11À\\x07À\\x13À')
+3.143.33.63 - - [14/Nov/2025 17:35:19] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03úa£\x18\x98Þ\x05>¡"Ö`F%hÐ\x90L?K÷\x80\x84¤\x90ªì\x80R\x8b½Ê\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+8.219.209.185 - - [14/Nov/2025 21:52:24] code 404, message File not found
+8.219.209.185 - - [14/Nov/2025 21:52:24] "GET http://passport.baidu.com/ HTTP/1.1" 404 -
+8.219.209.185 - - [14/Nov/2025 21:52:46] code 400, message Bad request syntax ('\\x05\\x01\\x00')
+8.219.209.185 - - [14/Nov/2025 21:52:46] "\x05\x01\x00" 400 -
+8.219.209.185 - - [14/Nov/2025 21:53:24] code 400, message Bad request syntax ('\\x04\\x01\\x00Pg)§ê\\x00')
+8.219.209.185 - - [14/Nov/2025 21:53:24] "\x04\x01\x00Pg)§ê\x00" 400 -
+----------------------------------------
+Exception occurred during processing of request from ('8.219.209.185', 54132)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 414, in handle_one_request
+    if not self.parse_request():
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 323, in parse_request
+    self.send_error(
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+64.62.197.77 - - [14/Nov/2025 22:30:54] code 400, message Bad HTTP/0.9 request type ('\\x16\\x03\\x01\\x00{\\x01\\x00\\x00w\\x03\\x03<t\\x908iZi§\\x900Ûù')
+64.62.197.77 - - [14/Nov/2025 22:30:54] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03<t\x908iZi§\x900Ûù ÒV-â«»Q" 400 -
+172.232.232.10 - - [15/Nov/2025 03:55:44] "GET / HTTP/1.0" 200 -
+172.232.232.10 - - [15/Nov/2025 03:55:45] code 404, message File not found
+172.232.232.10 - - [15/Nov/2025 03:55:45] "GET /webui HTTP/1.1" 404 -
+172.232.232.10 - - [15/Nov/2025 03:55:45] "GET / HTTP/1.1" 200 -
+172.232.232.10 - - [15/Nov/2025 03:55:45] "GET / HTTP/1.1" 200 -
+172.232.232.10 - - [15/Nov/2025 03:55:46] "GET / HTTP/1.1" 200 -
+172.232.232.10 - - [15/Nov/2025 03:55:46] code 404, message File not found
+172.232.232.10 - - [15/Nov/2025 03:55:46] "GET /favicon.ico HTTP/1.1" 404 -
+172.232.232.10 - - [15/Nov/2025 03:55:46] code 404, message File not found
+172.232.232.10 - - [15/Nov/2025 03:55:46] "GET /owa/ HTTP/1.1" 404 -
+172.232.232.10 - - [15/Nov/2025 03:55:47] code 404, message File not found
+172.232.232.10 - - [15/Nov/2025 03:55:47] "GET /owa/ HTTP/1.1" 404 -
+172.232.232.10 - - [15/Nov/2025 03:55:55] code 400, message Bad request version ('kõà9-')
+172.232.232.10 - - [15/Nov/2025 03:55:55] "\x16\x03\x01\x02\x00\x01\x00\x01ü\x03\x03¶·ÉT\x9beë(¼\x9f\x86¢wÜîr\x85ç\x80Æ\x80\x8cì3|ðlL\x00Üx\x96 kõà9-" 400 -
+172.232.232.10 - - [15/Nov/2025 03:55:56] "GET / HTTP/1.0" 200 -
+172.232.232.10 - - [15/Nov/2025 03:55:56] "GET / HTTP/1.1" 200 -
+198.235.24.96 - - [15/Nov/2025 04:03:23] "GET / HTTP/1.0" 200 -
+64.226.107.171 - - [15/Nov/2025 04:11:55] code 400, message Bad request syntax ('SSH-2.0-OpenSSH')
+64.226.107.171 - - [15/Nov/2025 04:11:55] "SSH-2.0-OpenSSH" 400 -
+194.0.234.12 - - [15/Nov/2025 04:21:49] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+194.0.234.12 - - [15/Nov/2025 04:21:49] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+18.207.222.36 - - [15/Nov/2025 04:58:30] "GET / HTTP/1.1" 200 -
+20.169.104.204 - - [15/Nov/2025 06:31:03] "GET / HTTP/1.1" 200 -
+20.169.104.204 - - [15/Nov/2025 06:31:03] code 400, message Bad request syntax ('MGLNDD_118.145.176.140_3000')
+20.169.104.204 - - [15/Nov/2025 06:31:03] "MGLNDD_118.145.176.140_3000" 400 -
+139.155.128.83 - - [15/Nov/2025 07:59:06] code 400, message Bad request version ('ºº\\x13\\x01\\x13\\x02\\x13\\x03À+À/À,À0Ì©Ì¨À\\x13À\\x14\\x00\\x9c\\x00\\x9d\\x00/\\x005\\x01\\x00\\x00\\x7f\\x00\\x05\\x00\\x05\\x01\\x00\\x00\\x00\\x00\\x00')
+139.155.128.83 - - [15/Nov/2025 07:59:06] "\x16\x03\x01\x00ì\x01\x00\x00è\x03\x03xúÑ¾m\x7fÂúL7&âñ\x8ceD\x09\x8b?\x8bµx¼lwµÓYÏ\x90\x16ø .ÞpbÃs\x7f\x16ß|\x0fðÔF\x03\x0e\x8b\x8d\x10û\x04\x8d\x9c\x1a\x98hE@2`ëz\x00 ºº\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x00\x7f\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00" 400 -
+139.155.128.83 - - [15/Nov/2025 08:15:02] "GET / HTTP/1.1" 200 -
+139.155.128.83 - - [15/Nov/2025 08:17:08] code 404, message File not found
+139.155.128.83 - - [15/Nov/2025 08:17:08] "GET /favicon.ico HTTP/1.1" 404 -
+198.235.24.211 - - [15/Nov/2025 10:17:11] "GET / HTTP/1.1" 200 -
+66.132.153.118 - - [15/Nov/2025 13:48:43] code 400, message Bad request version ('À\\x14À')
+66.132.153.118 - - [15/Nov/2025 13:48:43] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03SÅýÕJd²°gß\x80\x01\x9e>]À£e\x9c  »dü§\x10Ü\x95"LÄÃ XÊM7#6x­\x97á\x8d\x12 m·AgLM\x03N9°\x97¶µ²µºê\x90\x09\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+66.132.153.118 - - [15/Nov/2025 13:48:44] "GET / HTTP/1.1" 200 -
+66.132.153.118 - - [15/Nov/2025 13:48:45] code 505, message Invalid HTTP version (2.0)
+66.132.153.118 - - [15/Nov/2025 13:48:45] "PRI * HTTP/2.0" 505 -
+66.132.153.118 - - [15/Nov/2025 13:48:45] code 404, message File not found
+66.132.153.118 - - [15/Nov/2025 13:48:45] "GET /favicon.ico HTTP/1.1" 404 -
+66.132.153.118 - - [15/Nov/2025 13:49:25] code 400, message Bad request version ('À\\x14À')
+66.132.153.118 - - [15/Nov/2025 13:49:25] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03£o\x03w×5s©jp½ôÓ!d¿7]ÂÝ\x80\x95?\x81\x98\x9f£©Nú\x8a} \x8b¹E\x0dÀ\x91\x8bÑ\x7f\x99ü\x1b4P\x98ì\x11½°)\x10\x10\x9aõÕ è1\x91éèa\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+66.132.153.118 - - [15/Nov/2025 13:49:26] code 404, message File not found
+66.132.153.118 - - [15/Nov/2025 13:49:26] "GET /sitemap.xml HTTP/1.1" 404 -
+91.239.216.8 - - [15/Nov/2025 14:53:11] "GET / HTTP/1.1" 200 -
+91.239.216.8 - - [15/Nov/2025 14:53:11] code 400, message Bad request syntax ('1111\\x88\\x00\\x00\\x00\\x01\\x01\\x00\\x00\\x00%\\xad\\x11>')
+91.239.216.8 - - [15/Nov/2025 14:53:11] "1111\x88\x00\x00\x00\x01\x01\x00\x00\x00%­\x11>" 400 -
+91.239.216.8 - - [15/Nov/2025 14:53:11] code 400, message Bad request version ('encoding="UTF-8"?>')
+91.239.216.8 - - [15/Nov/2025 14:53:11] "1111\x0c\x01\x00\x00\x04\x00\x00\x01\x1b\x09\x00\x00\x02\x01\x00\x00ü\x00\x00\x00admin\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00queryBasicCfg\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00<?xml version="1.0" encoding="UTF-8"?>" 400 -
+185.246.128.192 - - [15/Nov/2025 15:53:58] code 404, message File not found
+185.246.128.192 - - [15/Nov/2025 15:53:58] "GET /rootDesc.xml HTTP/1.0" 404 -
+185.246.128.192 - - [15/Nov/2025 15:53:58] code 404, message File not found
+185.246.128.192 - - [15/Nov/2025 15:53:58] "GET /rootDesc.xml HTTP/1.0" 404 -
+64.62.156.182 - - [15/Nov/2025 16:37:38] code 400, message Bad request version ('À\\x14À')
+64.62.156.182 - - [15/Nov/2025 16:37:38] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03¹\x1eG<å¾´LØ9\x8aM¶Ïã\x88½1[/íe\x10ÿ×\x00ðbµ=\x1fó\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+3.131.215.38 - - [15/Nov/2025 18:24:16] "GET / HTTP/1.1" 200 -
+3.131.215.38 - - [15/Nov/2025 18:26:42] "GET / HTTP/1.1" 200 -
+3.131.215.38 - - [15/Nov/2025 18:27:16] code 400, message Bad request version ('À\\x14À')
+3.131.215.38 - - [15/Nov/2025 18:27:16] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03\\§UåÞ[ªü \x82\x8fmºTdÏe1;£g/\x0do\x7f\x1euv\x0b¬\x8aú\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+3.131.215.38 - - [15/Nov/2025 18:29:29] code 400, message Bad request syntax ('SSH-2.0-Go')
+3.131.215.38 - - [15/Nov/2025 18:29:29] "SSH-2.0-Go" 400 -
+3.131.215.38 - - [15/Nov/2025 18:30:02] code 400, message Bad request version ('À\\x14À')
+3.131.215.38 - - [15/Nov/2025 18:30:02] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03¥¯2Å\x0eçY\x9at&8a\x09_pQ\x1b¢àÑ/FÆ\x847Ú¨¿~4\x15!\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+68.183.200.3 - - [15/Nov/2025 19:24:30] code 400, message Bad request version ('À\\x14À')
+68.183.200.3 - - [15/Nov/2025 19:24:30] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03É\x06=Oæ\x92`½TÞ´£©á·\x1d®\x97þu;\x012ç1L\x090\x96þ\x8cn\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+68.183.200.3 - - [15/Nov/2025 19:24:31] code 400, message Bad request version ('À\\x14À')
+68.183.200.3 - - [15/Nov/2025 19:24:31] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03\x86Ð_fü/\x932YG\x1fNõñ\x0dEö\x06IÒÞ\x8f\x83\x08d»¢T¾\x16¯<\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+68.183.200.3 - - [15/Nov/2025 19:24:31] "GET / HTTP/1.1" 200 -
+64.62.156.108 - - [15/Nov/2025 21:29:39] "GET / HTTP/1.1" 200 -
+64.62.156.115 - - [15/Nov/2025 21:29:56] code 404, message File not found
+64.62.156.115 - - [15/Nov/2025 21:29:56] "GET /favicon.ico HTTP/1.1" 404 -
+147.185.132.249 - - [16/Nov/2025 02:17:29] "GET / HTTP/1.1" 200 -
+23.23.43.140 - - [16/Nov/2025 04:49:40] "GET / HTTP/1.1" 200 -
+205.210.31.47 - - [16/Nov/2025 06:52:35] "GET / HTTP/1.0" 200 -
+194.0.234.12 - - [16/Nov/2025 09:37:53] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+194.0.234.12 - - [16/Nov/2025 09:37:53] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+205.210.31.245 - - [16/Nov/2025 09:43:26] code 404, message File not found
+205.210.31.245 - - [16/Nov/2025 09:43:26] "GET /.well-known/security.txt HTTP/1.1" 404 -
+64.62.197.122 - - [16/Nov/2025 10:40:39] code 400, message Bad request version ('À\\x14À')
+64.62.197.122 - - [16/Nov/2025 10:40:39] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03â×ÇT$ !wÖYÇN»\x9a¿\x9cÜqÀ«Fe5øÛõÅ\x8a\x04 ¦ª\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+194.0.234.12 - - [16/Nov/2025 11:17:19] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+194.0.234.12 - - [16/Nov/2025 11:17:19] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+178.159.37.112 - - [16/Nov/2025 11:18:08] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+178.159.37.112 - - [16/Nov/2025 11:18:08] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+172.202.117.179 - - [16/Nov/2025 12:51:50] "GET / HTTP/1.1" 200 -
+172.202.117.179 - - [16/Nov/2025 12:51:50] code 400, message Bad request syntax ('MGLNDD_118.145.176.140_3000')
+172.202.117.179 - - [16/Nov/2025 12:51:50] "MGLNDD_118.145.176.140_3000" 400 -
+178.159.37.112 - - [16/Nov/2025 13:59:39] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+178.159.37.112 - - [16/Nov/2025 13:59:39] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+79.124.59.86 - - [16/Nov/2025 14:27:47] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+79.124.59.86 - - [16/Nov/2025 14:27:47] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+176.65.148.51 - - [16/Nov/2025 14:28:37] code 400, message Bad request version ('encoding="UTF-8"?>')
+176.65.148.51 - - [16/Nov/2025 14:28:37] "1111\x0c\x01\x00\x00\x04\x00\x00\x01\x1b\x09\x00\x00\x02\x01\x00\x00ü\x00\x00\x00admin\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00queryBasicCfg\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00<?xml version="1.0" encoding="UTF-8"?>" 400 -
+176.65.148.51 - - [16/Nov/2025 14:28:37] code 400, message Bad request syntax ('1111\\x88\\x00\\x00\\x00\\x01\\x01\\x00\\x00\\x00%\\xad\\x11>')
+176.65.148.51 - - [16/Nov/2025 14:28:37] "1111\x88\x00\x00\x00\x01\x01\x00\x00\x00%­\x11>" 400 -
+176.65.148.51 - - [16/Nov/2025 14:28:38] "GET / HTTP/1.1" 200 -
+167.94.138.115 - - [16/Nov/2025 15:24:17] code 400, message Bad request version ('À\\x14À')
+167.94.138.115 - - [16/Nov/2025 15:24:17] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03ù\x8cS\x1e­Í\x0dè\x8b\x09É~\x1a Å`\x0bãV¹Éwù=§u\x17\x94ßp\x01o \x8b\x86,Ò­\x9e\x1fÌö#\x02ð%\\<U\x05\x918Ã<\x1bºÔ©Za\x17ÂÄ£\x07\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+167.94.138.115 - - [16/Nov/2025 15:24:18] "GET / HTTP/1.1" 200 -
+167.94.138.115 - - [16/Nov/2025 15:24:20] code 505, message Invalid HTTP version (2.0)
+167.94.138.115 - - [16/Nov/2025 15:24:20] "PRI * HTTP/2.0" 505 -
+167.94.138.115 - - [16/Nov/2025 15:24:23] code 404, message File not found
+167.94.138.115 - - [16/Nov/2025 15:24:23] "GET /favicon.ico HTTP/1.1" 404 -
+167.94.138.115 - - [16/Nov/2025 15:24:41] code 400, message Bad request version ('À\\x14À')
+167.94.138.115 - - [16/Nov/2025 15:24:41] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03Kf\\\x96\x96\x1c]DùQt¾zîì¢öB·zËdõÐ"Ý â65×K þuECU¼\x13\x0e]½WaÊæ\x08\x10´Ä¬\x85²YçIDà\x95 &{BL\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+167.94.138.115 - - [16/Nov/2025 15:24:43] code 404, message File not found
+167.94.138.115 - - [16/Nov/2025 15:24:43] "GET /security.txt HTTP/1.1" 404 -
+20.150.192.39 - - [16/Nov/2025 19:37:50] "GET / HTTP/1.1" 200 -
+20.150.192.39 - - [16/Nov/2025 19:37:51] code 400, message Bad request syntax ('MGLNDD_118.145.176.140_3000')
+20.150.192.39 - - [16/Nov/2025 19:37:51] "MGLNDD_118.145.176.140_3000" 400 -
+3.143.33.63 - - [16/Nov/2025 19:44:52] "GET / HTTP/1.1" 200 -
+3.143.33.63 - - [16/Nov/2025 19:46:40] "GET / HTTP/1.1" 200 -
+3.143.33.63 - - [16/Nov/2025 19:47:00] code 400, message Bad request version ('À\\x14À')
+3.143.33.63 - - [16/Nov/2025 19:47:00] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03WÕÑÌ#©Ã¿:\x93ÝÛl\x1b :c\\ßq3\x06JË\x84½ã&|Ô\x88f\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+3.143.33.63 - - [16/Nov/2025 19:48:49] code 400, message Bad request syntax ('SSH-2.0-Go')
+3.143.33.63 - - [16/Nov/2025 19:48:49] "SSH-2.0-Go" 400 -
+3.143.33.63 - - [16/Nov/2025 19:50:42] code 400, message Bad request version ('À\\x14À')
+3.143.33.63 - - [16/Nov/2025 19:50:42] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03õ3*×ÊbÿÖî4ÙZËQíä\x8bütgÇuÂ6\x0bZ'uTÐ\x12þ\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+64.62.156.142 - - [16/Nov/2025 21:34:33] "GET / HTTP/1.1" 200 -
+64.62.156.146 - - [16/Nov/2025 21:34:51] code 404, message File not found
+64.62.156.146 - - [16/Nov/2025 21:34:51] "GET /favicon.ico HTTP/1.1" 404 -
+137.184.125.33 - - [16/Nov/2025 23:35:11] "GET / HTTP/1.1" 200 -
+137.184.125.33 - - [16/Nov/2025 23:35:12] code 404, message File not found
+137.184.125.33 - - [16/Nov/2025 23:35:12] "GET /favicon.ico HTTP/1.1" 404 -
+79.124.59.86 - - [17/Nov/2025 06:27:57] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+79.124.59.86 - - [17/Nov/2025 06:27:57] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+----------------------------------------
+Exception occurred during processing of request from ('199.45.155.87', 57050)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+199.45.155.87 - - [17/Nov/2025 10:31:04] "GET / HTTP/1.1" 200 -
+199.45.155.87 - - [17/Nov/2025 10:31:10] code 400, message Bad request version ('À\\x14À')
+199.45.155.87 - - [17/Nov/2025 10:31:10] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03êSÐïnÃ\x8dÝGÿ¦î¸^\x15Tð\x87Â}\x9eÑo\x98×\x03[¹¸qVL þ\x94\x10\x1e?âj¬\x0b<_3Ç\x9av\x9c9¦\x9b\x95\x99,ùÔ©\x84®}\x92\x81\\\x1b\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+199.45.155.87 - - [17/Nov/2025 10:31:13] "GET / HTTP/1.1" 200 -
+199.45.155.87 - - [17/Nov/2025 10:31:15] code 505, message Invalid HTTP version (2.0)
+199.45.155.87 - - [17/Nov/2025 10:31:15] "PRI * HTTP/2.0" 505 -
+199.45.155.87 - - [17/Nov/2025 10:31:16] code 404, message File not found
+199.45.155.87 - - [17/Nov/2025 10:31:16] "GET /favicon.ico HTTP/1.1" 404 -
+199.45.155.87 - - [17/Nov/2025 10:31:20] code 400, message Bad request version ('À\\x14À')
+199.45.155.87 - - [17/Nov/2025 10:31:20] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x036\x0d\x8e4c?¹i4\x1f« þÌBÌY&\x05H\x95«æ\x98 \x87jZ®¡_\x8d \x186\x92\x95!Qý«QÑ\x9d\x18ê\x18QNI\x09\x8dÞ_C\x97: $\x1a\x92\x990Ô¥\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+199.45.155.87 - - [17/Nov/2025 10:31:23] code 404, message File not found
+199.45.155.87 - - [17/Nov/2025 10:31:23] "GET /login HTTP/1.1" 404 -
+198.235.24.224 - - [17/Nov/2025 15:26:40] "GET / HTTP/1.0" 200 -
+64.62.197.122 - - [17/Nov/2025 16:34:36] code 400, message Bad request version ('À\\x14À')
+64.62.197.122 - - [17/Nov/2025 16:34:36] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03Y\x0bMÔrÂMà³¶ÍÑ`ì=u\x84\x04À\x03ê?¢â\x80\x8dµÜã\x13®n\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+198.235.24.214 - - [17/Nov/2025 17:09:40] "GET / HTTP/1.1" 200 -
+85.208.84.67 - - [17/Nov/2025 17:59:28] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+85.208.84.67 - - [17/Nov/2025 17:59:28] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+3.137.73.221 - - [17/Nov/2025 19:15:50] "GET / HTTP/1.1" 200 -
+3.137.73.221 - - [17/Nov/2025 19:18:05] "GET / HTTP/1.1" 200 -
+3.137.73.221 - - [17/Nov/2025 19:20:02] code 400, message Bad HTTP/0.9 request type ('\\x16\\x03\\x01\\x00{\\x01\\x00\\x00w\\x03\\x03¾p¼QS¸ò²%\\x05còËm§Aº:¦c\\xadL$\\x06©\\x8eòøIÕM¬\\x00\\x00\\x1aÀ/À+À\\x11À\\x07À\\x13À')
+3.137.73.221 - - [17/Nov/2025 19:20:02] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03¾p¼QS¸ò²%\x05còËm§Aº:¦c­L$\x06©\x8eòøIÕM¬\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+3.137.73.221 - - [17/Nov/2025 19:21:58] code 400, message Bad request syntax ('SSH-2.0-Go')
+3.137.73.221 - - [17/Nov/2025 19:21:58] "SSH-2.0-Go" 400 -
+3.137.73.221 - - [17/Nov/2025 19:23:50] code 400, message Bad HTTP/0.9 request type ('\\x16\\x03\\x01\\x00{\\x01\\x00\\x00w\\x03\\x03\\x93K\\x99#½\\x02IÎ\\\\9éÐ\\x87k\\x03\\x9aÚ\\x16Õ)ëÉ]\\x9aÁé\\x01\\x9fD\\x92A\\x01\\x00\\x00\\x1aÀ/À+À\\x11À\\x07À\\x13À')
+3.137.73.221 - - [17/Nov/2025 19:23:50] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03\x93K\x99#½\x02IÎ\\9éÐ\x87k\x03\x9aÚ\x16Õ)ëÉ]\x9aÁé\x01\x9fD\x92A\x01\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+50.17.112.143 - - [18/Nov/2025 01:04:28] "GET / HTTP/1.1" 200 -
+74.249.192.245 - - [18/Nov/2025 01:11:47] "GET / HTTP/1.1" 200 -
+74.249.192.245 - - [18/Nov/2025 01:11:47] code 400, message Bad request syntax ('MGLNDD_118.145.176.140_3000')
+74.249.192.245 - - [18/Nov/2025 01:11:47] "MGLNDD_118.145.176.140_3000" 400 -
+134.122.87.213 - - [18/Nov/2025 02:06:46] code 400, message Bad request syntax ('SSH-2.0-OpenSSH')
+134.122.87.213 - - [18/Nov/2025 02:06:46] "SSH-2.0-OpenSSH" 400 -
+152.32.204.21 - - [18/Nov/2025 05:22:07] code 400, message Bad request version ('\\x00\\x9eÌ¨Ìª\\x003\\x00=\\x00\\x16À')
+152.32.204.21 - - [18/Nov/2025 05:22:07] "\x16\x03\x01\x01\x17\x01\x00\x01\x13\x03\x03.E\x15@°|¸9Ý@\x90^\x0f»ç\x9e&¹ÐÓ\x13\x85Kº`2x!§G­ó ¿¤\x02Ê,;î)\x17\x1c\x89d¯Wõäü\x04æÀ±dc\x0e¸\x0c\x1b\x99\x98v\x88¸\x004Ì¨Ì©À/À0À+À,À\x09\x00\x9eÌ¨Ìª\x003\x00=\x00\x16À" 400 -
+152.32.204.21 - - [18/Nov/2025 05:22:17] "GET / HTTP/1.1" 200 -
+152.32.204.21 - - [18/Nov/2025 05:22:18] code 404, message File not found
+152.32.204.21 - - [18/Nov/2025 05:22:18] "GET /favicon.ico HTTP/1.1" 404 -
+152.32.204.21 - - [18/Nov/2025 05:22:19] code 404, message File not found
+152.32.204.21 - - [18/Nov/2025 05:22:19] "GET /robots.txt HTTP/1.1" 404 -
+152.32.204.21 - - [18/Nov/2025 05:22:19] code 404, message File not found
+152.32.204.21 - - [18/Nov/2025 05:22:19] "GET /sitemap.xml HTTP/1.1" 404 -
+152.32.204.21 - - [18/Nov/2025 05:22:20] "GET /js/chat/thinking-flow.js HTTP/1.1" 200 -
+152.32.204.21 - - [18/Nov/2025 05:22:20] "GET /js/chat.js HTTP/1.1" 200 -
+152.32.204.21 - - [18/Nov/2025 05:22:20] "GET /js/config.js HTTP/1.1" 200 -
+152.32.204.21 - - [18/Nov/2025 05:22:20] "GET /js/chat/share-module.js HTTP/1.1" 200 -
+152.32.204.21 - - [18/Nov/2025 05:22:21] "GET /js/ws.js HTTP/1.1" 200 -
+152.32.204.21 - - [18/Nov/2025 05:22:22] "GET /config.json HTTP/1.1" 200 -
+205.210.31.174 - - [18/Nov/2025 08:00:16] "GET / HTTP/1.1" 200 -
+185.246.128.192 - - [18/Nov/2025 09:18:55] code 404, message File not found
+185.246.128.192 - - [18/Nov/2025 09:18:55] "GET /rootDesc.xml HTTP/1.0" 404 -
+185.246.128.192 - - [18/Nov/2025 09:18:55] code 404, message File not found
+185.246.128.192 - - [18/Nov/2025 09:18:55] "GET /rootDesc.xml HTTP/1.0" 404 -
+----------------------------------------
+Exception occurred during processing of request from ('123.160.221.137', 58540)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+123.160.221.137 - - [18/Nov/2025 09:27:49] code 400, message Bad request version ('À\\x13À')
+123.160.221.137 - - [18/Nov/2025 09:27:49] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03I\x06²ù¼\x99iÀYûøºe-\x83Ud]\x0e\x8d·b8´gÆÝ9dZ8f gÁ\x81i³öòË°©\x19NÖ½\x95g|püé<Z¡\x90T·é¥8'O;\x00&À+À/À,À0Ì©Ì¨À\x09À\x13À" 400 -
+123.160.221.137 - - [18/Nov/2025 09:27:59] "GET / HTTP/1.1" 200 -
+113.141.83.37 - - [18/Nov/2025 09:28:29] "GET / HTTP/1.1" 200 -
+113.141.83.37 - - [18/Nov/2025 09:28:29] "GET / HTTP/1.1" 200 -
+113.141.83.37 - - [18/Nov/2025 09:28:29] "GET /js/chat.js HTTP/1.1" 200 -
+113.141.83.37 - - [18/Nov/2025 09:28:29] "GET /js/chat/thinking-flow.js HTTP/1.1" 200 -
+113.141.83.37 - - [18/Nov/2025 09:28:29] "GET /js/config.js HTTP/1.1" 200 -
+113.141.83.37 - - [18/Nov/2025 09:28:29] "GET /js/ws.js HTTP/1.1" 200 -
+113.141.83.37 - - [18/Nov/2025 09:28:29] "GET /js/chat/share-module.js HTTP/1.1" 200 -
+113.141.83.37 - - [18/Nov/2025 09:28:30] "GET /config.json?t=1763429310118 HTTP/1.1" 200 -
+113.141.83.37 - - [18/Nov/2025 09:28:33] code 404, message File not found
+113.141.83.37 - - [18/Nov/2025 09:28:33] "GET /favicon.ico HTTP/1.1" 404 -
+205.210.31.176 - - [18/Nov/2025 12:09:02] "GET / HTTP/1.0" 200 -
+162.142.125.209 - - [18/Nov/2025 12:15:54] code 400, message Bad request version ('À\\x14À')
+162.142.125.209 - - [18/Nov/2025 12:15:54] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03ÎÞ\x1b»î¨1\x09LÖs>»ÒV~\x9bÌ]¸\x85y~jâéÏä\x1aÑÀD )Ô¢ f\x19§XÅ½.¶4s\x170\x02¢4Ý?Ç9,M\x83'¸?¿ÃP\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+162.142.125.209 - - [18/Nov/2025 12:15:57] "GET / HTTP/1.1" 200 -
+162.142.125.209 - - [18/Nov/2025 12:16:01] code 505, message Invalid HTTP version (2.0)
+162.142.125.209 - - [18/Nov/2025 12:16:01] "PRI * HTTP/2.0" 505 -
+162.142.125.209 - - [18/Nov/2025 12:16:07] code 404, message File not found
+162.142.125.209 - - [18/Nov/2025 12:16:07] "GET /favicon.ico HTTP/1.1" 404 -
+162.142.125.209 - - [18/Nov/2025 12:16:39] code 400, message Bad request version ('À\\x14À')
+162.142.125.209 - - [18/Nov/2025 12:16:39] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03\x09`ó/3\x91º^Ù¥\x9aM\x98\x8dÃYHæ­fäÉ*ØÛE _Îg\x88\x9e Î\x98^CY³\x88~T÷ËïÅ\x1cJU¨KøF* K'ìºiw\x94¥Ï¥\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+162.142.125.209 - - [18/Nov/2025 12:16:41] code 404, message File not found
+162.142.125.209 - - [18/Nov/2025 12:16:41] "GET /sitemap.xml HTTP/1.1" 404 -
+64.62.156.212 - - [18/Nov/2025 12:37:45] "GET / HTTP/1.1" 200 -
+64.62.156.213 - - [18/Nov/2025 12:38:03] code 404, message File not found
+64.62.156.213 - - [18/Nov/2025 12:38:03] "GET /favicon.ico HTTP/1.1" 404 -
+88.214.50.41 - - [18/Nov/2025 12:51:49] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+88.214.50.41 - - [18/Nov/2025 12:51:49] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+88.214.50.41 - - [18/Nov/2025 14:50:39] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+88.214.50.41 - - [18/Nov/2025 14:50:39] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+209.38.64.48 - - [18/Nov/2025 15:02:00] code 400, message Bad request version ('i¥jä\\x90\\x9f¶Ùë\\x9d/|\\x80aÔf\\x06±')
+209.38.64.48 - - [18/Nov/2025 15:02:00] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03ùJ\x0d=É\x90ç\x85i¥jä\x90\x9f¶Ùë\x9d/|\x80aÔf\x06±" 400 -
+209.38.64.48 - - [18/Nov/2025 15:02:00] code 400, message Bad request version ('À\\x14À')
+209.38.64.48 - - [18/Nov/2025 15:02:00] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03ÂÍj\x1d¶\x8etv¨ëMTùh#ío\x88pÕTw\x86do]m\x96\x0b\x06\x98\x0e\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+209.38.64.48 - - [18/Nov/2025 15:02:01] "GET / HTTP/1.1" 200 -
+176.65.149.159 - - [18/Nov/2025 15:39:17] code 400, message Bad request syntax ('1111\\x88\\x00\\x00\\x00\\x01\\x01\\x00\\x00\\x00%\\xad\\x11>')
+176.65.149.159 - - [18/Nov/2025 15:39:17] "1111\x88\x00\x00\x00\x01\x01\x00\x00\x00%­\x11>" 400 -
+176.65.149.159 - - [18/Nov/2025 15:39:17] code 400, message Bad request version ('encoding="UTF-8"?>')
+176.65.149.159 - - [18/Nov/2025 15:39:17] "1111\x0c\x01\x00\x00\x04\x00\x00\x01\x1b\x09\x00\x00\x02\x01\x00\x00ü\x00\x00\x00admin\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00queryBasicCfg\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00<?xml version="1.0" encoding="UTF-8"?>" 400 -
+176.65.149.159 - - [18/Nov/2025 15:39:17] "GET / HTTP/1.1" 200 -
+64.62.156.142 - - [18/Nov/2025 19:31:31] code 400, message Bad request version ('À\\x14À')
+64.62.156.142 - - [18/Nov/2025 19:31:31] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03÷Ö:è\x17Ç\x9bÜÇ3\x11´¡Â\\r\x1f÷½\x87¦n\x0cçî'Ïå\x07\x96\x8dÛ\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+3.134.148.59 - - [18/Nov/2025 19:49:04] "GET / HTTP/1.1" 200 -
+3.134.148.59 - - [18/Nov/2025 19:50:27] "GET / HTTP/1.1" 200 -
+3.134.148.59 - - [18/Nov/2025 19:52:19] code 400, message Bad request version ('À\\x14À')
+3.134.148.59 - - [18/Nov/2025 19:52:19] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03yV\x85©Æ\x1bu\x81|2Ä\x115Î\x0dZ\x7fû\x96²­Ô3v\x84dØ\x0c\x11·õ,\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+3.134.148.59 - - [18/Nov/2025 19:53:56] code 400, message Bad request syntax ('SSH-2.0-Go')
+3.134.148.59 - - [18/Nov/2025 19:53:56] "SSH-2.0-Go" 400 -
+3.134.148.59 - - [18/Nov/2025 19:55:38] code 400, message Bad request version ('À\\x14À')
+3.134.148.59 - - [18/Nov/2025 19:55:38] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03m\x01\x85\x83\x8b[ù\x09ÓÉ\x10ð\x8dÌ-ÈÚn èMD¸Å»qâv\x1c»\x15[\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+----------------------------------------
+Exception occurred during processing of request from ('45.134.26.20', 64615)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+47.237.177.222 - - [19/Nov/2025 01:23:54] code 404, message File not found
+47.237.177.222 - - [19/Nov/2025 01:23:54] "GET http://passport.baidu.com/ HTTP/1.1" 404 -
+47.237.177.222 - - [19/Nov/2025 01:28:24] code 400, message Bad request syntax ('\\x05\\x01\\x00')
+47.237.177.222 - - [19/Nov/2025 01:28:24] "\x05\x01\x00" 400 -
+----------------------------------------
+Exception occurred during processing of request from ('47.237.177.222', 58296)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 414, in handle_one_request
+    if not self.parse_request():
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 323, in parse_request
+    self.send_error(
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+47.237.177.222 - - [19/Nov/2025 01:28:26] code 400, message Bad request syntax ('\\x04\\x01\\x00Pg)§ê\\x00')
+47.237.177.222 - - [19/Nov/2025 01:28:26] "\x04\x01\x00Pg)§ê\x00" 400 -
+205.210.31.254 - - [19/Nov/2025 02:57:38] "GET / HTTP/1.1" 200 -
+50.19.32.47 - - [19/Nov/2025 04:50:51] "GET / HTTP/1.1" 200 -
+45.142.154.115 - - [19/Nov/2025 05:51:30] "GET / HTTP/1.1" 200 -
+45.142.154.115 - - [19/Nov/2025 05:51:30] "GET / HTTP/1.1" 200 -
+45.142.154.115 - - [19/Nov/2025 05:51:31] code 404, message File not found
+45.142.154.115 - - [19/Nov/2025 05:51:31] "GET /favicon.ico HTTP/1.1" 404 -
+45.142.154.115 - - [19/Nov/2025 05:51:31] "GET /js/config.js HTTP/1.1" 200 -
+45.142.154.115 - - [19/Nov/2025 05:51:31] "GET /js/chat/thinking-flow.js HTTP/1.1" 200 -
+45.142.154.115 - - [19/Nov/2025 05:51:32] "GET /js/chat.js HTTP/1.1" 200 -
+176.65.149.159 - - [19/Nov/2025 05:57:33] code 400, message Bad request version ('encoding="UTF-8"?>')
+176.65.149.159 - - [19/Nov/2025 05:57:33] "1111\x0c\x01\x00\x00\x04\x00\x00\x01\x1b\x09\x00\x00\x02\x01\x00\x00ü\x00\x00\x00admin\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00queryBasicCfg\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00<?xml version="1.0" encoding="UTF-8"?>" 400 -
+176.65.149.159 - - [19/Nov/2025 05:57:33] code 400, message Bad request syntax ('1111\\x88\\x00\\x00\\x00\\x01\\x01\\x00\\x00\\x00%\\xad\\x11>')
+176.65.149.159 - - [19/Nov/2025 05:57:33] "1111\x88\x00\x00\x00\x01\x01\x00\x00\x00%­\x11>" 400 -
+176.65.149.159 - - [19/Nov/2025 05:57:33] "GET / HTTP/1.1" 200 -
+176.65.149.159 - - [19/Nov/2025 05:57:33] code 400, message Bad request version ('À\\x13À')
+176.65.149.159 - - [19/Nov/2025 05:57:33] "\x16\x03\x01\x05¬\x01\x00\x05¨\x03\x03\x18@Ì\x89»Wv0¿5¯É8\x17ù[\x0d617·o@\x11¯\x9dí-kTTD îÓ\x0f{è0µ9¡uå\x96g\x01Á´ÿX\x99ÛSù\x13Õ) T\x0bèÜ\x04&\x00\x1aÀ+À/À,À0Ì©Ì¨À\x09À\x13À" 400 -
+176.65.149.159 - - [19/Nov/2025 05:57:33] code 404, message File not found
+176.65.149.159 - - [19/Nov/2025 05:57:33] "GET /index.htm HTTP/1.1" 404 -
+20.65.194.105 - - [19/Nov/2025 07:13:47] "GET / HTTP/1.1" 200 -
+20.65.194.105 - - [19/Nov/2025 07:13:47] code 400, message Bad request syntax ('MGLNDD_118.145.176.140_3000')
+20.65.194.105 - - [19/Nov/2025 07:13:47] "MGLNDD_118.145.176.140_3000" 400 -
+113.89.232.51 - - [19/Nov/2025 10:05:45] "GET / HTTP/1.1" 304 -
+113.89.232.51 - - [19/Nov/2025 10:05:45] "GET /css/style.css HTTP/1.1" 200 -
+113.89.232.51 - - [19/Nov/2025 10:05:45] "GET /js/config.js HTTP/1.1" 304 -
+113.89.232.51 - - [19/Nov/2025 10:05:45] "GET /js/ws.js HTTP/1.1" 304 -
+113.89.232.51 - - [19/Nov/2025 10:05:45] "GET /js/chat/thinking-flow.js HTTP/1.1" 200 -
+113.89.232.51 - - [19/Nov/2025 10:05:45] "GET /js/chat/share-module.js HTTP/1.1" 304 -
+113.89.232.51 - - [19/Nov/2025 10:05:45] "GET /js/chat.js HTTP/1.1" 200 -
+113.89.232.51 - - [19/Nov/2025 10:05:46] "GET /config.json?t=1763517946231 HTTP/1.1" 200 -
+113.89.232.51 - - [19/Nov/2025 10:05:46] code 404, message File not found
+113.89.232.51 - - [19/Nov/2025 10:05:46] "GET /favicon.ico HTTP/1.1" 404 -
+162.142.125.199 - - [19/Nov/2025 13:11:56] code 400, message Bad request version ('À\\x14À')
+162.142.125.199 - - [19/Nov/2025 13:11:56] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03O.øò\x8c°Æ\x18­\x87~\x82\x11AKR¸^MðÊrÆ\x1aë\x18Æ+øË\x8e\x87 §´\x04¦Ó1\x7fHïÞÃÉ\x82äJäIÒhd\x19DÀ$²ÁÑ\x1aÎC¸Ö\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+167.94.138.43 - - [19/Nov/2025 13:13:14] code 400, message Bad request version ('À\\x14À')
+167.94.138.43 - - [19/Nov/2025 13:13:14] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03H¼üm\x1c5K\x0233\x8aÙ\x18\x85\x81òì9¶\x17P,ò¿),H«;x\x15\x99 >³!\x89\x81\x8bíÜû(©Õ1·?ï[>)(\x0cÏ´\x1d\x07«s\x0c^³\x98²\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+167.94.138.43 - - [19/Nov/2025 13:13:15] "GET / HTTP/1.1" 200 -
+167.94.138.43 - - [19/Nov/2025 13:13:17] code 505, message Invalid HTTP version (2.0)
+167.94.138.43 - - [19/Nov/2025 13:13:17] "PRI * HTTP/2.0" 505 -
+167.94.138.43 - - [19/Nov/2025 13:13:57] code 400, message Bad request version ('À\\x14À')
+167.94.138.43 - - [19/Nov/2025 13:13:57] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03j\x93\x83!î\x18Àq\x01\x9b-\\á&\x1d½Ð&úùØ\x04ñl6"-º~S¿* [è\x15\x98H·\x8c,\x0b\x8eGìÂ\x89O7\x9bk\x15´k\x96ë&\x97&úf9Él\x18\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+167.94.138.43 - - [19/Nov/2025 13:14:07] code 404, message File not found
+167.94.138.43 - - [19/Nov/2025 13:14:07] "GET /sitemap.xml HTTP/1.1" 404 -
+65.49.1.66 - - [19/Nov/2025 13:33:30] code 400, message Bad request syntax ('\\x16\\x03\\x01\\x00{\\x01\\x00\\x00w\\x03\\x03\\x01O\\x0766v\\x0fÞ¡+\\x84âïÌg')
+65.49.1.66 - - [19/Nov/2025 13:33:30] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03\x01O\x0766v\x0fÞ¡+\x84âïÌg" 400 -
+71.6.232.28 - - [19/Nov/2025 14:01:15] "GET / HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('45.140.17.52', 60591)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+79.124.59.86 - - [19/Nov/2025 15:01:56] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+79.124.59.86 - - [19/Nov/2025 15:01:56] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+113.89.232.51 - - [19/Nov/2025 16:02:27] "GET / HTTP/1.1" 200 -
+113.89.232.51 - - [19/Nov/2025 16:02:27] "GET /js/config.js HTTP/1.1" 200 -
+113.89.232.51 - - [19/Nov/2025 16:02:27] "GET /css/style.css HTTP/1.1" 200 -
+113.89.232.51 - - [19/Nov/2025 16:02:27] "GET /js/chat/thinking-flow.js HTTP/1.1" 200 -
+113.89.232.51 - - [19/Nov/2025 16:02:27] "GET /js/chat/share-module.js HTTP/1.1" 200 -
+113.89.232.51 - - [19/Nov/2025 16:02:27] "GET /js/ws.js HTTP/1.1" 200 -
+113.89.232.51 - - [19/Nov/2025 16:02:27] "GET /js/chat.js HTTP/1.1" 200 -
+113.89.232.51 - - [19/Nov/2025 16:02:27] "GET /config.json?t=1763539347219 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('45.140.17.52', 62237)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+176.65.149.159 - - [19/Nov/2025 22:28:15] code 400, message Bad request version ('À\\x13À')
+176.65.149.159 - - [19/Nov/2025 22:28:15] "\x16\x03\x01\x05¬\x01\x00\x05¨\x03\x03Â\x80±jÜM½1\x9eîõ[\x99Æéé3\x9f°\x87(¤\x80<\x1afË\x96øá\x01\x10 A\\~<d\x0e9\x85«¥\x95D£\x9d-K\x08\x89´£\x0c\x9b§i¨ú$#ÈLU¹\x00\x1aÀ+À/À,À0Ì©Ì¨À\x09À\x13À" 400 -
+176.65.149.159 - - [19/Nov/2025 22:28:15] code 404, message File not found
+176.65.149.159 - - [19/Nov/2025 22:28:15] "GET /index.htm HTTP/1.1" 404 -
+176.65.149.159 - - [19/Nov/2025 22:28:15] code 400, message Bad request version ('encoding="UTF-8"?>')
+176.65.149.159 - - [19/Nov/2025 22:28:15] "1111\x0c\x01\x00\x00\x04\x00\x00\x01\x1b\x09\x00\x00\x02\x01\x00\x00ü\x00\x00\x00admin\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00queryBasicCfg\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00<?xml version="1.0" encoding="UTF-8"?>" 400 -
+176.65.149.159 - - [19/Nov/2025 22:28:15] "GET / HTTP/1.1" 200 -
+176.65.149.159 - - [19/Nov/2025 22:28:18] code 400, message Bad request syntax ('1111\\x88\\x00\\x00\\x00\\x01\\x01\\x00\\x00\\x00%\\xad\\x11>')
+176.65.149.159 - - [19/Nov/2025 22:28:18] "1111\x88\x00\x00\x00\x01\x01\x00\x00\x00%­\x11>" 400 -
+195.184.76.99 - - [19/Nov/2025 22:33:27] code 400, message Bad request syntax ('\\x16\\x03\\x03\\x01¨\\x01\\x00\\x01¤\\x03\\x03\\x0c')
+195.184.76.99 - - [19/Nov/2025 22:33:27] "\x16\x03\x03\x01¨\x01\x00\x01¤\x03\x03\x0c" 400 -
+195.184.76.125 - - [19/Nov/2025 22:33:31] "GET / HTTP/1.1" 200 -
+195.184.76.111 - - [19/Nov/2025 22:41:07] code 404, message File not found
+195.184.76.111 - - [19/Nov/2025 22:41:07] "GET /favicon.ico HTTP/1.1" 404 -
+91.196.152.115 - - [20/Nov/2025 00:08:12] code 400, message Bad request version ('À#À¬À®À+À')
+91.196.152.115 - - [20/Nov/2025 00:08:12] "\x16\x03\x03\x01¨\x01\x00\x01¤\x03\x03\x17¸:m¼ñ(,\x1fîûÃÇ~ò2f ÔwÆ\x04³Ö\x15ÁÁ\x0bã±:/ :ïDª\x08ón\x1fûìh°axç\x03è.Æ¼ç\x16<\x1a?)\x04\x10È\x1a\x9eB\x00\x8a\x00\x16\x003\x00gÀ\x9eÀ¢\x00\x9e\x009\x00kÀ\x9fÀ£\x00\x9f\x00E\x00¾\x00\x88\x00Ä\x00\x9aÀ\x08À\x09À#À¬À®À+À" 400 -
+91.196.152.24 - - [20/Nov/2025 00:08:24] "GET / HTTP/1.1" 200 -
+91.196.152.30 - - [20/Nov/2025 00:15:11] code 404, message File not found
+91.196.152.30 - - [20/Nov/2025 00:15:11] "GET /favicon.ico HTTP/1.1" 404 -
+149.86.227.16 - - [20/Nov/2025 01:04:57] code 404, message File not found
+149.86.227.16 - - [20/Nov/2025 01:04:57] "GET /api/v1/version HTTP/1.1" 404 -
+149.86.227.16 - - [20/Nov/2025 01:10:07] "GET / HTTP/1.1" 200 -
+149.86.227.16 - - [20/Nov/2025 01:21:22] "GET / HTTP/1.1" 200 -
+139.162.3.144 - - [20/Nov/2025 01:31:28] "GET / HTTP/1.0" 200 -
+139.162.3.144 - - [20/Nov/2025 01:31:28] code 404, message File not found
+139.162.3.144 - - [20/Nov/2025 01:31:28] "GET /webui HTTP/1.1" 404 -
+139.162.3.144 - - [20/Nov/2025 01:31:28] "GET / HTTP/1.1" 200 -
+139.162.3.144 - - [20/Nov/2025 01:31:28] "GET / HTTP/1.1" 200 -
+139.162.3.144 - - [20/Nov/2025 01:31:31] "GET / HTTP/1.1" 200 -
+139.162.3.144 - - [20/Nov/2025 01:31:31] code 404, message File not found
+139.162.3.144 - - [20/Nov/2025 01:31:31] "GET /favicon.ico HTTP/1.1" 404 -
+139.162.3.144 - - [20/Nov/2025 01:31:31] code 404, message File not found
+139.162.3.144 - - [20/Nov/2025 01:31:31] "GET /owa/ HTTP/1.1" 404 -
+139.162.3.144 - - [20/Nov/2025 01:31:31] code 404, message File not found
+139.162.3.144 - - [20/Nov/2025 01:31:31] "GET /owa/ HTTP/1.1" 404 -
+139.162.3.144 - - [20/Nov/2025 01:31:39] code 400, message Bad request version ('ý\\x0eÔº\\x15kT')
+139.162.3.144 - - [20/Nov/2025 01:31:39] "\x16\x03\x01\x02\x00\x01\x00\x01ü\x03\x034ÙÚ\x11åy\x0d¢¦8Ñ\x0fÍöd\x8bßë,\x937¨ÇõÑÐPD\x16ÓÆQ ý\x0eÔº\x15kT" 400 -
+139.162.3.144 - - [20/Nov/2025 01:31:39] "GET / HTTP/1.0" 200 -
+139.162.3.144 - - [20/Nov/2025 01:31:39] "GET / HTTP/1.1" 200 -
+47.237.177.222 - - [20/Nov/2025 01:34:56] code 400, message Bad request syntax ('\\x04\\x01\\x00Pg)§ê\\x00')
+47.237.177.222 - - [20/Nov/2025 01:34:56] "\x04\x01\x00Pg)§ê\x00" 400 -
+47.237.177.222 - - [20/Nov/2025 01:36:13] code 404, message File not found
+47.237.177.222 - - [20/Nov/2025 01:36:13] "GET http://passport.baidu.com/ HTTP/1.1" 404 -
+47.237.177.222 - - [20/Nov/2025 01:38:35] code 400, message Bad request syntax ('\\x05\\x01\\x00')
+47.237.177.222 - - [20/Nov/2025 01:38:35] "\x05\x01\x00" 400 -
+----------------------------------------
+Exception occurred during processing of request from ('47.237.177.222', 37784)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 414, in handle_one_request
+    if not self.parse_request():
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 323, in parse_request
+    self.send_error(
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+149.86.227.16 - - [20/Nov/2025 02:46:20] "GET / HTTP/1.1" 200 -
+149.86.227.16 - - [20/Nov/2025 03:15:42] "GET / HTTP/1.1" 200 -
+147.185.132.27 - - [20/Nov/2025 03:22:28] "GET / HTTP/1.0" 200 -
+79.124.59.86 - - [20/Nov/2025 04:23:22] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+79.124.59.86 - - [20/Nov/2025 04:23:22] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+3.87.34.222 - - [20/Nov/2025 04:50:10] "GET / HTTP/1.1" 200 -
+198.235.24.168 - - [20/Nov/2025 06:59:30] "GET / HTTP/1.1" 200 -
+178.159.37.112 - - [20/Nov/2025 09:31:34] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+178.159.37.112 - - [20/Nov/2025 09:31:34] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+184.105.247.252 - - [20/Nov/2025 09:39:25] "GET / HTTP/1.1" 200 -
+184.105.247.252 - - [20/Nov/2025 09:39:44] code 404, message File not found
+184.105.247.252 - - [20/Nov/2025 09:39:44] "GET /favicon.ico HTTP/1.1" 404 -
+101.35.254.37 - - [20/Nov/2025 10:52:17] code 400, message Bad request syntax ('\\x03\\x00\\x00\\x13\\x0eà\\x00\\x00\\x00\\x00\\x00\\x01\\x00\\x08\\x00\\x03\\x00\\x00\\x00')
+101.35.254.37 - - [20/Nov/2025 10:52:17] "\x03\x00\x00\x13\x0eà\x00\x00\x00\x00\x00\x01\x00\x08\x00\x03\x00\x00\x00" 400 -
+178.159.37.112 - - [20/Nov/2025 12:38:48] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+178.159.37.112 - - [20/Nov/2025 12:38:48] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+204.76.203.51 - - [20/Nov/2025 12:40:18] code 404, message File not found
+204.76.203.51 - - [20/Nov/2025 12:40:18] "GET http://azenv.net/ HTTP/1.1" 404 -
+3.130.96.91 - - [20/Nov/2025 12:56:45] "GET / HTTP/1.1" 200 -
+3.130.96.91 - - [20/Nov/2025 13:00:14] code 400, message Bad request syntax ('SSH-2.0-Go')
+3.130.96.91 - - [20/Nov/2025 13:00:14] "SSH-2.0-Go" 400 -
+194.187.179.210 - - [20/Nov/2025 13:27:49] "GET / HTTP/1.1" 200 -
+194.187.179.208 - - [20/Nov/2025 13:27:50] code 404, message File not found
+194.187.179.208 - - [20/Nov/2025 13:27:50] "GET /favicon.ico HTTP/1.1" 404 -
+3.149.59.26 - - [20/Nov/2025 13:39:45] "GET / HTTP/1.1" 200 -
+3.149.59.26 - - [20/Nov/2025 13:40:59] code 400, message Bad HTTP/0.9 request type ('\\x16\\x03\\x01\\x00{\\x01\\x00\\x00w\\x03\\x03\\x17\\x83û\\x82a\\x88b1aTv§³o\\x94\\x1aö\\x89xH!\\x04q&Ù;\\x99Þ\\x94Îªy\\x00\\x00\\x1aÀ/À+À\\x11À\\x07À\\x13À')
+3.149.59.26 - - [20/Nov/2025 13:40:59] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03\x17\x83û\x82a\x88b1aTv§³o\x94\x1aö\x89xH!\x04q&Ù;\x99Þ\x94Îªy\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+3.149.59.26 - - [20/Nov/2025 13:43:35] code 400, message Bad request version ('À\\x14À')
+3.149.59.26 - - [20/Nov/2025 13:43:35] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03,Äå|\x8eÕv±\x9f¥¿\x85\x1dã#\x853û\x18t\x97á¸zÍ\x0c9¦\x17\x1a«Û\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+162.142.125.119 - - [20/Nov/2025 13:57:51] code 400, message Bad request version ('À\\x14À')
+162.142.125.119 - - [20/Nov/2025 13:57:51] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03\x04¸ÎC\x04ú\x13 ÷ûþu\x12ß:\x9a5×^Wt\x1eºë\x9dh\x81] §x{ z\x90Sw£×öiÒ¡ \x1byñ\x93¡ÝÓù/¹\x07À3\x1d\x18\x1c@ç@ÑZ\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+162.142.125.119 - - [20/Nov/2025 13:57:53] "GET / HTTP/1.1" 200 -
+162.142.125.119 - - [20/Nov/2025 13:57:54] code 505, message Invalid HTTP version (2.0)
+162.142.125.119 - - [20/Nov/2025 13:57:54] "PRI * HTTP/2.0" 505 -
+162.142.125.119 - - [20/Nov/2025 13:57:55] code 404, message File not found
+162.142.125.119 - - [20/Nov/2025 13:57:55] "GET /favicon.ico HTTP/1.1" 404 -
+162.142.125.119 - - [20/Nov/2025 13:58:00] code 400, message Bad request version ('À\\x14À')
+162.142.125.119 - - [20/Nov/2025 13:58:00] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03Þ\x05¨\x15ð°»@\x85\x84j~\x9fgX'\x02È\x9aÂùRì\x1a\x96Q|§Õ*íy \x1eilÞ<êÍ8\x86\x89\x19^\x05! Á\x0cæØ\x83û£\x02\x1eöÉjzi5¸A\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+162.142.125.119 - - [20/Nov/2025 13:58:01] code 404, message File not found
+162.142.125.119 - - [20/Nov/2025 13:58:01] "GET /sitemap.xml HTTP/1.1" 404 -
+112.120.47.11 - - [20/Nov/2025 14:27:20] "GET / HTTP/1.1" 200 -
+112.120.47.11 - - [20/Nov/2025 14:27:20] "GET /css/style.css HTTP/1.1" 200 -
+112.120.47.11 - - [20/Nov/2025 14:27:21] "GET /js/config.js HTTP/1.1" 200 -
+112.120.47.11 - - [20/Nov/2025 14:27:21] "GET /js/ws.js HTTP/1.1" 200 -
+112.120.47.11 - - [20/Nov/2025 14:27:21] "GET /js/chat/thinking-flow.js HTTP/1.1" 200 -
+112.120.47.11 - - [20/Nov/2025 14:27:21] "GET /config.json?t=1763620036909 HTTP/1.1" 200 -
+112.120.47.11 - - [20/Nov/2025 14:27:21] "GET /js/chat/share-module.js HTTP/1.1" 200 -
+112.120.47.11 - - [20/Nov/2025 14:27:21] "GET /js/chat.js HTTP/1.1" 200 -
+112.120.47.11 - - [20/Nov/2025 14:27:22] code 404, message File not found
+112.120.47.11 - - [20/Nov/2025 14:27:22] "GET /favicon.ico HTTP/1.1" 404 -
+112.120.47.11 - - [20/Nov/2025 14:32:06] "GET /tools.html HTTP/1.1" 200 -
+112.120.47.11 - - [20/Nov/2025 14:32:06] "GET /css/tools.css HTTP/1.1" 200 -
+112.120.47.11 - - [20/Nov/2025 14:32:06] "GET /config.json?t=1763620321903 HTTP/1.1" 200 -
+112.120.47.11 - - [20/Nov/2025 14:32:08] "GET /config.json?t=1763620323925 HTTP/1.1" 200 -
+79.124.59.86 - - [20/Nov/2025 15:01:37] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+79.124.59.86 - - [20/Nov/2025 15:01:37] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+79.124.59.86 - - [20/Nov/2025 15:01:38] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+79.124.59.86 - - [20/Nov/2025 15:01:38] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+20.64.106.140 - - [20/Nov/2025 16:47:21] "GET / HTTP/1.1" 200 -
+20.64.106.140 - - [20/Nov/2025 16:47:21] code 400, message Bad request syntax ('MGLNDD_118.145.176.140_3000')
+20.64.106.140 - - [20/Nov/2025 16:47:21] "MGLNDD_118.145.176.140_3000" 400 -
+204.76.203.51 - - [20/Nov/2025 19:05:03] code 404, message File not found
+204.76.203.51 - - [20/Nov/2025 19:05:03] "GET http://azenv.net/ HTTP/1.1" 404 -
+65.49.1.66 - - [20/Nov/2025 19:32:40] code 400, message Bad request version ('À\\x14À')
+65.49.1.66 - - [20/Nov/2025 19:32:40] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03Îð´\x16#\x8f \x9açÒdvTxN\x9d/.ûV\x176\x9a~öå{Ø\x00¹@g\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+149.50.96.133 - - [20/Nov/2025 21:35:01] "GET / HTTP/1.1" 200 -
+204.76.203.51 - - [20/Nov/2025 21:49:04] code 404, message File not found
+204.76.203.51 - - [20/Nov/2025 21:49:04] "GET http://azenv.net/ HTTP/1.1" 404 -
+185.246.128.192 - - [21/Nov/2025 02:27:01] code 404, message File not found
+185.246.128.192 - - [21/Nov/2025 02:27:01] "GET /rootDesc.xml HTTP/1.0" 404 -
+185.246.128.192 - - [21/Nov/2025 02:27:01] code 404, message File not found
+185.246.128.192 - - [21/Nov/2025 02:27:01] "GET /rootDesc.xml HTTP/1.0" 404 -
+178.16.53.213 - - [21/Nov/2025 03:01:50] code 400, message Bad request syntax ('\\x03\\x00\\x00\\x13\\x0eà\\x00\\x00\\x00\\x00\\x00\\x01\\x00\\x08\\x00\\x03\\x00\\x00\\x00')
+178.16.53.213 - - [21/Nov/2025 03:01:50] "\x03\x00\x00\x13\x0eà\x00\x00\x00\x00\x00\x01\x00\x08\x00\x03\x00\x00\x00" 400 -
+88.210.63.16 - - [21/Nov/2025 03:52:50] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+88.210.63.16 - - [21/Nov/2025 03:52:50] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+147.185.132.75 - - [21/Nov/2025 04:17:36] "GET / HTTP/1.1" 200 -
+54.210.130.186 - - [21/Nov/2025 04:52:09] "GET / HTTP/1.1" 200 -
+123.245.84.160 - - [21/Nov/2025 05:11:21] "GET / HTTP/1.1" 200 -
+123.245.85.252 - - [21/Nov/2025 05:12:05] "GET / HTTP/1.1" 200 -
+123.245.85.21 - - [21/Nov/2025 05:12:05] code 404, message File not found
+123.245.85.21 - - [21/Nov/2025 05:12:05] "GET /favicon.ico HTTP/1.1" 404 -
+5.101.64.6 - - [21/Nov/2025 06:02:33] code 400, message Bad request version ("¯nãY»bhlÿ(=':©\\x82ÙoÈ¢×\\x93\\x98´ï\\x80å¹\\x90\\x00(À")
+5.101.64.6 - - [21/Nov/2025 06:02:33] "\x16\x03\x02\x01o\x01\x00\x01k\x03\x02RHÅ\x1a#÷:Nßâ´\x82/ÿ\x09T\x9f§Äy°hÆ\x13\x8c¤\x1c="á\x1a\x98 \x84´,\x85¯nãY»bhlÿ(=':©\x82ÙoÈ¢×\x93\x98´ï\x80å¹\x90\x00(À" 400 -
+176.65.148.51 - - [21/Nov/2025 07:20:24] code 400, message Bad request version ('encoding="UTF-8"?>')
+176.65.148.51 - - [21/Nov/2025 07:20:24] "1111\x0c\x01\x00\x00\x04\x00\x00\x01\x1b\x09\x00\x00\x02\x01\x00\x00ü\x00\x00\x00admin\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00queryBasicCfg\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00<?xml version="1.0" encoding="UTF-8"?>" 400 -
+176.65.148.51 - - [21/Nov/2025 07:20:24] "GET / HTTP/1.1" 200 -
+176.65.148.51 - - [21/Nov/2025 07:20:24] code 400, message Bad request version ('À\\x13À')
+176.65.148.51 - - [21/Nov/2025 07:20:24] "\x16\x03\x01\x05¬\x01\x00\x05¨\x03\x03'zÆ\x0f\x19\x0cr`¤0\x84Áÿ5k\x0b}Wö\x9057ñó\x11Ì\x1dÎ,×sY °T6\x0f·°¯®*6\x89§ÂÊnÑ5¹`\x94\x87\x1a¤[y\x80KùCÒ\x13\x0f\x00\x1aÀ+À/À,À0Ì©Ì¨À\x09À\x13À" 400 -
+176.65.148.51 - - [21/Nov/2025 07:20:24] code 404, message File not found
+176.65.148.51 - - [21/Nov/2025 07:20:24] "GET /index.htm HTTP/1.1" 404 -
+176.65.148.51 - - [21/Nov/2025 07:20:24] code 400, message Bad request syntax ('1111\\x88\\x00\\x00\\x00\\x01\\x01\\x00\\x00\\x00%\\xad\\x11>')
+176.65.148.51 - - [21/Nov/2025 07:20:24] "1111\x88\x00\x00\x00\x01\x01\x00\x00\x00%­\x11>" 400 -
+204.76.203.28 - - [21/Nov/2025 08:06:34] code 400, message Bad request syntax ('\\x05\\x02\\x00\\x02')
+204.76.203.28 - - [21/Nov/2025 08:06:34] "\x05\x02\x00\x02" 400 -
+204.76.203.28 - - [21/Nov/2025 08:07:05] code 400, message Bad request syntax ('\\x04\\x01\\x00P\\x01\\x01\\x01\\x01\\x00')
+204.76.203.28 - - [21/Nov/2025 08:07:05] "\x04\x01\x00P\x01\x01\x01\x01\x00" 400 -
+204.76.203.28 - - [21/Nov/2025 08:07:05] code 501, message Unsupported method ('CONNECT')
+204.76.203.28 - - [21/Nov/2025 08:07:05] "CONNECT 1.1.1.1:443 HTTP/1.0" 501 -
+204.76.203.28 - - [21/Nov/2025 08:07:05] code 501, message Unsupported method ('CONNECT')
+204.76.203.28 - - [21/Nov/2025 08:07:05] "CONNECT 204.76.203.28:80 HTTP/1.0" 501 -
+204.76.203.28 - - [21/Nov/2025 08:07:06] code 501, message Unsupported method ('CONNECT')
+204.76.203.28 - - [21/Nov/2025 08:07:06] "CONNECT 204.76.203.28:80 HTTP/1.0" 501 -
+204.76.203.28 - - [21/Nov/2025 08:07:07] code 501, message Unsupported method ('CONNECT')
+204.76.203.28 - - [21/Nov/2025 08:07:07] "CONNECT 204.76.203.28:80 HTTP/1.0" 501 -
+204.76.203.28 - - [21/Nov/2025 08:07:09] code 501, message Unsupported method ('CONNECT')
+204.76.203.28 - - [21/Nov/2025 08:07:09] "CONNECT 204.76.203.28:80 HTTP/1.0" 501 -
+204.76.203.28 - - [21/Nov/2025 08:07:09] code 501, message Unsupported method ('CONNECT')
+204.76.203.28 - - [21/Nov/2025 08:07:09] "CONNECT 204.76.203.28:80 HTTP/1.0" 501 -
+204.76.203.254 - - [21/Nov/2025 08:10:08] code 501, message Unsupported method ('CONNECT')
+204.76.203.254 - - [21/Nov/2025 08:10:08] "CONNECT baidu.com:443 HTTP/1.1" 501 -
+176.65.132.192 - - [21/Nov/2025 08:23:04] code 501, message Unsupported method ('CONNECT')
+176.65.132.192 - - [21/Nov/2025 08:23:04] "CONNECT proxytest.orbyt.lat:443 HTTP/1.1" 501 -
+143.244.138.122 - - [21/Nov/2025 09:13:34] code 400, message Bad HTTP/0.9 request type ('\\x16\\x03\\x01\\x00{\\x01\\x00\\x00w\\x03\\x03\\x8dl\\x05\\x1bH\\x10]Êá\\x8bA\\x88ÒòÇ]^³°Û\\x8bTV\\x11\\x0fâµÌ(ì\\x1bç\\x00\\x00\\x1aÀ/À+À\\x11À\\x07À\\x13À')
+143.244.138.122 - - [21/Nov/2025 09:13:34] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03\x8dl\x05\x1bH\x10]Êá\x8bA\x88ÒòÇ]^³°Û\x8bTV\x11\x0fâµÌ(ì\x1bç\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+143.244.138.122 - - [21/Nov/2025 09:13:35] code 400, message Bad request version ('À\\x14À')
+143.244.138.122 - - [21/Nov/2025 09:13:35] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03;êk\x99\x8c~©¯®\x17´PKÃÀyËÑ\x12\x0f@Ü\x9d\x1cÍD\x82i+u¹ÿ\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+143.244.138.122 - - [21/Nov/2025 09:13:35] "GET / HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('206.168.34.114', 62212)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+206.168.34.114 - - [21/Nov/2025 09:52:56] "GET / HTTP/1.1" 200 -
+206.168.34.114 - - [21/Nov/2025 09:53:07] code 400, message Bad request version ('À\\x14À')
+206.168.34.114 - - [21/Nov/2025 09:53:07] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03fî\x80v\x17ÀÈÆO\x7f¥oÒú\x9eüºÏéìÄ®\x07N0U¸\x02:Ë\x1dÉ +æ\x9c\x0f\x8b9Ê\x1cU\x19*»bµÀ²¸\x11.;}\x87¬v:\x96\x13\x16WË!Ì\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+206.168.34.114 - - [21/Nov/2025 09:53:10] "GET / HTTP/1.1" 200 -
+206.168.34.114 - - [21/Nov/2025 09:53:19] code 505, message Invalid HTTP version (2.0)
+206.168.34.114 - - [21/Nov/2025 09:53:19] "PRI * HTTP/2.0" 505 -
+206.168.34.114 - - [21/Nov/2025 09:53:30] code 404, message File not found
+206.168.34.114 - - [21/Nov/2025 09:53:30] "GET /favicon.ico HTTP/1.1" 404 -
+206.168.34.114 - - [21/Nov/2025 09:53:42] code 400, message Bad request version ('À\\x14À')
+206.168.34.114 - - [21/Nov/2025 09:53:42] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03JC sî\x81\x9b\x06:ÞÍó0Eæë;\x14Æ\x12¸\x16y"WâpT5µ\x0cO \x97\x82Y\x19r÷\x8cÂ\x05ÂÇñ¸W¤\x03ªÅ\x90ù÷\x04\x89ý\x0f^zøaì+d\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+206.168.34.114 - - [21/Nov/2025 09:53:43] code 404, message File not found
+206.168.34.114 - - [21/Nov/2025 09:53:43] "GET /wiki HTTP/1.1" 404 -
+122.96.28.17 - - [21/Nov/2025 09:55:30] "GET / HTTP/1.1" 200 -
+60.13.138.133 - - [21/Nov/2025 09:55:37] code 400, message Bad request version ('üêHÒ\\x90È/T\\xad\\x05B\\x16uëåÿm1\\x8f\\x8e\\x80¹Õ\\x04ò½,µÐ\\x96ýò\\x00b\\x13\\x02\\x13\\x03\\x13\\x01À,À0À+À/Ì©Ì¨\\x00£\\x00\\x9f\\x00¢\\x00\\x9eÌªÀ¯À\\xadÀ$À(À')
+60.13.138.133 - - [21/Nov/2025 09:55:37] "\x16\x03\x01\x01D\x01\x00\x01@\x03\x03xB¾ý>ÌFà\x888\x87ÁÄ¡ðóI\x14ß<êÄ\x16Rxý`\x0cý7\\Ç üêHÒ\x90È/T­\x05B\x16uëåÿm1\x8f\x8e\x80¹Õ\x04ò½,µÐ\x96ýò\x00b\x13\x02\x13\x03\x13\x01À,À0À+À/Ì©Ì¨\x00£\x00\x9f\x00¢\x00\x9eÌªÀ¯À­À$À(À" 400 -
+205.210.31.103 - - [21/Nov/2025 10:19:17] "GET / HTTP/1.0" 200 -
+184.105.247.194 - - [21/Nov/2025 10:39:11] code 400, message Bad request version ('À\\x14À')
+184.105.247.194 - - [21/Nov/2025 10:39:11] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03ì\x1caX¹-oÆ"ªÒ\x95\\\x1dÂ\x9b mu6\x97\x99ÊÔ`õ¨Y4Ï®P\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+178.159.37.112 - - [21/Nov/2025 11:18:15] code 400, message Bad HTTP/0.9 request type ('\\x03\\x00\\x00/*à\\x00\\x00\\x00\\x00\\x00Cookie:')
+178.159.37.112 - - [21/Nov/2025 11:18:15] "\x03\x00\x00/*à\x00\x00\x00\x00\x00Cookie: mstshash=Administr" 400 -
+204.76.203.28 - - [21/Nov/2025 13:04:50] code 400, message Bad request syntax ('\\x05\\x02\\x00\\x02')
+204.76.203.28 - - [21/Nov/2025 13:04:50] "\x05\x02\x00\x02" 400 -
+204.76.203.28 - - [21/Nov/2025 13:05:20] code 400, message Bad request syntax ('\\x04\\x01\\x00P\\x01\\x01\\x01\\x01\\x00')
+204.76.203.28 - - [21/Nov/2025 13:05:20] "\x04\x01\x00P\x01\x01\x01\x01\x00" 400 -
+204.76.203.28 - - [21/Nov/2025 13:05:21] code 501, message Unsupported method ('CONNECT')
+204.76.203.28 - - [21/Nov/2025 13:05:21] "CONNECT 1.1.1.1:443 HTTP/1.0" 501 -
+204.76.203.28 - - [21/Nov/2025 13:05:21] code 501, message Unsupported method ('CONNECT')
+204.76.203.28 - - [21/Nov/2025 13:05:21] "CONNECT 204.76.203.28:80 HTTP/1.0" 501 -
+204.76.203.28 - - [21/Nov/2025 13:05:22] code 501, message Unsupported method ('CONNECT')
+204.76.203.28 - - [21/Nov/2025 13:05:22] "CONNECT 204.76.203.28:80 HTTP/1.0" 501 -
+204.76.203.28 - - [21/Nov/2025 13:05:23] code 501, message Unsupported method ('CONNECT')
+204.76.203.28 - - [21/Nov/2025 13:05:23] "CONNECT 204.76.203.28:80 HTTP/1.0" 501 -
+204.76.203.28 - - [21/Nov/2025 13:05:24] code 501, message Unsupported method ('CONNECT')
+204.76.203.28 - - [21/Nov/2025 13:05:24] "CONNECT 204.76.203.28:80 HTTP/1.0" 501 -
+204.76.203.28 - - [21/Nov/2025 13:05:25] code 501, message Unsupported method ('CONNECT')
+204.76.203.28 - - [21/Nov/2025 13:05:25] "CONNECT 204.76.203.28:80 HTTP/1.0" 501 -
+94.26.88.83 - - [21/Nov/2025 14:52:13] code 400, message Bad request syntax ('\\x03\\x00\\x00\\x13\\x0eà\\x00\\x00\\x00\\x00\\x00\\x01\\x00\\x08\\x00\\x03\\x00\\x00\\x00')
+94.26.88.83 - - [21/Nov/2025 14:52:13] "\x03\x00\x00\x13\x0eà\x00\x00\x00\x00\x00\x01\x00\x08\x00\x03\x00\x00\x00" 400 -
+47.237.177.222 - - [21/Nov/2025 15:21:09] code 400, message Bad request syntax ('\\x04\\x01\\x00Pg)§ê\\x00')
+47.237.177.222 - - [21/Nov/2025 15:21:09] "\x04\x01\x00Pg)§ê\x00" 400 -
+----------------------------------------
+Exception occurred during processing of request from ('47.237.177.222', 39272)
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 691, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 1310, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 671, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 755, in __init__
+    self.handle()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 414, in handle_one_request
+    if not self.parse_request():
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 323, in parse_request
+    self.send_error(
+  File "/root/miniconda3/lib/python3.11/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/root/miniconda3/lib/python3.11/socketserver.py", line 834, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+47.237.177.222 - - [21/Nov/2025 15:21:51] code 400, message Bad request syntax ('\\x05\\x01\\x00')
+47.237.177.222 - - [21/Nov/2025 15:21:51] "\x05\x01\x00" 400 -
+47.237.177.222 - - [21/Nov/2025 15:23:02] code 404, message File not found
+47.237.177.222 - - [21/Nov/2025 15:23:02] "GET http://passport.baidu.com/ HTTP/1.1" 404 -
+204.76.203.51 - - [21/Nov/2025 15:46:12] code 404, message File not found
+204.76.203.51 - - [21/Nov/2025 15:46:12] "GET http://azenv.net/ HTTP/1.1" 404 -
+204.76.203.52 - - [21/Nov/2025 16:11:01] code 501, message Unsupported method ('CONNECT')
+204.76.203.52 - - [21/Nov/2025 16:11:01] "CONNECT baidu.com:443 HTTP/1.1" 501 -
+3.149.59.26 - - [21/Nov/2025 16:21:23] "GET / HTTP/1.1" 200 -
+3.149.59.26 - - [21/Nov/2025 16:23:12] "GET / HTTP/1.1" 200 -
+3.149.59.26 - - [21/Nov/2025 16:24:44] code 400, message Bad request version ('À\\x14À')
+3.149.59.26 - - [21/Nov/2025 16:24:44] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03bßL±ÌX$PT\x18\x8aºª1þSò¡ôm¤¶þ6\x09\x8d\x95c\x19\x1eì¸\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+3.149.59.26 - - [21/Nov/2025 16:26:17] code 400, message Bad request syntax ('SSH-2.0-Go')
+3.149.59.26 - - [21/Nov/2025 16:26:17] "SSH-2.0-Go" 400 -
+3.149.59.26 - - [21/Nov/2025 16:27:30] code 400, message Bad request version ('À\\x14À')
+3.149.59.26 - - [21/Nov/2025 16:27:30] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03Ö££Ò½³Îë\x10\x18UÈ<\x1b÷z¦5¸'Ï?×± «;ü\x83=ü\x82\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+123.6.5.130 - - [21/Nov/2025 16:31:36] code 400, message Bad request syntax ('\\x03\\x00\\x00\\x13\\x0eà\\x00\\x00\\x00\\x00\\x00\\x01\\x00\\x08\\x00\\x03\\x00\\x00\\x00')
+123.6.5.130 - - [21/Nov/2025 16:31:36] "\x03\x00\x00\x13\x0eà\x00\x00\x00\x00\x00\x01\x00\x08\x00\x03\x00\x00\x00" 400 -
+95.215.0.144 - - [21/Nov/2025 18:29:09] code 404, message File not found
+95.215.0.144 - - [21/Nov/2025 18:29:09] "GET /api/v1/users/search HTTP/1.1" 404 -
+95.215.0.144 - - [21/Nov/2025 18:29:16] code 404, message File not found
+95.215.0.144 - - [21/Nov/2025 18:29:16] "GET /api/v1/users/search HTTP/1.1" 404 -
+202.120.234.42 - - [21/Nov/2025 20:49:21] code 404, message File not found
+202.120.234.42 - - [21/Nov/2025 20:49:21] "GET /signin HTTP/1.1" 404 -
+202.120.234.42 - - [21/Nov/2025 20:49:21] code 400, message Bad request version ('À\\x14À')
+202.120.234.42 - - [21/Nov/2025 20:49:21] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03îPå6\x9c+¾\x97ÿ×P-kÊñãÂÅ;¾ª\x03P\x9b\x1c4\x97àà\x99Qå Æ-Ñ\x82i¸#£\x1fôTàÙc´\x0c\x0b×\x8d\x09çSá6Ð½úM\x93(½â\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+204.76.203.51 - - [21/Nov/2025 21:13:49] code 404, message File not found
+204.76.203.51 - - [21/Nov/2025 21:13:49] "GET http://azenv.net/ HTTP/1.1" 404 -
+65.49.1.24 - - [21/Nov/2025 21:17:53] "GET / HTTP/1.1" 200 -
+65.49.1.29 - - [21/Nov/2025 21:18:16] code 404, message File not found
+65.49.1.29 - - [21/Nov/2025 21:18:16] "GET /favicon.ico HTTP/1.1" 404 -
+210.39.1.227 - - [21/Nov/2025 22:23:53] "GET / HTTP/1.1" 200 -
+210.39.1.227 - - [21/Nov/2025 22:23:53] code 404, message File not found
+210.39.1.227 - - [21/Nov/2025 22:23:53] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 -
+210.39.1.227 - - [21/Nov/2025 22:23:53] code 404, message File not found
+210.39.1.227 - - [21/Nov/2025 22:23:53] "GET /favicon.ico HTTP/1.1" 404 -
+210.39.1.227 - - [21/Nov/2025 22:23:53] code 404, message File not found
+210.39.1.227 - - [21/Nov/2025 22:23:53] "GET /apple-touch-icon.png HTTP/1.1" 404 -
+20.127.155.221 - - [21/Nov/2025 23:06:49] "GET / HTTP/1.1" 200 -
+20.127.155.221 - - [21/Nov/2025 23:06:49] code 400, message Bad request syntax ('MGLNDD_118.145.176.140_3000')
+20.127.155.221 - - [21/Nov/2025 23:06:49] "MGLNDD_118.145.176.140_3000" 400 -
+204.76.203.254 - - [21/Nov/2025 23:49:27] code 501, message Unsupported method ('CONNECT')
+204.76.203.254 - - [21/Nov/2025 23:49:27] "CONNECT baidu.com:443 HTTP/1.1" 501 -
+204.76.203.51 - - [21/Nov/2025 23:57:46] code 404, message File not found
+204.76.203.51 - - [21/Nov/2025 23:57:46] "GET http://azenv.net/ HTTP/1.1" 404 -
+204.76.203.51 - - [22/Nov/2025 02:42:29] code 404, message File not found
+204.76.203.51 - - [22/Nov/2025 02:42:29] "GET http://azenv.net/ HTTP/1.1" 404 -
+8.219.209.185 - - [22/Nov/2025 02:59:21] code 404, message File not found
+8.219.209.185 - - [22/Nov/2025 02:59:21] "GET http://passport.baidu.com/ HTTP/1.1" 404 -
+8.219.209.185 - - [22/Nov/2025 02:59:22] code 400, message Bad request syntax ('\\x05\\x01\\x00')
+8.219.209.185 - - [22/Nov/2025 02:59:22] "\x05\x01\x00" 400 -
+8.219.209.185 - - [22/Nov/2025 03:02:44] code 400, message Bad request syntax ('\\x04\\x01\\x00Pg)§ê\\x00')
+8.219.209.185 - - [22/Nov/2025 03:02:44] "\x04\x01\x00Pg)§ê\x00" 400 -
+164.92.246.202 - - [22/Nov/2025 03:12:30] code 404, message File not found
+164.92.246.202 - - [22/Nov/2025 03:12:30] "GET /.env HTTP/1.1" 404 -
+164.92.246.202 - - [22/Nov/2025 03:12:30] code 404, message File not found
+164.92.246.202 - - [22/Nov/2025 03:12:30] "GET /.git/config HTTP/1.1" 404 -
+54.224.230.196 - - [22/Nov/2025 04:50:59] "GET / HTTP/1.1" 200 -
+204.76.203.52 - - [22/Nov/2025 07:47:51] code 501, message Unsupported method ('CONNECT')
+204.76.203.52 - - [22/Nov/2025 07:47:51] "CONNECT baidu.com:443 HTTP/1.1" 501 -
+205.210.31.110 - - [22/Nov/2025 08:38:16] "GET / HTTP/1.1" 200 -
+64.62.156.108 - - [22/Nov/2025 10:38:12] code 400, message Bad request version ('À\\x14À')
+64.62.156.108 - - [22/Nov/2025 10:38:12] "\x16\x03\x01\x00{\x01\x00\x00w\x03\x03Ö\x0d°ÍÃÙI/6]o*6¸-\x8e»£Ø-óØq®þ\x04\x96\x9a1Â æ\x00\x00\x1aÀ/À+À\x11À\x07À\x13À\x09À\x14À" 400 -
+167.94.138.207 - - [22/Nov/2025 10:53:06] code 400, message Bad request version ('À\\x14À')
+167.94.138.207 - - [22/Nov/2025 10:53:06] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03\x9f\x9anÁ\x8f<\x93v\x98\x95v\x13²ÕD\x8b\x946¶Y\x96ÛµæW¯\x92\x9d8ï\\P \x9f\x19\x8fÓ\x84\x87F¾§\x10Ã\x17³ð¦\x92U¡z\x90\x81Ü\x7fûvÕ!ÊÔgÓ~\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+167.94.138.207 - - [22/Nov/2025 10:53:11] "GET / HTTP/1.1" 200 -
+167.94.138.207 - - [22/Nov/2025 10:53:14] code 505, message Invalid HTTP version (2.0)
+167.94.138.207 - - [22/Nov/2025 10:53:14] "PRI * HTTP/2.0" 505 -
+167.94.138.207 - - [22/Nov/2025 10:54:18] code 400, message Bad request version ('À\\x14À')
+167.94.138.207 - - [22/Nov/2025 10:54:18] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x03yïÆ(á¾\x90ùæìúÌë\x91\x11\x86ÙaùöÓ\x95è\x15ç\x1eð\x05ßÍtM ø^¼?®¶\x01³Ídëã´þ,\x1ajÿCF{\x15§\x8fª'T \x808¿#\x00&Ì¨Ì©À/À0À+À,À\x13À\x09À\x14À" 400 -
+167.94.138.207 - - [22/Nov/2025 10:54:19] code 404, message File not found
+167.94.138.207 - - [22/Nov/2025 10:54:19] "GET /.well-known/security.txt HTTP/1.1" 404 -

@@ -1,0 +1,76 @@
+================================
+ 问题解决说明 - 2025-11-10
+================================
+
+🔧 解决的问题：
+--------------
+1. 工具调用失败："工具未找到"
+2. AI一直显示"正在思考..."但不返回结果
+3. 手机端和电脑端WebSocket连接问题
+
+🐛 根本原因：
+------------
+在流式处理LangChain返回的tool_calls时，存在以下问题：
+
+1. LangChain的流式响应会发送多个chunk
+2. 第一个chunk包含正确的工具信息：
+   {'name': 'get_btc_price', 'args': {}, 'id': 'xxx'}
+3. 后续chunk会覆盖前面的，导致工具名变成空：
+   {'name': '', 'args': {}, 'id': None}
+4. 最终使用的是最后一个（空的）工具调用
+
+✅ 解决方案：
+------------
+修改了 backend/mcp_agent.py 中的逻辑：
+- 只保留第一次捕获到的有名字的tool_calls
+- 忽略后续的空tool_calls
+- 添加了调试日志确认工具捕获
+
+📝 修改的代码：
+-------------
+文件：backend/mcp_agent.py
+位置：chat_stream 方法
+
+修改前：
+```python
+if hasattr(chunk, 'tool_calls') and chunk.tool_calls:
+    tool_calls_check = chunk.tool_calls  # 会被后续空值覆盖
+```
+
+修改后：
+```python
+if hasattr(chunk, 'tool_calls') and chunk.tool_calls:
+    for tc in chunk.tool_calls:
+        if tc.get('name'):  # 只有name不为空才使用
+            if not tool_calls_check:
+                tool_calls_check = chunk.tool_calls
+                print(f"✓ 捕获到工具调用: {[tc.get('name') for tc in chunk.tool_calls]}")
+            break
+```
+
+🧪 测试结果：
+------------
+✅ BTC价格查询正常
+✅ 工具调用成功
+✅ 数据来源：Blockchain.info
+✅ 当前BTC价格：$106,292.60
+
+📱 现在可以测试：
+---------------
+1. 电脑端：http://118.145.176.140:3000
+2. 手机端：http://118.145.176.140:3000
+
+测试问题：
+- "BTC现在的价格是多少？"
+- "帮我计算：100TH/s，3000W，电价0.3元"
+
+预期结果：
+✅ 快速响应（不再一直"正在思考..."）
+✅ 正确调用工具
+✅ 显示实时BTC价格
+✅ 完整的收益计算
+
+================================
+ 服务已重启，可以开始测试！
+================================
+

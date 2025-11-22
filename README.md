@@ -1,335 +1,300 @@
-# 🤖 MCP Web 智能助手 (AI-web-mcpmode)
+# ⛏️ BTC 挖矿投资计算器
 
-一个基于 **MCP (Model Context Protocol)** 的智能对话助手Web应用，支持实时聊天、工具调用和对话历史管理。
+专注于比特币挖矿投资计算的AI智能助手，基于 DeepSeek API + FastAPI + WebSocket 构建。
 
-> 📖 **多语言文档**: [English](README_EN.md) | [中文](README.md)
+## 核心特点
 
-[![GitHub Stars](https://img.shields.io/github/stars/guangxiangdebizi/AI-web-mcpmode?style=social)](https://github.com/guangxiangdebizi/AI-web-mcpmode)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://python.org)
+- ⛏️ **专注BTC挖矿**：只回答比特币挖矿投资相关问题
+- 📊 **实时数据**：BTC价格、全网算力、挖矿难度
+- 💰 **收益计算**：多维度挖矿收益分析和回本时间预测
+- 🌐 **多API源**：币安、OKX、CoinGecko 自动切换
+- 💬 **流式对话**：WebSocket 实时通信
+- 📁 **对话历史**：SQLite 数据库存储
 
-## ✨ 项目特点
-
-- 🚀 **前后端分离**: FastAPI后端 + 原生前端，架构清晰
-- 💬 **实时通信**: WebSocket支持流式对话和工具调用进度
-- 🔧 **MCP工具集成**: 支持多种MCP工具扩展AI能力  
-- 📊 **对话历史**: SQLite数据库存储完整对话记录
-- 🎨 **现代UI**: 响应式设计，支持Markdown渲染
-- ⚙️ **灵活配置**: 支持多环境部署配置
-- 📖 **技术文档**: 详细的[MCP业务层构建指南](MCP业务层构建指南.md)
-
-## 🏗️ 技术架构
-
-```
-┌─────────────┐    WebSocket    ┌──────────────┐    MCP Protocol    ┌─────────────┐
-│   前端界面   │ ←────────────→ │  FastAPI后端  │ ←───────────────→ │  MCP工具服务  │
-│  (HTML/JS)  │    REST API     │   (Python)   │                   │ (金融数据等)  │
-└─────────────┘                └──────────────┘                   └─────────────┘
-                                       │
-                                       ▼
-                                ┌──────────────┐
-                                │ SQLite数据库  │
-                                │  (对话历史)   │
-                                └──────────────┘
-```
-
-## 📋 环境要求
-
-- **Python**: 3.8+
-- **Node.js**: 可选（仅用于前端开发）
-- **浏览器**: 支持WebSocket的现代浏览器
-
-## 🚀 快速开始
-
-### 1. 克隆项目
+## 快速部署
 
 ```bash
-git clone https://github.com/guangxiangdebizi/AI-web-mcpmode.git
-cd AI-web-mcpmode
+cd /root/AI-web-mcpmode
+
+# 启动服务（首次或重启）
+bash start.sh
+
+# 停止服务
+bash stop.sh
 ```
 
-### 2. 后端配置
+访问：http://118.145.176.140:3000
 
-#### 安装Python依赖
+## 项目结构
 
-```bash
-cd backend
-pip install -r requirements.txt
+```
+AI-web-mcpmode/
+├── backend/
+│   ├── main.py                # FastAPI 主程序
+│   ├── mcp_agent.py           # BTC Agent 核心逻辑
+│   ├── btc_mining_tools.py    # BTC 工具集（价格、网络、计算）
+│   ├── database.py            # SQLite 数据库
+│   ├── .env                   # API 配置（需配置）
+│   └── requirements.txt       # Python 依赖
+├── frontend/
+│   ├── index.html             # 前端页面
+│   ├── css/style.css          # 样式
+│   └── js/                    # JavaScript
+├── start.sh                   # 启动/重启脚本
+├── stop.sh                    # 停止脚本
+└── README.md                  # 本文档
 ```
 
-#### 配置API密钥与模型（使用 .env）
+## 配置说明
 
-在项目根目录创建 `.env`（或复制 `.env.example` 为 `.env`）并填写：
+### 1. 环境变量 (`.env`)
+
+在 `backend/.env` 中配置：
 
 ```env
-# OpenAI/兼容接口配置
-OPENAI_API_KEY=your-api-key-here
+OPENAI_API_KEY=sk-your-deepseek-api-key
 OPENAI_BASE_URL=https://api.deepseek.com/v1
 OPENAI_MODEL=deepseek-chat
 OPENAI_TEMPERATURE=0.2
 OPENAI_TIMEOUT=60
-
-# 后端端口（可选，默认8003，与前端配置保持一致）
-BACKEND_PORT=8003
 ```
 
-#### 配置MCP服务器 (可选)
-
-编辑 `backend/mcp.json` 文件添加您的MCP工具服务器：
-
-```json
-{
-  "servers": {
-    "finance-data-server": {
-      "url": "http://106.14.205.176:3101/sse",
-      "transport": "sse"
-    },
-    "your-custom-server": {
-      "url": "http://your-server-url:port",
-      "transport": "sse"
-    }
-  }
-}
-```
-
-### 3. 前端配置
-
-编辑 `frontend/config.json` 文件配置后端地址：
+### 2. 前端配置 (`frontend/config.json`)
 
 ```json
 {
   "backend": {
-    "host": "localhost",
-    "port": 8003,
-    "protocol": "http",
-    "wsProtocol": "ws"
+    "host": "118.145.176.140",
+    "port": 8003
   },
   "api": {
-    "baseUrl": "http://localhost:8003",
-    "wsUrl": "ws://localhost:8003"
+    "baseUrl": "http://118.145.176.140:8003",
+    "wsUrl": "ws://118.145.176.140:8003"
   }
 }
 ```
 
-### 4. 启动应用
+## 功能说明
 
-#### 启动后端服务器
+### 三大核心工具
 
-```bash
-cd backend
-uvicorn main:app --reload --host 0.0.0.0 --port 8003
-```
+1. **get_btc_price** - BTC 实时价格
+   - 数据源：币安 → OKX → CoinGecko（自动切换）
+   - 返回：美元/人民币价格、24h涨跌幅
 
-#### 访问前端
+2. **get_network_stats** - 网络统计
+   - 数据源：Blockchain.info、BTC.com
+   - 返回：全网算力、挖矿难度、区块高度
 
-方式1：直接打开HTML文件
-```bash
-# 在浏览器中打开
-open frontend/index.html
-```
+3. **calculate_mining_profit** - 收益计算
+   - 参数：算力、功耗、电价、矿机价格等
+   - 返回：日/月/年收益、回本时间、投资评分
 
-方式2：使用HTTP服务器（推荐）
-```bash
-cd frontend
-python -m http.server 3000
-# 然后访问 http://localhost:3000
-```
+### 使用示例
 
-## 📁 项目结构
+**问**："BTC现在的价格是多少？"  
+**答**：调用 get_btc_price，返回实时价格（来自币安/OKX）
 
-```
-AI-web-mcpmode/
-├── backend/                    # 后端代码
-│   ├── main.py                # FastAPI应用入口
-│   ├── mcp_agent.py           # MCP智能体核心逻辑
-│   ├── database.py            # 数据库操作
-│   ├── mcp.json               # MCP服务器配置
-│   ├── requirements.txt       # Python依赖
-│   └── chat_history.db        # SQLite数据库文件
-│
-├── frontend/                   # 前端代码
-│   ├── index.html             # 主聊天页面
-│   ├── tools.html             # 工具列表页面
-│   ├── config.json            # 前端配置文件
-│   ├── css/
-│   │   ├── style.css          # 主样式文件
-│   │   └── tools.css          # 工具页面样式
-│   ├── js/
-│   │   ├── chat.js            # 聊天功能逻辑
-│   │   ├── ws.js              # WebSocket通信
-│   │   └── config.js          # 配置管理
-│   └── 配置说明.md             # 前端配置详细说明
-│
-├── README.md                   # 项目说明文档
-└── requirements.txt            # 项目总依赖
-```
+**问**："帮我计算：100TH/s，3000W，电价0.3元/度"  
+**答**：调用 calculate_mining_profit，返回完整收益分析
 
-## 🎮 使用说明
+**问**："今天天气怎么样？"  
+**答**："抱歉，我是专注于BTC挖矿投资计算的智能助手..."（拒绝）
 
-### 基本聊天
+## 运维管理
 
-1. 打开前端页面，等待WebSocket连接成功
-2. 在输入框中输入问题
-3. 按回车键或点击发送按钮
-4. 观察AI回复和工具调用过程
-
-### 工具调用
-
-智能助手会自动识别需要调用的工具：
-
-- **金融数据查询**: 股票价格、市场数据等
-- **数据分析**: 图表生成、统计分析
-- **更多工具**: 根据配置的MCP服务器扩展
-
-### 对话历史
-
-- 所有对话自动保存到SQLite数据库
-- 可通过API接口查询历史记录
-- 支持按会话ID和时间范围过滤
-
-## 🔧 API接口
-
-### WebSocket接口
-
-- **路径**: `/ws/chat`
-- **功能**: 实时聊天通信
-- **消息格式**:
-  ```json
-  // 发送消息
-  {"type": "user_msg", "content": "用户输入"}
-  
-  // 接收消息
-  {"type": "ai_response_chunk", "content": "AI回复片段"}
-  {"type": "tool_start", "tool_name": "工具名", "progress": "执行中"}
-  {"type": "tool_end", "tool_name": "工具名", "result": "执行结果"}
-  ```
-
-### REST API
-
-| 接口 | 方法 | 说明 |
-|------|------|------|
-| `/api/tools` | GET | 获取可用工具列表 |
-| `/api/history` | GET | 获取对话历史 |
-| `/` | GET | API状态信息 |
-
-## 🚀 部署指南
-
-### 开发环境
+### 启动服务
 
 ```bash
-# 后端开发模式
-cd backend && uvicorn main:app --reload --port 8003
-
-# 前端开发服务器
-cd frontend && python -m http.server 3000
+bash start.sh
 ```
 
-### 生产环境
+- 自动停止旧服务
+- 启动后端（端口 8003）
+- 启动前端（端口 3000）
+- 显示启动日志
 
-#### 使用Docker (推荐)
+### 停止服务
 
-```dockerfile
-# Dockerfile示例
-FROM python:3.9-slim
-
-WORKDIR /app
-COPY backend/ .
-RUN pip install -r requirements.txt
-
-EXPOSE 8003
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8003"]
+```bash
+bash stop.sh
 ```
 
-#### 使用Nginx反向代理
+- 停止所有相关进程
+- 清理端口占用
 
-```nginx
-server {
-    listen 80;
-    server_name your-domain.com;
-    
-    # 前端静态文件
-    location / {
-        root /path/to/frontend;
-        try_files $uri $uri/ /index.html;
-    }
-    
-    # 后端API
-    location /api/ {
-        proxy_pass http://localhost:8003;
-        proxy_set_header Host $host;
-        proxy_set_header X-Real-IP $remote_addr;
-    }
-    
-    # WebSocket
-    location /ws/ {
-        proxy_pass http://localhost:8003;
-        proxy_http_version 1.1;
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection "upgrade";
-    }
-}
+### 查看日志
+
+```bash
+# 后端日志（重要）
+tail -f backend/backend.log
+
+# 前端日志
+tail -f frontend/frontend.log
 ```
 
-## 🛠️ 开发指南
+### 检查服务状态
 
-### 添加新的MCP工具
+```bash
+# 检查端口
+ss -tlnp | grep -E ":(3000|8003)"
 
-1. 在 `backend/mcp.json` 中添加新的服务器配置
-2. 重启后端服务，工具会自动加载
-3. 前端无需修改，会自动识别新工具
-
-### 自定义前端主题
-
-编辑 `frontend/css/style.css` 文件：
-
-```css
-:root {
-  --primary-color: #your-color;
-  --background-color: #your-bg;
-  /* 更多样式变量 */
-}
+# 或
+netstat -tlnp | grep -E ":(3000|8003)"
 ```
 
-### 扩展数据库功能
+### 测试API
 
-参考 `backend/database.py` 文件，基于SQLite架构扩展：
+```bash
+# 测试后端
+curl http://localhost:8003/
 
-```python
-async def your_custom_function(self):
-    # 自定义数据库操作
-    pass
+# 测试工具列表
+curl http://localhost:8003/api/tools
+
+# 测试币安API
+curl "https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT"
 ```
 
-## 🤝 贡献指南
+## 技术架构
 
-我们欢迎所有形式的贡献！
+```
+┌─────────────────────┐
+│   用户浏览器 (3000)  │
+└──────────┬──────────┘
+           │ WebSocket + REST
+           ▼
+┌─────────────────────┐    ┌──────────────────┐
+│  FastAPI (8003)     │───→│ DeepSeek API     │
+│  - WebSocket        │    │  (AI 推理)        │
+│  - REST API         │    └──────────────────┘
+│  - BTC Agent        │
+└──────────┬──────────┘
+           │
+           ▼
+┌─────────────────────┐    ┌──────────────────┐
+│  BTC Mining Tools   │───→│ 外部 API         │
+│  - 价格查询          │    │  - 币安          │
+│  - 网络数据          │    │  - OKX           │
+│  - 收益计算          │    │  - Blockchain    │
+└─────────────────────┘    └──────────────────┘
+```
 
-1. Fork 项目
-2. 创建功能分支 (`git checkout -b feature/AmazingFeature`)
-3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
-4. 推送到分支 (`git push origin feature/AmazingFeature`)
-5. 打开 Pull Request
+## 故障排查
 
-## 📞 联系我们
+### 问题1：页面无法连接
 
-如果您有任何问题或建议，欢迎联系：
+**检查**：
+```bash
+# 查看后端日志
+tail -50 backend/backend.log
 
-- **GitHub**: [guangxiangdebizi/AI-web-mcpmode](https://github.com/guangxiangdebizi/AI-web-mcpmode)
-- **Email**: [guangxiangdebizi@gmail.com](mailto:guangxiangdebizi@gmail.com)
-- **LinkedIn**: [Xingyu Chen](https://www.linkedin.com/in/xingyu-chen-b5b3b0313/)
+# 检查端口
+ss -tlnp | grep 8003
+```
 
-## 📄 许可证
+**常见原因**：
+- 后端未启动
+- 端口被占用
+- 防火墙阻止
 
-本项目采用 MIT 许可证。详见 [LICENSE](LICENSE) 文件。
+### 问题2：工具调用失败
 
-## 🙏 致谢
+**检查**：后端日志中的错误信息
 
-感谢以下开源项目：
+**常见原因**：
+- API无法访问（币安/OKX被墙）
+- API密钥问题
+- 网络超时
 
-- [FastAPI](https://fastapi.tiangolo.com/) - 现代、快速的Web框架
-- [LangChain](https://langchain.com/) - AI应用开发框架
-- [Model Context Protocol](https://modelcontextprotocol.io/) - AI工具集成协议
+### 问题3：BTC工具未加载
+
+**检查**：后端日志应该显示：
+```
+⛏️  添加 BTC 挖矿投资工具...
+✅ 已添加 3 个 BTC 挖矿工具
+```
+
+**解决**：
+```bash
+bash start.sh  # 重启服务
+```
+
+## 依赖说明
+
+### Python 依赖
+
+```txt
+fastapi>=0.115
+uvicorn[standard]==0.24.0
+websockets==12.0
+langchain-core>=0.3.36
+langchain-openai==0.2.11
+aiohttp==3.9.1
+aiosqlite==0.19.0
+python-dotenv>=1.0.0
+```
+
+### API 依赖
+
+- DeepSeek API（AI 推理）
+- 币安 API（BTC 价格，国内可访问）
+- OKX API（BTC 价格，国内备用）
+- CoinGecko API（BTC 价格，国际备用）
+- Blockchain.info（网络数据）
+
+## 性能优化
+
+- ✅ 60秒API缓存（减少请求）
+- ✅ 异步IO（aiohttp）
+- ✅ WebSocket长连接
+- ✅ 多API自动切换
+- ✅ 日志轮转（避免日志过大）
+
+## 安全建议
+
+1. **API密钥**：不要提交到Git
+2. **端口安全**：配置防火墙规则
+3. **定期备份**：数据库文件
+4. **日志监控**：定期检查异常
+
+## 更新日志
+
+### 2025-11-10 - 简化版
+
+- 移除外部MCP依赖
+- 简化代码（600行→300行）
+- 新增多API源（币安、OKX）
+- 优化启动速度
+- 统一运维脚本
+
+## 常见问题
+
+**Q: 为什么不用 mcp-crypto-price？**  
+A: 外部MCP服务连接不稳定，改用本地多API源更可靠。
+
+**Q: 币安API在国内能用吗？**  
+A: 可以。币安API是首选，OKX是备用。
+
+**Q: 如何更换DeepSeek为其他模型？**  
+A: 修改 `.env` 中的 `OPENAI_BASE_URL` 和 `OPENAI_MODEL`。
+
+**Q: 数据库在哪里？**  
+A: `backend/chat_history.db`（SQLite）
+
+**Q: 如何清空对话历史？**  
+A: 删除或重命名 `backend/chat_history.db` 文件。
+
+## License
+
+MIT License
+
+## 致谢
+
+- FastAPI - Web 框架
+- LangChain - AI 应用框架
+- DeepSeek - AI 模型
 
 ---
 
-⭐ 如果这个项目对您有帮助，请给它一个星标！
+⛏️ 挖矿有风险，投资需谨慎！

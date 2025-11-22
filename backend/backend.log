@@ -1,0 +1,286 @@
+INFO:     Started server process [70882]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8003 (Press CTRL+C to quit)
+🚀 启动 MCP Web 智能助手...
+📁 数据库路径: /root/AI-web-mcpmode/backend/chat_history.db
+✅ 数据库表结构初始化完成
+============================================================
+🚀 BTC 挖矿投资 Agent 初始化
+============================================================
+✓ API密钥已配置
+✓ 模型: deepseek-chat
+✓ API地址: https://api.deepseek.com/v1
+
+⛏️  添加 BTC 挖矿投资工具...
+✅ 已添加 3 个 BTC 挖矿工具:
+   • get_btc_price
+   • get_network_stats
+   • calculate_mining_profit
+
+============================================================
+✅ BTC 挖矿投资 Agent 启动成功！
+============================================================
+✅ MCP Web 智能助手启动成功
+INFO:     127.0.0.1:36832 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36840 - "GET /api/tools HTTP/1.1" 200 OK
+INFO:     ('210.39.1.227', 38723) - "WebSocket /ws/chat" [accepted]
+INFO:     connection open
+INFO:     ('210.39.1.227', 38724) - "WebSocket ws%3A//118.145.176.140%3A8003/ws/chat" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     connection closed
+INFO:     ('210.39.1.227', 38725) - "WebSocket ws%3A//118.145.176.140%3A8003/ws/chat" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     connection closed
+INFO:     ('210.39.1.227', 38726) - "WebSocket ws%3A//118.145.176.140%3A8003/ws/chat" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     connection closed
+INFO:     ('210.39.1.227', 38727) - "WebSocket ws%3A//118.145.176.140%3A8003/ws/chat" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     connection closed
+INFO:     ('210.39.1.227', 38728) - "WebSocket ws%3A//118.145.176.140%3A8003/ws/chat" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     connection closed
+INFO:     ('210.39.1.227', 38729) - "WebSocket ws%3A//118.145.176.140%3A8003/ws/chat" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     connection closed
+INFO:     connection closed
+INFO:     ('210.39.1.227', 38734) - "WebSocket ws%3A//118.145.176.140%3A8003/ws/chat" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     connection closed
+INFO:     ('210.39.1.227', 38735) - "WebSocket ws%3A//118.145.176.140%3A8003/ws/chat" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     connection closed
+INFO:     ('210.39.1.227', 38736) - "WebSocket ws%3A//118.145.176.140%3A8003/ws/chat" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     connection closed
+INFO:     ('210.39.1.227', 38737) - "WebSocket ws%3A//118.145.176.140%3A8003/ws/chat" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     connection closed
+INFO:     ('175.2.98.211', 35727) - "WebSocket ws%3A//118.145.176.140%3A8003/ws/chat" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     connection closed
+INFO:     ('175.2.98.211', 35728) - "WebSocket ws%3A//118.145.176.140%3A8003/ws/chat" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     connection closed
+INFO:     ('175.2.98.211', 35729) - "WebSocket ws%3A//118.145.176.140%3A8003/ws/chat" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     connection closed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+📱 新连接建立，会话ID: f97c09ac-0c52-4ad3-bd08-55950e7e2c04，当前连接数: 1
+🔍 WebSocket 查询参数: {}
+🔍 提取的 msid 参数: None
+⚠️ msid 参数为空或不存在
+📨 收到用户消息: BTC现在的价格是多少？...
+✓ 捕获到工具调用: ['get_btc_price']
+正在从 Blockchain.info 获取BTC价格...
+✓ 成功从 Blockchain.info 获取BTC价格: $106,448.77
+💾 准备保存对话记录，AI回复长度: 93
+💾 对话记录已保存 (session=f97c09ac-0c52-4ad3-bd08-55950e7e2c04, conversation=1)
+✅ 对话记录保存成功
+📱 连接断开，会话ID: f97c09ac-0c52-4ad3-bd08-55950e7e2c04，当前连接数: 0
+INFO:     111.7.96.178:35046 - "GET / HTTP/1.1" 200 OK
+INFO:     111.7.96.178:35282 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     3.132.23.201:56712 - "GET / HTTP/1.1" 200 OK
+INFO:     3.132.23.201:33708 - "GET / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     1.85.219.95:54797 - "GET / HTTP/1.1" 200 OK
+INFO:     183.191.31.221:53118 - "GET / HTTP/1.1" 200 OK
+INFO:     117.14.113.176:33112 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.96.91:39494 - "GET / HTTP/1.1" 200 OK
+INFO:     3.130.96.91:34112 - "GET / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.96.91:34174 - "GET / HTTP/1.1" 200 OK
+INFO:     3.130.96.91:43150 - "GET / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     193.34.213.150:45352 - "GET /dispatch.asp HTTP/1.1" 404 Not Found
+INFO:     ('123.160.223.78', 30120) - "WebSocket /ws/chat" [accepted]
+INFO:     connection open
+INFO:     connection closed
+📱 新连接建立，会话ID: 473abdb6-fa10-492c-91c2-cf5589fd2da2，当前连接数: 1
+🔍 WebSocket 查询参数: {}
+🔍 提取的 msid 参数: None
+⚠️ msid 参数为空或不存在
+📱 连接断开，会话ID: 473abdb6-fa10-492c-91c2-cf5589fd2da2，当前连接数: 0
+INFO:     3.134.148.59:56908 - "GET / HTTP/1.1" 200 OK
+INFO:     3.134.148.59:53856 - "GET / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     3.143.33.63:57446 - "GET / HTTP/1.1" 200 OK
+INFO:     3.143.33.63:54690 - "GET / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     152.32.197.166:58320 - "GET / HTTP/1.1" 200 OK
+INFO:     152.32.197.166:35072 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     152.32.197.166:35084 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     152.32.197.166:35100 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     152.32.197.166:35102 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     152.32.197.166:35106 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     152.32.197.166:35122 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     152.32.197.166:35128 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     91.196.152.109:34703 - "GET / HTTP/1.1" 200 OK
+INFO:     91.196.152.191:49877 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     113.141.85.139:54766 - "GET / HTTP/1.1" 200 OK
+INFO:     113.141.85.139:54776 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     3.137.73.221:40170 - "GET / HTTP/1.1" 200 OK
+INFO:     3.137.73.221:52724 - "GET / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     3.132.23.201:41916 - "GET / HTTP/1.1" 200 OK
+INFO:     3.132.23.201:43254 - "GET / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     ('113.141.83.37', 33278) - "WebSocket /ws/chat" [accepted]
+INFO:     connection open
+INFO:     connection closed
+📱 新连接建立，会话ID: da92366c-4d0a-448e-9bdf-42dcd4cdb5ce，当前连接数: 1
+🔍 WebSocket 查询参数: {}
+🔍 提取的 msid 参数: None
+⚠️ msid 参数为空或不存在
+📱 连接断开，会话ID: da92366c-4d0a-448e-9bdf-42dcd4cdb5ce，当前连接数: 0
+INFO:     204.76.203.220:60590 - "GET / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     204.76.203.220:35736 - "GET / HTTP/1.1" 200 OK
+INFO:     204.76.203.51:39746 - "GET / HTTP/1.1" 200 OK
+INFO:     3.132.23.201:43710 - "GET / HTTP/1.1" 200 OK
+INFO:     3.132.23.201:38712 - "GET / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     ('113.89.232.51', 20480) - "WebSocket /ws/chat" [accepted]
+INFO:     connection open
+INFO:     connection closed
+📱 新连接建立，会话ID: 07f45293-f5bf-4c46-9251-786b75c5d0a3，当前连接数: 1
+🔍 WebSocket 查询参数: {}
+🔍 提取的 msid 参数: None
+⚠️ msid 参数为空或不存在
+📱 连接断开，会话ID: 07f45293-f5bf-4c46-9251-786b75c5d0a3，当前连接数: 0
+INFO:     149.50.96.133:56468 - "GET / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     ('113.89.232.51', 46012) - "WebSocket /ws/chat" [accepted]
+INFO:     connection open
+📱 新连接建立，会话ID: 779a9a05-ad80-4e2d-aae3-4af5964de98b，当前连接数: 1
+🔍 WebSocket 查询参数: {}
+🔍 提取的 msid 参数: None
+⚠️ msid 参数为空或不存在
+📨 收到用户消息: BTC现在的价格是多少？...
+✓ 捕获到工具调用: ['get_btc_price']
+正在从 Blockchain.info 获取BTC价格...
+✓ 成功从 Blockchain.info 获取BTC价格: $91,787.97
+💾 准备保存对话记录，AI回复长度: 92
+💾 对话记录已保存 (session=779a9a05-ad80-4e2d-aae3-4af5964de98b, conversation=1)
+✅ 对话记录保存成功
+📨 收到用户消息: 怎么挖矿化算...
+✓ 捕获到工具调用: ['get_btc_price']
+✓ 使用缓存的BTC价格（26秒前）
+💾 准备保存对话记录，AI回复长度: 130
+💾 对话记录已保存 (session=779a9a05-ad80-4e2d-aae3-4af5964de98b, conversation=2)
+✅ 对话记录保存成功
+INFO:     204.76.203.51:33158 - "GET / HTTP/1.1" 200 OK
+INFO:     connection closed
+📱 连接断开，会话ID: 779a9a05-ad80-4e2d-aae3-4af5964de98b，当前连接数: 0
+INFO:     204.76.203.51:52170 - "GET / HTTP/1.1" 200 OK
+INFO:     204.76.203.51:45866 - "GET / HTTP/1.1" 200 OK
+INFO:     204.76.203.51:42346 - "GET / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+WARNING:  No supported WebSocket library detected. Please use "pip install 'uvicorn[standard]'", or install 'websockets' or 'wsproto' manually.
+WARNING:  Invalid HTTP request received.
+INFO:     204.76.203.51:46826 - "GET / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Unsupported upgrade request.
+WARNING:  No supported WebSocket library detected. Please use "pip install 'uvicorn[standard]'", or install 'websockets' or 'wsproto' manually.
+WARNING:  Invalid HTTP request received.
+WARNING:  Unsupported upgrade request.
+WARNING:  No supported WebSocket library detected. Please use "pip install 'uvicorn[standard]'", or install 'websockets' or 'wsproto' manually.
+WARNING:  Invalid HTTP request received.
+INFO:     3.131.215.38:34622 - "GET / HTTP/1.1" 200 OK
+INFO:     3.131.215.38:50552 - "GET / HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     ('112.120.47.11', 2746) - "WebSocket /ws/chat" [accepted]
+INFO:     connection open
+INFO:     connection closed
+📱 新连接建立，会话ID: b602d624-2256-4973-a92d-ca9345e811b8，当前连接数: 1
+🔍 WebSocket 查询参数: {}
+🔍 提取的 msid 参数: None
+⚠️ msid 参数为空或不存在
+📱 连接断开，会话ID: b602d624-2256-4973-a92d-ca9345e811b8，当前连接数: 0
+INFO:     112.120.47.11:19172 - "GET /api/tools?t=1763620322100 HTTP/1.1" 200 OK
+INFO:     ('112.120.47.11', 9740) - "WebSocket /ws/chat" [accepted]
+INFO:     connection open
+INFO:     connection closed
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+📱 新连接建立，会话ID: ce820606-c89b-492d-ac6c-49d28087f12e，当前连接数: 1
+🔍 WebSocket 查询参数: {}
+🔍 提取的 msid 参数: None
+⚠️ msid 参数为空或不存在
+📱 连接断开，会话ID: ce820606-c89b-492d-ac6c-49d28087f12e，当前连接数: 0
+INFO:     113.141.85.139:47664 - "GET / HTTP/1.1" 200 OK
+INFO:     113.141.85.139:47666 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Unsupported upgrade request.
+WARNING:  No supported WebSocket library detected. Please use "pip install 'uvicorn[standard]'", or install 'websockets' or 'wsproto' manually.
+WARNING:  Invalid HTTP request received.
+INFO:     204.76.203.51:45820 - "GET / HTTP/1.1" 200 OK
+INFO:     149.50.96.133:34864 - "GET / HTTP/1.1" 200 OK
+INFO:     204.76.203.51:48216 - "GET / HTTP/1.1" 200 OK
+INFO:     204.76.203.51:55288 - "GET / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+WARNING:  No supported WebSocket library detected. Please use "pip install 'uvicorn[standard]'", or install 'websockets' or 'wsproto' manually.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Unsupported upgrade request.
+WARNING:  No supported WebSocket library detected. Please use "pip install 'uvicorn[standard]'", or install 'websockets' or 'wsproto' manually.
+WARNING:  Invalid HTTP request received.
+INFO:     204.76.203.51:38172 - "GET / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+WARNING:  No supported WebSocket library detected. Please use "pip install 'uvicorn[standard]'", or install 'websockets' or 'wsproto' manually.
+WARNING:  Invalid HTTP request received.
+INFO:     204.76.203.51:33954 - "GET / HTTP/1.1" 200 OK
+INFO:     204.76.203.51:58192 - "GET / HTTP/1.1" 200 OK
+WARNING:  Unsupported upgrade request.
+WARNING:  No supported WebSocket library detected. Please use "pip install 'uvicorn[standard]'", or install 'websockets' or 'wsproto' manually.
+WARNING:  Invalid HTTP request received.
+WARNING:  Unsupported upgrade request.
+WARNING:  No supported WebSocket library detected. Please use "pip install 'uvicorn[standard]'", or install 'websockets' or 'wsproto' manually.
+WARNING:  Invalid HTTP request received.

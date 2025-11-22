@@ -183,21 +183,12 @@ class ConfigManager {
         return currentIsLocal && configIsLocal;
     }
     
-    // 智能获取WebSocket URL（考虑跨域情况）
+    // 智能获取WebSocket URL（简化版，直接使用配置）
     getSmartWebSocketUrl(endpoint = '/ws/chat') {
         this._ensureConfigLoaded();
         
-        // 如果是本地部署，使用配置的地址
-        if (this.isLocalDeployment()) {
-            return this.getFullWebSocketUrl(endpoint);
-        }
-        
-        // 如果是跨域部署，使用当前页面的host但配置的端口
-        const currentProtocol = window.location.protocol === 'https:' ? 'wss' : 'ws';
-        const currentHost = window.location.hostname;
-        const configPort = this.config.backend.port;
-        
-        return `${currentProtocol}://${currentHost}:${configPort}${endpoint}`;
+        // 直接使用配置的WebSocket URL（最简单可靠）
+        return this.getFullWebSocketUrl(endpoint);
     }
 }
 
